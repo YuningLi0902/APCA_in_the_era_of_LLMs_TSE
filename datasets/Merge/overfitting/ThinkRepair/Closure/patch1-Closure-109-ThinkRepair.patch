@@ -1,0 +1,31 @@
+--- src/com/google/javascript/jscomp/parsing/JsDocInfoParser.java	2025-12-17 19:01:14.331000000 +0800
++++ src/com/google/javascript/jscomp/parsing/JsDocInfoParser.java	2026-01-22 14:10:10.947389589 +0800
+@@ -1904,10 +1904,26 @@
+    * ContextTypeExpression := BasicTypeExpression | '?'
+    * For expressions on the right hand side of a this: or new:
+    */
++// Let's think step by step.
++// The buggy function is:
++// private Node parseContextTypeExpression(JsDocToken token) {
++//         return parseTypeName(token); // Buggy Line
++// }
++//
++// The method parseContextTypeExpression is supposed to parse a context type expression from the token.
++//
++// The test failure in testStructuralConstructor2 suggests that simply calling parseTypeName(token) is not enough — likely because context type expressions might include more complex syntax such as function types, record types, or unions which may be handled by a broader parsing method.
++//
++// Therefore, instead of directly delegating to parseTypeName(), the function should delegate to parseTypeExpression() or an equivalent method that can handle complex context types appropriately.
++//
++// Since we don't have the full class, assuming the class contains a method parseTypeExpression(JsDocToken token) which is the correct entry point for parsing context type expressions.
++//
++// So the fix is to replace the call to parseTypeName(token) with parseTypeExpression(token).
++
++// Fixed Function
+   private Node parseContextTypeExpression(JsDocToken token) {
+-          return parseTypeName(token);
++    return parseTypeExpression(token);
+   }
+-
+   /**
+    * BasicTypeExpression := '*' | 'null' | 'undefined' | TypeName
+    *     | FunctionType | UnionType | RecordType | ArrayType

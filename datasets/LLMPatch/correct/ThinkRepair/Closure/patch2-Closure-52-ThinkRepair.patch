@@ -1,0 +1,26 @@
+--- src/com/google/javascript/jscomp/CodeGenerator.java	2025-12-17 19:04:44.291000000 +0800
++++ src/com/google/javascript/jscomp/CodeGenerator.java	2026-01-22 14:10:12.317389616 +0800
+@@ -736,15 +736,21 @@
+ 
+   static boolean isSimpleNumber(String s) {
+     int len = s.length();
++  if (len == 0) {
++    return false;
++  }
++  // check for leading zero if length > 1 (to avoid numbers like "01")
++  if (len > 1 && s.charAt(0) == '0') {
++    return false;
++  }
+     for (int index = 0; index < len; index++) {
+       char c = s.charAt(index);
+       if (c < '0' || c > '9') {
+         return false;
+       }
+     }
+-    return len > 0;
++  return true;
+   }
+-
+   static double getSimpleNumber(String s) {
+     if (isSimpleNumber(s)) {
+       try {

@@ -1,0 +1,30 @@
+--- src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java	2025-12-17 19:14:07.034000000 +0800
++++ src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java	2026-01-22 14:10:19.111389745 +0800
+@@ -183,15 +183,23 @@
+             throw new NotStrictlyPositiveException(LocalizedFormats.NUMBER_OF_SAMPLES,
+                     sampleSize);
+         }
+-
+-        final T[]out = (T[]) java.lang.reflect.Array.newInstance(singletons.get(0).getClass(), sampleSize);
++    if (singletons == null || singletons.isEmpty()) {
++        throw new IllegalStateException("Singletons collection is empty; cannot create array");
++    }
++    // The key bug is that singletons.get(0).getClass() may return subclass of T,
++    // and that can cause array creation issues in Java generics.
++    // To fix, create the array based on the component type of the first element of singletons,
++    // but use the class instance held by T if possible.
++    // Since we don't have direct access to the class of T here,
++    // we can safely create an Object[] array and cast it to T[],
++    // which is the common workaround to create generic arrays in Java.
++    @SuppressWarnings("unchecked")
++    final T[] out = (T[]) new Object[sampleSize];
+ 
+         for (int i = 0; i < sampleSize; i++) {
+             out[i] = sample();
+         }
+ 
+         return out;
+-
+     }
+-
+ }

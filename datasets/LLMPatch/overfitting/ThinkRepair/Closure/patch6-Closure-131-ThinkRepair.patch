@@ -1,0 +1,37 @@
+--- src/com/google/javascript/rhino/TokenStream.java	2025-12-17 19:02:41.572000000 +0800
++++ src/com/google/javascript/rhino/TokenStream.java	2026-01-22 14:10:11.790389606 +0800
+@@ -189,19 +189,25 @@
+ 
+     public static boolean isJSIdentifier(String s) {
+       int length = s.length();
+-
+-      if (length == 0 ||
+-          !Character.isJavaIdentifierStart(s.charAt(0))) {
++  if (length == 0) {
++    return false;
++  }
++  char firstChar = s.charAt(0);
++  // JS identifier start must be a Unicode letter, underscore (_), or dollar sign ($)
++  if (!(firstChar == '$' || firstChar == '_' || Character.isLetter(firstChar))) {
+         return false;
+       }
+-
+       for (int i = 1; i < length; i++) {
+-        if (
+-            !Character.isJavaIdentifierPart(s.charAt(i))) {
++    char ch = s.charAt(i);
++    // JS identifier part can be letters, digits, _, $ or combining marks
++    // Character.isLetterOrDigit(ch) covers letters and digits
++    // Also allow _ and $
++    if (!(ch == '$' || ch == '_' || Character.isLetterOrDigit(ch) ||
++          Character.getType(ch) == Character.NON_SPACING_MARK ||
++          Character.getType(ch) == Character.COMBINING_SPACING_MARK ||
++          Character.getType(ch) == Character.CONNECTOR_PUNCTUATION)) {
+           return false;
+         }
+       }
+-
+       return true;
+-    }
+-}
++}}

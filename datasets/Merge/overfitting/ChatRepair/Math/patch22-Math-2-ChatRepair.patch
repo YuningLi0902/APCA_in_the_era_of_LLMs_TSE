@@ -1,0 +1,12 @@
+--- a/src/main/java/org/apache/commons/math3/distribution/HypergeometricDistribution.java
++++ b/src/main/java/org/apache/commons/math3/distribution/HypergeometricDistribution.java
+@@ -265,7 +265,8 @@
+      * size {@code n}, the mean is {@code n * m / N}.
+      */
+     public double getNumericalMean() {
+-        return (double) (getSampleSize() * getNumberOfSuccesses()) / (double) getPopulationSize();
++double numericalMean = Math.max(0, (double) getSampleSize() * getNumberOfSuccesses() / getPopulationSize());
++return numericalMean;
+     }
+ 
+     /**

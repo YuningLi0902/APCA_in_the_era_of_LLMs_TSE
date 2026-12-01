@@ -1,0 +1,2952 @@
+{
+  "Lin2022TOSEM/correct/kPAR/Lang/patch1-Lang-7-kPAR.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SimFix/Lang/patch1-Lang-16-SimFix-plausible.patch",
+      0,
+      0.916554431642396
+    ]
+  ],
+  "Lin2022TOSEM/correct/kPAR/Closure/patch1-Closure-40-kPAR.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-63-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-17-dev.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Lang/patch2-Lang-6-SequenceR-plausible.patch",
+      0,
+      0.9012401628042361
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-32-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-13-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-19-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-61-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-23-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-2-dev.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-5-dev.patch",
+      1,
+      0.9170013860209043
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-46-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-33-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-35-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-38-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-1-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-5-dev.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-2-dev.patch",
+      1,
+      0.9170013860209043
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-54-dev.patch",
+      1,
+      0.9109773295778121
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-59-dev.patch": [
+    [
+      "Lin2022TOSEM/correct/TBar/Lang/patch1-Lang-47-TBar.patch",
+      1,
+      0.9466377677248959
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-47-dev.patch",
+      1,
+      0.9292921200460145
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-6-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-51-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-28-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-31-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-22-dev.patch": [
+    [
+      "Lin2022TOSEM/correct/ACS/Math/patch2-Math-99-ACS.patch",
+      1,
+      0.9217926457121899
+    ],
+    [
+      "Lin2022TOSEM/correct/ICSE18/patch1-Math-99-ACS.patch",
+      1,
+      0.9217447492037761
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-7-dev.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-44-dev.patch",
+      1,
+      0.9175516389294817
+    ],
+    [
+      "Lin2022TOSEM/overfitting/Nopol/Lang/patch1-Lang-58-Nopol-plausible.patch",
+      0,
+      0.9149113032522984
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-26-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-37-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-54-dev.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-5-dev.patch",
+      1,
+      0.9109773295778121
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-34-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-29-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-9-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-48-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-42-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-30-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-55-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-58-dev.patch": [
+    [
+      "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-44-kPAR-plausible.patch",
+      0,
+      0.9797326734606938
+    ],
+    [
+      "Lin2022TOSEM/overfitting/ICSE18/patch1-Lang-44-Nopol2017-plausible.patch",
+      0,
+      0.9705648843906013
+    ],
+    [
+      "Lin2022TOSEM/overfitting/TBar/Lang/patch1-Lang-44-TBar-plausible.patch",
+      0,
+      0.9665787769862416
+    ],
+    [
+      "Lin2022TOSEM/overfitting/Nopol/Lang/patch1-Lang-44-Nopol-plausible.patch",
+      0,
+      0.9545434167116906
+    ],
+    [
+      "Lin2022TOSEM/correct/ICSE18/patch1-Lang-44-Nopol2015.patch",
+      1,
+      0.9220843492309949
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-49-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-20-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-14-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-57-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-41-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-8-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-65-dev.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-53-dev.patch",
+      1,
+      0.9309711086467196
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-18-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-10-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-40-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-12-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-44-dev.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-7-dev.patch",
+      1,
+      0.9175516389294817
+    ],
+    [
+      "Lin2022TOSEM/correct/AVATAR/Lang/patch1-Lang-7-AVATAR.patch",
+      1,
+      0.911294630031676
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-64-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-24-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-4-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-43-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-52-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-62-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-21-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-60-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-3-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-11-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-56-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-36-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-16-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-39-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-27-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-47-dev.patch": [
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch13-Lang-59-CapGen-plausible.patch",
+      0,
+      0.9360937960225656
+    ],
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch12-Lang-59-CapGen-plausible.patch",
+      0,
+      0.9356516136645711
+    ],
+    [
+      "Lin2022TOSEM/correct/TBar/Lang/patch1-Lang-59-TBar.patch",
+      1,
+      0.9318938885803517
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-59-dev.patch",
+      1,
+      0.9292921200460145
+    ],
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch5-Lang-59-CapGen-plausible.patch",
+      0,
+      0.926607018416527
+    ],
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch6-Lang-59-CapGen-plausible.patch",
+      0,
+      0.9264962286644155
+    ],
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch4-Lang-59-CapGen-plausible.patch",
+      0,
+      0.9262187325684554
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-50-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-53-dev.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-65-dev.patch",
+      1,
+      0.9309711086467196
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-15-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-45-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-65-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-27-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-103-dev.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-60-dev.patch",
+      1,
+      0.9319386387650231
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-56-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-67-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-97-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-88-dev.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-83-dev.patch",
+      1,
+      0.9254105194987858
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-68-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-93-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-40-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-78-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-54-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-86-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-24-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-3-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-79-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-6-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-42-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-47-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-74-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-71-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-21-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-32-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-13-dev.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-14-dev.patch",
+      1,
+      0.9398806148120193
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-28-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-8-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-18-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-80-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-83-dev.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-88-dev.patch",
+      1,
+      0.9254105194987858
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-59-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-39-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-94-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-106-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-31-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-70-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-62-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-50-dev.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-51-dev.patch",
+      1,
+      0.9281248318995021
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-4-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-99-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-92-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-77-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-73-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-19-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-10-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-22-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-14-dev.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-13-dev.patch",
+      1,
+      0.9398806148120193
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-41-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-91-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-5-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-102-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-57-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-55-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-9-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-44-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-84-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-25-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-81-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-33-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-95-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-35-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-51-dev.patch": [
+    [
+      "Lin2022TOSEM/correct/jKali/Math/patch1-Math-50-jKali.patch",
+      1,
+      0.9381531697077452
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SimFix/Math/patch1-Math-50-SimFix-plausible.patch",
+      0,
+      0.9315425766136988
+    ],
+    [
+      "Lin2022TOSEM/correct/SOFix/Math/patch1-Math-50-SOFix.patch",
+      1,
+      0.9302060156604554
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jMutRepair/Math/patch1-Math-50-jMutRepair-plausible.patch",
+      0,
+      0.9281391088718429
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-50-dev.patch",
+      1,
+      0.9281248318995021
+    ],
+    [
+      "Lin2022TOSEM/correct/SketchFix/Math/patch1-Math-50-SketchFix.patch",
+      1,
+      0.9281248318995021
+    ],
+    [
+      "Lin2022TOSEM/overfitting/Jaid/Math/patch3-Math-50-Jaid-plausible.patch",
+      0,
+      0.9233171121244957
+    ],
+    [
+      "Lin2022TOSEM/correct/Kali/Math/patch1-Math-50-Kali.patch",
+      1,
+      0.9225783205070825
+    ],
+    [
+      "Lin2022TOSEM/overfitting/Jaid/Math/patch1-Math-50-Jaid-plausible.patch",
+      0,
+      0.920838176076454
+    ],
+    [
+      "Lin2022TOSEM/overfitting/FixMiner/Math/patch1-Math-50-FixMiner-plausible.patch",
+      0,
+      0.9106329373357355
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-20-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-53-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-46-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-15-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-43-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-72-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-17-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-66-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-101-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-11-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-1-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-30-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-38-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-60-dev.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-103-dev.patch",
+      1,
+      0.9319386387650231
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-49-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-100-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-36-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-61-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-98-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-2-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-85-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-16-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-105-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-96-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-63-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-7-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-26-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-34-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-45-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-23-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-75-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-76-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-58-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-29-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-37-dev.patch": [
+    [
+      "Lin2022TOSEM/correct/ICSE18/patch1-Math-5-ACS.patch",
+      1,
+      0.9052060223340865
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-48-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-12-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-52-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-90-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-69-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-87-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-104-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-82-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-89-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-64-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-19-dev.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-25-dev.patch",
+      1,
+      0.9514011462471947
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-8-dev.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-9-dev.patch",
+      1,
+      0.9663903486819175
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-17-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-20-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-27-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-3-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-23-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-11-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-4-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-26-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-21-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-10-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-24-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-1-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-5-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-9-dev.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-8-dev.patch",
+      1,
+      0.9663903486819175
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-14-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-25-dev.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-19-dev.patch",
+      1,
+      0.9514011462471947
+    ],
+    [
+      "Lin2022TOSEM/correct/ICSE18/patch1-Time-19-HDRepair.patch",
+      1,
+      0.9514011462471947
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-2-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-16-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-6-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-22-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-12-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-15-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-7-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-13-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-18-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Chart/patch1-Chart-7-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Chart/patch1-Chart-8-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Chart/patch1-Chart-5-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Chart/patch1-Chart-22-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Chart/patch1-Chart-10-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Chart/patch1-Chart-4-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Chart/patch1-Chart-1-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Chart/patch1-Chart-2-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Chart/patch1-Chart-9-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Chart/patch1-Chart-19-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Chart/patch1-Chart-23-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Chart/patch1-Chart-12-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Chart/patch1-Chart-6-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Chart/patch1-Chart-25-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Chart/patch1-Chart-15-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Chart/patch1-Chart-13-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Chart/patch1-Chart-20-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Chart/patch1-Chart-26-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Chart/patch1-Chart-16-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Chart/patch1-Chart-11-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Chart/patch1-Chart-3-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Chart/patch1-Chart-14-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Chart/patch1-Chart-21-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Chart/patch1-Chart-24-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Chart/patch1-Chart-17-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Chart/patch1-Chart-18-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-133-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-64-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-103-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-106-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-79-dev.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-102-dev.patch",
+      1,
+      0.9443803934994826
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-86-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-92-dev.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch8-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9938650253575547
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch1-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9930369680139021
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch10-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9905691922308288
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch5-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9525496621922789
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch9-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.942702906764862
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch2-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9057739624227535
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch6-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9037567029911314
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-56-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-123-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-96-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-90-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-38-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-87-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-102-dev.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-79-dev.patch",
+      1,
+      0.9443803934994826
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-117-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-130-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-70-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-124-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-72-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-77-dev.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-65-dev.patch",
+      1,
+      0.9843108608397649
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-98-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-41-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-37-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-81-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-110-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-51-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-80-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-39-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-58-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-91-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-127-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-85-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-24-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-31-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-29-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-46-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-83-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-116-dev.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-115-dev.patch",
+      1,
+      0.9896047838955102
+    ],
+    [
+      "Lin2022TOSEM/overfitting/TBar/Closure/patch1-Closure-115-TBar-plausible.patch",
+      0,
+      0.917700276319792
+    ],
+    [
+      "Lin2022TOSEM/correct/AVATAR/Closure/patch1-Closure-115-AVATAR.patch",
+      1,
+      0.9032470243311816
+    ],
+    [
+      "Lin2022TOSEM/correct/Arja/Closure/patch1-Closure-115-Arja.patch",
+      1,
+      0.9019379599755702
+    ],
+    [
+      "Lin2022TOSEM/correct/SimFix/Closure/patch1-Closure-115-SimFix.patch",
+      1,
+      0.9007874264929245
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-118-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-59-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-34-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-9-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-119-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-84-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-23-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-30-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-68-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-15-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-128-dev.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-52-dev.patch",
+      1,
+      0.922172248727161
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-115-dev.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-116-dev.patch",
+      1,
+      0.9896047838955102
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-27-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-40-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-19-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-75-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-107-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-94-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-20-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-6-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-69-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-4-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-13-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-53-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-10-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-76-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-88-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-121-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-95-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-3-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-66-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-125-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-62-dev.patch": [
+    [
+      "Lin2022TOSEM/overfitting/Jaid/Closure/patch1-Closure-63-Jaid-plausible.patch",
+      0,
+      0.9925024453774509
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-109-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-61-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-49-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-108-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-112-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-89-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-25-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-97-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-45-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-8-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-67-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-82-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-22-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-44-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-2-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-129-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-36-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-74-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-131-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-65-dev.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-77-dev.patch",
+      1,
+      0.9843108608397649
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-120-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-17-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-12-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-122-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-71-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-104-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-33-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-111-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-57-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-26-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-43-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-1-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-16-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-73-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-42-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-54-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-35-dev.patch": [
+    [
+      "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-33-Kali-plausible.patch",
+      0,
+      0.9226601077997946
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-114-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-18-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-11-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-47-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-126-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-50-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-105-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-78-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-132-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-100-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-5-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-32-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-55-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-21-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-99-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-113-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-52-dev.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-128-dev.patch",
+      1,
+      0.922172248727161
+    ]
+  ],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-28-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-60-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-14-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-101-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-48-dev.patch": [],
+  "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-7-dev.patch": [],
+  "Lin2022TOSEM/correct/Nopol/Lang/patch1-Lang-46-Nopol.patch": [],
+  "Lin2022TOSEM/correct/SequenceR/Math/patch1-Math-5-SequenceR.patch": [],
+  "Lin2022TOSEM/correct/SequenceR/Math/patch2-Math-82-SequenceR.patch": [],
+  "Lin2022TOSEM/correct/SequenceR/Math/patch1-Math-75-SequenceR.patch": [],
+  "Lin2022TOSEM/correct/SequenceR/Math/patch1-Math-82-SequenceR.patch": [],
+  "Lin2022TOSEM/correct/SequenceR/Chart/patch1-Chart-1-SequenceR.patch": [],
+  "Lin2022TOSEM/correct/SequenceR/Chart/patch1-Chart-9-SequenceR.patch": [],
+  "Lin2022TOSEM/correct/SequenceR/Closure/patch1-Closure-73-SequenceR.patch": [],
+  "Lin2022TOSEM/correct/SequenceR/Closure/patch2-Closure-73-SequenceR.patch": [],
+  "Lin2022TOSEM/correct/SequenceR/Closure/patch1-Closure-18-SequenceR.patch": [],
+  "Lin2022TOSEM/correct/SequenceR/Closure/patch1-Closure-86-SequenceR.patch": [],
+  "Lin2022TOSEM/correct/TBar/Lang/patch1-Lang-59-TBar.patch": [
+    [
+      "Lin2022TOSEM/correct/TBar/Lang/patch1-Lang-47-TBar.patch",
+      1,
+      0.9495661775253916
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-47-dev.patch",
+      1,
+      0.9318938885803517
+    ]
+  ],
+  "Lin2022TOSEM/correct/TBar/Lang/patch1-Lang-47-TBar.patch": [
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch12-Lang-59-CapGen-plausible.patch",
+      0,
+      0.9523402015814219
+    ],
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch13-Lang-59-CapGen-plausible.patch",
+      0,
+      0.9522361902480719
+    ],
+    [
+      "Lin2022TOSEM/correct/TBar/Lang/patch1-Lang-59-TBar.patch",
+      1,
+      0.9495661775253916
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-59-dev.patch",
+      1,
+      0.9466377677248959
+    ],
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch5-Lang-59-CapGen-plausible.patch",
+      0,
+      0.9412494697315924
+    ],
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch4-Lang-59-CapGen-plausible.patch",
+      0,
+      0.9412199231019307
+    ],
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch6-Lang-59-CapGen-plausible.patch",
+      0,
+      0.9141621646603276
+    ]
+  ],
+  "Lin2022TOSEM/correct/TBar/Lang/patch1-Lang-33-TBar.patch": [],
+  "Lin2022TOSEM/correct/TBar/Math/patch1-Math-11-TBar.patch": [],
+  "Lin2022TOSEM/correct/TBar/Math/patch1-Math-65-TBar.patch": [],
+  "Lin2022TOSEM/correct/TBar/Chart/patch1-Chart-20-TBar.patch": [],
+  "Lin2022TOSEM/correct/TBar/Chart/patch1-Chart-9-TBar.patch": [],
+  "Lin2022TOSEM/correct/FixMiner/Math/patch1-Math-57-FixMiner.patch": [],
+  "Lin2022TOSEM/correct/FixMiner/Math/patch1-Math-75-FixMiner.patch": [],
+  "Lin2022TOSEM/correct/FixMiner/Math/patch1-Math-22-FixMiner.patch": [],
+  "Lin2022TOSEM/correct/FixMiner/Math/patch1-Math-30-FixMiner.patch": [],
+  "Lin2022TOSEM/correct/FixMiner/Math/patch1-Math-79-FixMiner.patch": [],
+  "Lin2022TOSEM/correct/FixMiner/Chart/patch1-Chart-24-FixMiner.patch": [],
+  "Lin2022TOSEM/correct/GenProg/Closure/patch1-Closure-126-GenProg.patch": [],
+  "Lin2022TOSEM/correct/Arja/Math/patch1-Math-98-Arja.patch": [],
+  "Lin2022TOSEM/correct/Arja/Math/patch1-Math-50-Arja.patch": [],
+  "Lin2022TOSEM/correct/Arja/Math/patch1-Math-58-Arja.patch": [],
+  "Lin2022TOSEM/correct/Arja/Math/patch1-Math-35-Arja.patch": [],
+  "Lin2022TOSEM/correct/Arja/Math/patch2-Math-98-Arja.patch": [],
+  "Lin2022TOSEM/correct/Arja/Chart/patch1-Chart-12-Arja.patch": [],
+  "Lin2022TOSEM/correct/Arja/Closure/patch1-Closure-126-Arja.patch": [],
+  "Lin2022TOSEM/correct/Arja/Closure/patch1-Closure-115-Arja.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-116-dev.patch",
+      1,
+      0.9019379599755702
+    ]
+  ],
+  "Lin2022TOSEM/correct/ICSE18/patch1-Math-89-ACS.patch": [],
+  "Lin2022TOSEM/correct/ICSE18/patch1-Math-34-HDRepair.patch": [],
+  "Lin2022TOSEM/correct/ICSE18/patch1-Math-50-jGenProg.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-51-dev.patch",
+      1,
+      0.9040611356727055
+    ]
+  ],
+  "Lin2022TOSEM/correct/ICSE18/patch1-Math-5-jGenProg.patch": [],
+  "Lin2022TOSEM/correct/ICSE18/patch1-Lang-44-Nopol2015.patch": [
+    [
+      "Lin2022TOSEM/overfitting/ICSE18/patch1-Lang-58-Nopol2017-plausible.patch",
+      0,
+      0.9497446184130857
+    ],
+    [
+      "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-58-kPAR-plausible.patch",
+      0,
+      0.9464960229431337
+    ],
+    [
+      "Lin2022TOSEM/overfitting/AVATAR/Lang/patch1-Lang-58-AVATAR-plausible.patch",
+      0,
+      0.945259430957112
+    ],
+    [
+      "Lin2022TOSEM/overfitting/TBar/Lang/patch1-Lang-58-TBar-plausible.patch",
+      0,
+      0.9353320277859754
+    ],
+    [
+      "Lin2022TOSEM/correct/SimFix/Lang/patch1-Lang-58-SimFix.patch",
+      1,
+      0.9232839201079587
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-58-dev.patch",
+      1,
+      0.9220843492309949
+    ]
+  ],
+  "Lin2022TOSEM/correct/ICSE18/patch1-Math-35-ACS.patch": [],
+  "Lin2022TOSEM/correct/ICSE18/patch1-Math-3-ACS.patch": [],
+  "Lin2022TOSEM/correct/ICSE18/patch1-Math-99-ACS.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-22-dev.patch",
+      1,
+      0.9217447492037761
+    ],
+    [
+      "Lin2022TOSEM/overfitting/AVATAR/Lang/patch1-Lang-22-AVATAR-plausible.patch",
+      0,
+      0.9005188213936866
+    ]
+  ],
+  "Lin2022TOSEM/correct/ICSE18/patch1-Lang-55-Nopol2015.patch": [],
+  "Lin2022TOSEM/correct/ICSE18/patch1-Chart-5-Nopol2015.patch": [],
+  "Lin2022TOSEM/correct/ICSE18/patch1-Math-4-ACS.patch": [],
+  "Lin2022TOSEM/correct/ICSE18/patch1-Math-70-HDRepair.patch": [],
+  "Lin2022TOSEM/correct/ICSE18/patch1-Math-50-Nopol2015.patch": [],
+  "Lin2022TOSEM/correct/ICSE18/patch1-Math-85-ACS.patch": [],
+  "Lin2022TOSEM/correct/ICSE18/patch1-Math-25-ACS.patch": [],
+  "Lin2022TOSEM/correct/ICSE18/patch1-Chart-14-ACS.patch": [],
+  "Lin2022TOSEM/correct/ICSE18/patch1-Math-82-ACS.patch": [],
+  "Lin2022TOSEM/correct/ICSE18/patch1-Lang-57-HDRepair.patch": [],
+  "Lin2022TOSEM/correct/ICSE18/patch1-Time-15-ACS.patch": [],
+  "Lin2022TOSEM/correct/ICSE18/patch1-Lang-24-ACS.patch": [],
+  "Lin2022TOSEM/correct/ICSE18/patch1-Chart-19-ACS.patch": [],
+  "Lin2022TOSEM/correct/ICSE18/patch1-Math-73-jGenProg.patch": [],
+  "Lin2022TOSEM/correct/ICSE18/patch1-Math-5-ACS.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-37-dev.patch",
+      1,
+      0.9052060223340865
+    ]
+  ],
+  "Lin2022TOSEM/correct/ICSE18/patch1-Lang-58-Nopol2015.patch": [],
+  "Lin2022TOSEM/correct/ICSE18/patch1-Time-19-HDRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-25-dev.patch",
+      1,
+      0.9514011462471947
+    ]
+  ],
+  "Lin2022TOSEM/correct/ICSE18/patch1-Math-53-jGenProg.patch": [],
+  "Lin2022TOSEM/correct/ICSE18/patch1-Math-93-ACS.patch": [],
+  "Lin2022TOSEM/correct/ICSE18/patch1-Math-90-ACS.patch": [],
+  "Lin2022TOSEM/correct/ACS/Lang/patch2-Lang-24-ACS.patch": [],
+  "Lin2022TOSEM/correct/ACS/Lang/patch1-Lang-35-ACS.patch": [],
+  "Lin2022TOSEM/correct/ACS/Lang/patch1-Lang-7-ACS.patch": [],
+  "Lin2022TOSEM/correct/ACS/Math/patch2-Math-25-ACS.patch": [],
+  "Lin2022TOSEM/correct/ACS/Math/patch2-Math-3-ACS.patch": [],
+  "Lin2022TOSEM/correct/ACS/Math/patch2-Math-99-ACS.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-22-dev.patch",
+      1,
+      0.9217926457121899
+    ],
+    [
+      "Lin2022TOSEM/overfitting/AVATAR/Lang/patch1-Lang-22-AVATAR-plausible.patch",
+      0,
+      0.9007062194239883
+    ]
+  ],
+  "Lin2022TOSEM/correct/ACS/Math/patch1-Math-61-ACS.patch": [],
+  "Lin2022TOSEM/correct/ACS/Math/patch2-Math-89-ACS.patch": [],
+  "Lin2022TOSEM/correct/ACS/Math/patch2-Math-35-ACS.patch": [],
+  "Lin2022TOSEM/correct/ACS/Math/patch2-Math-90-ACS.patch": [],
+  "Lin2022TOSEM/correct/ACS/Math/patch2-Math-85-ACS.patch": [],
+  "Lin2022TOSEM/correct/ACS/Math/patch2-Math-82-ACS.patch": [],
+  "Lin2022TOSEM/correct/ACS/Math/patch2-Math-5-ACS.patch": [],
+  "Lin2022TOSEM/correct/ACS/Time/patch2-Time-15-ACS.patch": [],
+  "Lin2022TOSEM/correct/ACS/Chart/patch2-Chart-14-ACS.patch": [],
+  "Lin2022TOSEM/correct/ACS/Chart/patch2-Chart-19-ACS.patch": [],
+  "Lin2022TOSEM/correct/SOFix/Lang/patch1-Lang-51-SOFix.patch": [],
+  "Lin2022TOSEM/correct/SOFix/Lang/patch1-Lang-6-SOFix.patch": [],
+  "Lin2022TOSEM/correct/SOFix/Math/patch1-Math-85-SOFix.patch": [],
+  "Lin2022TOSEM/correct/SOFix/Math/patch1-Math-80-SOFix.patch": [],
+  "Lin2022TOSEM/correct/SOFix/Math/patch1-Math-50-SOFix.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-51-dev.patch",
+      1,
+      0.9302060156604554
+    ]
+  ],
+  "Lin2022TOSEM/correct/SOFix/Math/patch1-Math-33-SOFix.patch": [],
+  "Lin2022TOSEM/correct/SOFix/Math/patch1-Math-70-SOFix.patch": [],
+  "Lin2022TOSEM/correct/SOFix/Chart/patch1-Chart-26-SOFix.patch": [],
+  "Lin2022TOSEM/correct/SOFix/Chart/patch1-Chart-4-SOFix.patch": [],
+  "Lin2022TOSEM/correct/SOFix/Chart/patch1-Chart-24-SOFix.patch": [],
+  "Lin2022TOSEM/correct/jMutRepair/Math/patch1-Math-85-jMutRepair.patch": [],
+  "Lin2022TOSEM/correct/jMutRepair/Math/patch1-Math-82-jMutRepair.patch": [],
+  "Lin2022TOSEM/correct/AVATAR/Lang/patch1-Lang-10-AVATAR.patch": [],
+  "Lin2022TOSEM/correct/AVATAR/Lang/patch1-Lang-7-AVATAR.patch": [
+    [
+      "Lin2022TOSEM/overfitting/Nopol/Lang/patch1-Lang-58-Nopol-plausible.patch",
+      0,
+      0.9116758505609284
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-44-dev.patch",
+      1,
+      0.911294630031676
+    ]
+  ],
+  "Lin2022TOSEM/correct/AVATAR/Lang/patch1-Lang-57-AVATAR.patch": [],
+  "Lin2022TOSEM/correct/AVATAR/Lang/patch1-Lang-6-AVATAR.patch": [],
+  "Lin2022TOSEM/correct/AVATAR/Math/patch1-Math-89-AVATAR.patch": [],
+  "Lin2022TOSEM/correct/AVATAR/Math/patch1-Math-4-AVATAR.patch": [],
+  "Lin2022TOSEM/correct/AVATAR/Math/patch1-Math-59-AVATAR.patch": [],
+  "Lin2022TOSEM/correct/AVATAR/Chart/patch1-Chart-11-AVATAR.patch": [],
+  "Lin2022TOSEM/correct/AVATAR/Chart/patch1-Chart-4-AVATAR.patch": [],
+  "Lin2022TOSEM/correct/AVATAR/Chart/patch1-Chart-24-AVATAR.patch": [],
+  "Lin2022TOSEM/correct/AVATAR/Chart/patch1-Chart-1-AVATAR.patch": [],
+  "Lin2022TOSEM/correct/AVATAR/Closure/patch1-Closure-62-AVATAR.patch": [
+    [
+      "Lin2022TOSEM/overfitting/Jaid/Closure/patch1-Closure-63-Jaid-plausible.patch",
+      0,
+      0.9912551701187905
+    ]
+  ],
+  "Lin2022TOSEM/correct/AVATAR/Closure/patch1-Closure-73-AVATAR.patch": [],
+  "Lin2022TOSEM/correct/AVATAR/Closure/patch1-Closure-46-AVATAR.patch": [],
+  "Lin2022TOSEM/correct/AVATAR/Closure/patch1-Closure-115-AVATAR.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-116-dev.patch",
+      1,
+      0.9032470243311816
+    ]
+  ],
+  "Lin2022TOSEM/correct/AVATAR/Closure/patch1-Closure-2-AVATAR.patch": [],
+  "Lin2022TOSEM/correct/AVATAR/Closure/patch1-Closure-38-AVATAR.patch": [],
+  "Lin2022TOSEM/correct/DynaMoth/Math/patch1-Math-50-DynaMoth.patch": [],
+  "Lin2022TOSEM/correct/jKali/Lang/patch1-Lang-10-jKali.patch": [],
+  "Lin2022TOSEM/correct/jKali/Lang/patch1-Lang-7-jKali.patch": [],
+  "Lin2022TOSEM/correct/jKali/Math/patch1-Math-50-jKali.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-51-dev.patch",
+      1,
+      0.9381531697077452
+    ]
+  ],
+  "Lin2022TOSEM/correct/jKali/Closure/patch1-Closure-126-jKali.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Lang/patch4-Lang-38-Jaid.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Lang/patch3-Lang-38-Jaid.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Lang/patch5-Lang-51-Jaid.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Lang/patch1-Lang-38-Jaid.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Lang/patch3-Lang-51-Jaid.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Lang/patch6-Lang-51-Jaid.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Lang/patch1-Lang-45-Jaid.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Lang/patch1-Lang-51-Jaid.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Lang/patch4-Lang-51-Jaid.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Lang/patch2-Lang-38-Jaid.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Lang/patch2-Lang-33-Jaid.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Lang/patch1-Lang-55-Jaid.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Lang/patch1-Lang-33-Jaid.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Math/patch3-Math-5-Jaid.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Math/patch2-Math-80-Jaid.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Math/patch1-Math-53-Jaid.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Math/patch1-Math-80-Jaid.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Math/patch1-Math-50-Jaid.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-51-dev.patch",
+      1,
+      0.9044969488836861
+    ]
+  ],
+  "Lin2022TOSEM/correct/Jaid/Math/patch2-Math-5-Jaid.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Math/patch1-Math-5-Jaid.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Math/patch1-Math-32-Jaid.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Chart/patch1-Chart-26-Jaid.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Chart/patch2-Chart-26-Jaid.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Chart/patch2-Chart-9-Jaid.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Chart/patch1-Chart-9-Jaid.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Chart/patch3-Chart-26-Jaid.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Chart/patch2-Chart-24-Jaid.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Chart/patch1-Chart-24-Jaid.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Closure/patch1-Closure-70-Jaid.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Closure/patch1-Closure-18-Jaid.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Closure/patch1-Closure-33-Jaid.patch": [],
+  "Lin2022TOSEM/correct/Jaid/Closure/patch1-Closure-31-Jaid.patch": [],
+  "Lin2022TOSEM/correct/RSRepair/Closure/patch1-Closure-115-RSRepair.patch": [],
+  "Lin2022TOSEM/correct/RSRepair/Closure/patch1-Closure-126-RSRepair.patch": [],
+  "Lin2022TOSEM/correct/SimFix/Lang/patch1-Lang-58-SimFix.patch": [
+    [
+      "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-44-kPAR-plausible.patch",
+      0,
+      0.9800090120693935
+    ],
+    [
+      "Lin2022TOSEM/overfitting/ICSE18/patch1-Lang-44-Nopol2017-plausible.patch",
+      0,
+      0.9717179070912234
+    ],
+    [
+      "Lin2022TOSEM/overfitting/TBar/Lang/patch1-Lang-44-TBar-plausible.patch",
+      0,
+      0.9670191119148598
+    ],
+    [
+      "Lin2022TOSEM/overfitting/Nopol/Lang/patch1-Lang-44-Nopol-plausible.patch",
+      0,
+      0.9560591156184068
+    ],
+    [
+      "Lin2022TOSEM/correct/ICSE18/patch1-Lang-44-Nopol2015.patch",
+      1,
+      0.9232839201079587
+    ]
+  ],
+  "Lin2022TOSEM/correct/SimFix/Lang/patch1-Lang-60-SimFix.patch": [],
+  "Lin2022TOSEM/correct/SimFix/Lang/patch1-Lang-39-SimFix.patch": [],
+  "Lin2022TOSEM/correct/SimFix/Lang/patch1-Lang-33-SimFix.patch": [],
+  "Lin2022TOSEM/correct/SimFix/Lang/patch1-Lang-43-SimFix.patch": [],
+  "Lin2022TOSEM/correct/SimFix/Math/patch1-Math-41-SimFix.patch": [],
+  "Lin2022TOSEM/correct/SimFix/Math/patch1-Math-72-SimFix.patch": [],
+  "Lin2022TOSEM/correct/SimFix/Math/patch1-Math-5-SimFix.patch": [],
+  "Lin2022TOSEM/correct/SimFix/Math/patch1-Math-71-SimFix.patch": [],
+  "Lin2022TOSEM/correct/SimFix/Math/patch1-Math-53-SimFix.patch": [],
+  "Lin2022TOSEM/correct/SimFix/Chart/patch1-Chart-7-SimFix.patch": [],
+  "Lin2022TOSEM/correct/SimFix/Chart/patch1-Chart-20-SimFix.patch": [],
+  "Lin2022TOSEM/correct/SimFix/Closure/patch1-Closure-19-SimFix.patch": [],
+  "Lin2022TOSEM/correct/SimFix/Closure/patch1-Closure-68-SimFix.patch": [],
+  "Lin2022TOSEM/correct/SimFix/Closure/patch1-Closure-115-SimFix.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-116-dev.patch",
+      1,
+      0.9007874264929245
+    ]
+  ],
+  "Lin2022TOSEM/correct/SimFix/Closure/patch1-Closure-6-SimFix.patch": [],
+  "Lin2022TOSEM/correct/SketchFix/Math/patch1-Math-50-SketchFix.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-51-dev.patch",
+      1,
+      0.9281248318995021
+    ]
+  ],
+  "Lin2022TOSEM/correct/SketchFix/Chart/patch1-Chart-8-SketchFix.patch": [],
+  "Lin2022TOSEM/correct/SketchFix/Chart/patch1-Chart-11-SketchFix.patch": [],
+  "Lin2022TOSEM/correct/SketchFix/Chart/patch1-Chart-9-SketchFix.patch": [],
+  "Lin2022TOSEM/correct/SketchFix/Closure/patch1-Closure-126-SketchFix.patch": [],
+  "Lin2022TOSEM/correct/Kali/Math/patch1-Math-50-Kali.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-51-dev.patch",
+      1,
+      0.9225783205070825
+    ]
+  ],
+  "Lin2022TOSEM/correct/Kali/Closure/patch1-Closure-115-Kali.patch": [],
+  "Lin2022TOSEM/correct/jGenProg/Math/patch2-Math-5-jGenProg.patch": [],
+  "Lin2022TOSEM/correct/jGenProg/Math/patch2-Math-53-jGenProg.patch": [],
+  "Lin2022TOSEM/correct/CapGen/Lang/patch3-Lang-57-CapGen.patch": [],
+  "Lin2022TOSEM/correct/CapGen/Lang/patch1-Lang-57-CapGen.patch": [],
+  "Lin2022TOSEM/correct/CapGen/Lang/patch2-Lang-57-CapGen.patch": [],
+  "Lin2022TOSEM/correct/CapGen/Lang/patch1-Lang-26-CapGen.patch": [],
+  "Lin2022TOSEM/correct/CapGen/Lang/patch3-Lang-43-CapGen.patch": [],
+  "Lin2022TOSEM/correct/CapGen/Math/patch1-Math-53-CapGen.patch": [],
+  "Lin2022TOSEM/correct/CapGen/Math/patch1-Math-58-CapGen.patch": [],
+  "Lin2022TOSEM/correct/CapGen/Math/patch1-Math-63-CapGen.patch": [],
+  "Lin2022TOSEM/correct/CapGen/Math/patch1-Math-65-CapGen.patch": [],
+  "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-16-kPAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-58-kPAR-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/TBar/Lang/patch1-Lang-44-TBar-plausible.patch",
+      0,
+      0.9502019490822715
+    ],
+    [
+      "Lin2022TOSEM/correct/ICSE18/patch1-Lang-44-Nopol2015.patch",
+      1,
+      0.9464960229431337
+    ],
+    [
+      "Lin2022TOSEM/overfitting/ICSE18/patch1-Lang-44-Nopol2017-plausible.patch",
+      0,
+      0.9449133372306269
+    ],
+    [
+      "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-44-kPAR-plausible.patch",
+      0,
+      0.918539105263898
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-51-kPAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-45-kPAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-43-kPAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-53-kPAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-27-kPAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-44-kPAR-plausible.patch": [
+    [
+      "Lin2022TOSEM/correct/SimFix/Lang/patch1-Lang-58-SimFix.patch",
+      1,
+      0.9800090120693935
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-58-dev.patch",
+      1,
+      0.9797326734606938
+    ],
+    [
+      "Lin2022TOSEM/overfitting/ICSE18/patch1-Lang-58-Nopol2017-plausible.patch",
+      0,
+      0.972043178994425
+    ],
+    [
+      "Lin2022TOSEM/overfitting/AVATAR/Lang/patch1-Lang-58-AVATAR-plausible.patch",
+      0,
+      0.9679170514530724
+    ],
+    [
+      "Lin2022TOSEM/overfitting/TBar/Lang/patch1-Lang-58-TBar-plausible.patch",
+      0,
+      0.9504371114083858
+    ],
+    [
+      "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-58-kPAR-plausible.patch",
+      0,
+      0.918539105263898
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-24-kPAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-10-kPAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-59-kPAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-21-kPAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-20-kPAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-41-kPAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-18-kPAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/kPAR/Math/patch1-Math-40-kPAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/kPAR/Math/patch1-Math-15-kPAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/kPAR/Math/patch1-Math-82-kPAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/kPAR/Math/patch1-Math-7-kPAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/kPAR/Math/patch1-Math-8-kPAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/kPAR/Math/patch1-Math-42-kPAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/kPAR/Math/patch1-Math-62-kPAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/kPAR/Math/patch1-Math-43-kPAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/kPAR/Math/patch1-Math-2-kPAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/kPAR/Time/patch1-Time-17-kPAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/kPAR/Chart/patch1-Chart-5-kPAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/kPAR/Closure/patch1-Closure-126-kPAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/kPAR/Closure/patch1-Closure-35-kPAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/kPAR/Closure/patch1-Closure-46-kPAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/kPAR/Closure/patch1-Closure-109-kPAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/kPAR/Closure/patch1-Closure-115-kPAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/kPAR/Closure/patch1-Closure-62-kPAR-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/Jaid/Closure/patch1-Closure-63-Jaid-plausible.patch",
+      0,
+      0.9431184008010921
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/Nopol/Lang/patch1-Lang-55-Nopol-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Nopol/Lang/patch1-Lang-53-Nopol-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Nopol/Lang/patch1-Lang-51-Nopol-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Nopol/Lang/patch1-Lang-58-Nopol-plausible.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-7-dev.patch",
+      1,
+      0.9149113032522984
+    ],
+    [
+      "Lin2022TOSEM/correct/AVATAR/Lang/patch1-Lang-7-AVATAR.patch",
+      1,
+      0.9116758505609284
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/Nopol/Lang/patch1-Lang-44-Nopol-plausible.patch": [
+    [
+      "Lin2022TOSEM/correct/SimFix/Lang/patch1-Lang-58-SimFix.patch",
+      1,
+      0.9560591156184068
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-58-dev.patch",
+      1,
+      0.9545434167116906
+    ],
+    [
+      "Lin2022TOSEM/overfitting/ICSE18/patch1-Lang-58-Nopol2017-plausible.patch",
+      0,
+      0.9341915003635984
+    ],
+    [
+      "Lin2022TOSEM/overfitting/AVATAR/Lang/patch1-Lang-58-AVATAR-plausible.patch",
+      0,
+      0.9320187593631195
+    ],
+    [
+      "Lin2022TOSEM/overfitting/TBar/Lang/patch1-Lang-58-TBar-plausible.patch",
+      0,
+      0.9283340659571849
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/Nopol/Math/patch1-Math-41-Nopol-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Nopol/Math/patch1-Math-49-Nopol-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Nopol/Math/patch1-Math-20-Nopol-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Nopol/Math/patch1-Math-69-Nopol-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Nopol/Math/patch1-Math-73-Nopol-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Nopol/Math/patch1-Math-2-Nopol-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Nopol/Math/patch1-Math-58-Nopol-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Nopol/Math/patch1-Math-7-Nopol-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Nopol/Math/patch1-Math-33-Nopol-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Nopol/Math/patch1-Math-42-Nopol-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Nopol/Math/patch1-Math-78-Nopol-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Nopol/Math/patch1-Math-87-Nopol-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Nopol/Math/patch1-Math-81-Nopol-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Nopol/Math/patch1-Math-18-Nopol-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Nopol/Math/patch1-Math-80-Nopol-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Nopol/Math/patch1-Math-4-Nopol-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Nopol/Math/patch1-Math-105-Nopol-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Nopol/Math/patch1-Math-82-Nopol-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Nopol/Time/patch1-Time-14-Nopol-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Nopol/Chart/patch1-Chart-25-Nopol-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Nopol/Chart/patch1-Chart-5-Nopol-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Nopol/Chart/patch1-Chart-9-Nopol-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Nopol/Chart/patch1-Chart-21-Nopol-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Nopol/Chart/patch1-Chart-13-Nopol-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Lang/patch2-Lang-6-SequenceR-plausible.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-17-dev.patch",
+      1,
+      0.9012401628042361
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/SequenceR/Math/patch3-Math-85-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Math/patch17-Math-85-SequenceR.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Math/patch12-Math-85-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Math/patch6-Math-85-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Math/patch8-Math-85-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Math/patch1-Math-59-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Math/patch10-Math-85-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Math/patch4-Math-85-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Math/patch14-Math-85-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Math/patch5-Math-85-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Math/patch13-Math-85-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Math/patch3-Math-82-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Math/patch16-Math-85-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Math/patch15-Math-85-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Math/patch9-Math-85-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Math/patch7-Math-85-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Math/patch2-Math-85-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Math/patch11-Math-85-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Math/patch1-Math-80-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Chart/patch3-Chart-1-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Chart/patch2-Chart-1-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Chart/patch4-Chart-1-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Closure/patch4-Closure-93-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Closure/patch3-Closure-38-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Closure/patch10-Closure-93-SequenceR-plausible.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-92-dev.patch",
+      1,
+      0.9905691922308288
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch7-Closure-92-SequenceR-plausible.patch",
+      0,
+      0.9212462234675198
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/SequenceR/Closure/patch2-Closure-38-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Closure/patch3-Closure-86-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Closure/patch4-Closure-86-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Closure/patch4-Closure-18-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Closure/patch1-Closure-123-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Closure/patch1-Closure-93-SequenceR-plausible.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-92-dev.patch",
+      1,
+      0.9930369680139021
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch7-Closure-92-SequenceR-plausible.patch",
+      0,
+      0.9201386538419591
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/SequenceR/Closure/patch3-Closure-18-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Closure/patch3-Closure-93-SequenceR-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch7-Closure-92-SequenceR-plausible.patch",
+      0,
+      0.9403881970834169
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/SequenceR/Closure/patch2-Closure-86-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Closure/patch1-Closure-18-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Closure/patch2-Closure-93-SequenceR-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch7-Closure-92-SequenceR-plausible.patch",
+      0,
+      0.9455960474089635
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-92-dev.patch",
+      1,
+      0.9057739624227535
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/SequenceR/Closure/patch5-Closure-93-SequenceR-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch7-Closure-92-SequenceR-plausible.patch",
+      0,
+      0.9663171915600823
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-92-dev.patch",
+      1,
+      0.9525496621922789
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/SequenceR/Closure/patch1-Closure-73-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Closure/patch8-Closure-93-SequenceR-plausible.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-92-dev.patch",
+      1,
+      0.9938650253575547
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch7-Closure-92-SequenceR-plausible.patch",
+      0,
+      0.9217241819111948
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/SequenceR/Closure/patch5-Closure-18-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Closure/patch7-Closure-92-SequenceR-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch9-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9712288110503571
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch5-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9663171915600823
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch6-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9471498000865008
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch2-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9455960474089635
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch3-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9403881970834169
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch8-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9217241819111948
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch10-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9212462234675198
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch1-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9201386538419591
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/SequenceR/Closure/patch6-Closure-93-SequenceR-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch7-Closure-92-SequenceR-plausible.patch",
+      0,
+      0.9471498000865008
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-92-dev.patch",
+      1,
+      0.9037567029911314
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/SequenceR/Closure/patch5-Closure-86-SequenceR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SequenceR/Closure/patch9-Closure-93-SequenceR-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch7-Closure-92-SequenceR-plausible.patch",
+      0,
+      0.9712288110503571
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-92-dev.patch",
+      1,
+      0.942702906764862
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/TBar/Lang/patch1-Lang-63-TBar-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/TBar/Lang/patch1-Lang-44-TBar-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/TBar/Lang/patch1-Lang-58-TBar-plausible.patch",
+      0,
+      0.9966131825847956
+    ],
+    [
+      "Lin2022TOSEM/overfitting/AVATAR/Lang/patch1-Lang-58-AVATAR-plausible.patch",
+      0,
+      0.9720713296368673
+    ],
+    [
+      "Lin2022TOSEM/overfitting/ICSE18/patch1-Lang-58-Nopol2017-plausible.patch",
+      0,
+      0.9716005981980822
+    ],
+    [
+      "Lin2022TOSEM/correct/SimFix/Lang/patch1-Lang-58-SimFix.patch",
+      1,
+      0.9670191119148598
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-58-dev.patch",
+      1,
+      0.9665787769862416
+    ],
+    [
+      "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-58-kPAR-plausible.patch",
+      0,
+      0.9502019490822715
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/TBar/Lang/patch1-Lang-22-TBar-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/TBar/Lang/patch1-Lang-27-TBar-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/TBar/Lang/patch1-Lang-51-TBar-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/TBar/Lang/patch1-Lang-20-TBar-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/TBar/Lang/patch1-Lang-39-TBar-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/TBar/Lang/patch1-Lang-58-TBar-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/TBar/Lang/patch1-Lang-44-TBar-plausible.patch",
+      0,
+      0.9966131825847956
+    ],
+    [
+      "Lin2022TOSEM/overfitting/ICSE18/patch1-Lang-44-Nopol2017-plausible.patch",
+      0,
+      0.9735084573988378
+    ],
+    [
+      "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-44-kPAR-plausible.patch",
+      0,
+      0.9504371114083858
+    ],
+    [
+      "Lin2022TOSEM/correct/ICSE18/patch1-Lang-44-Nopol2015.patch",
+      1,
+      0.9353320277859754
+    ],
+    [
+      "Lin2022TOSEM/overfitting/Nopol/Lang/patch1-Lang-44-Nopol-plausible.patch",
+      0,
+      0.9283340659571849
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/TBar/Lang/patch1-Lang-60-TBar-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/TBar/Math/patch1-Math-2-TBar-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/TBar/Math/patch1-Math-82-TBar-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/TBar/Math/patch1-Math-84-TBar-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/TBar/Math/patch1-Math-8-TBar-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/TBar/Math/patch1-Math-88-TBar-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/TBar/Math/patch1-Math-50-TBar-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/TBar/Math/patch1-Math-15-TBar-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/TBar/Math/patch1-Math-95-TBar-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/TBar/Math/patch1-Math-96-TBar-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/TBar/Math/patch1-Math-81-TBar-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/TBar/Math/patch1-Math-63-TBar-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/TBar/Chart/patch1-Chart-12-TBar-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/TBar/Chart/patch1-Chart-26-TBar-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/TBar/Chart/patch1-Chart-5-TBar-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/TBar/Chart/patch1-Chart-7-TBar-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/TBar/Chart/patch1-Chart-13-TBar-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/TBar/Chart/patch1-Chart-14-TBar-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/TBar/Chart/patch1-Chart-3-TBar-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/TBar/Closure/patch1-Closure-126-TBar-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/TBar/Closure/patch1-Closure-115-TBar-plausible.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-116-dev.patch",
+      1,
+      0.917700276319792
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/TBar/Closure/patch1-Closure-107-TBar-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/TBar/Closure/patch1-Closure-133-TBar-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/TBar/Closure/patch1-Closure-22-TBar-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/jMutRepair/Closure/patch1-Closure-21-jMutRepair-plausible.patch",
+      0,
+      0.9883721132217039
+    ],
+    [
+      "Lin2022TOSEM/overfitting/AVATAR/Closure/patch1-Closure-21-AVATAR-plausible.patch",
+      0,
+      0.9840022245156439
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SimFix/Closure/patch1-Closure-21-SimFix-plausible.patch",
+      0,
+      0.9738601639922926
+    ],
+    [
+      "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-21-Kali-plausible.patch",
+      0,
+      0.9717323920714976
+    ],
+    [
+      "Lin2022TOSEM/overfitting/TBar/Closure/patch1-Closure-21-TBar-plausible.patch",
+      0,
+      0.9601861864128455
+    ],
+    [
+      "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-21-Arja-plausible.patch",
+      0,
+      0.9450953374865492
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jKali/Closure/patch1-Closure-21-jKali-plausible.patch",
+      0,
+      0.9343467436634404
+    ],
+    [
+      "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-21-RSRepair-plausible.patch",
+      0,
+      0.9208899371303686
+    ],
+    [
+      "Lin2022TOSEM/overfitting/GenProg/Closure/patch1-Closure-21-GenProg-plausible.patch",
+      0,
+      0.9208342674965885
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jGenProg/Closure/patch1-Closure-21-jGenProg-plausible.patch",
+      0,
+      0.9000428358802509
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/TBar/Closure/patch1-Closure-21-TBar-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/TBar/Closure/patch1-Closure-22-TBar-plausible.patch",
+      0,
+      0.9601861864128455
+    ],
+    [
+      "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-22-RSRepair-plausible.patch",
+      0,
+      0.9450737404033122
+    ],
+    [
+      "Lin2022TOSEM/overfitting/GenProg/Closure/patch1-Closure-22-GenProg-plausible.patch",
+      0,
+      0.9390774417388853
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jGenProg/Closure/patch1-Closure-22-jGenProg-plausible.patch",
+      0,
+      0.936465690404425
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jKali/Closure/patch1-Closure-22-jKali-plausible.patch",
+      0,
+      0.9251677921598455
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SimFix/Closure/patch1-Closure-22-SimFix-plausible.patch",
+      0,
+      0.9117936554504312
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/Cardumen/Math/patch1-Math-73-Cardumen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Cardumen/Math/patch1-Math-85-Cardumen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Cardumen/Math/patch1-Math-95-Cardumen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Cardumen/Math/patch1-Math-63-Cardumen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Cardumen/Math/patch1-Math-5-Cardumen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Cardumen/Chart/patch1-Chart-6-Cardumen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Cardumen/Chart/patch1-Chart-13-Cardumen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Cardumen/Chart/patch1-Chart-24-Cardumen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Cardumen/Closure/patch1-Closure-62-Cardumen-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/Jaid/Closure/patch1-Closure-63-Jaid-plausible.patch",
+      0,
+      0.9508702999141645
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/FixMiner/Lang/patch1-Lang-57-FixMiner-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/FixMiner/Lang/patch1-Lang-63-FixMiner-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/FixMiner/Math/patch1-Math-85-FixMiner-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/FixMiner/Math/patch1-Math-81-FixMiner-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/FixMiner/Math/patch1-Math-80-FixMiner-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/FixMiner/Math/patch1-Math-20-FixMiner-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/FixMiner/Math/patch1-Math-63-FixMiner-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/FixMiner/Math/patch1-Math-50-FixMiner-plausible.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-51-dev.patch",
+      1,
+      0.9106329373357355
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/FixMiner/Time/patch1-Time-11-FixMiner-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/FixMiner/Chart/patch1-Chart-13-FixMiner-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/FixMiner/Chart/patch1-Chart-7-FixMiner-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/FixMiner/Chart/patch1-Chart-17-FixMiner-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/ICSE18/patch1-Chart-9-Nopol2017-plausible.patch",
+      0,
+      0.900450757819691
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/FixMiner/Chart/patch1-Chart-3-FixMiner-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/FixMiner/Chart/patch1-Chart-26-FixMiner-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/FixMiner/Chart/patch1-Chart-14-FixMiner-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/FixMiner/Chart/patch1-Chart-15-FixMiner-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/FixMiner/Chart/patch1-Chart-25-FixMiner-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/FixMiner/Closure/patch1-Closure-19-FixMiner-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/FixMiner/Closure/patch1-Closure-129-FixMiner-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/GenProg/Lang/patch1-Lang-7-GenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/GenProg/Math/patch1-Math-95-GenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/GenProg/Math/patch1-Math-40-GenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/GenProg/Math/patch1-Math-80-GenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/GenProg/Math/patch1-Math-85-GenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/GenProg/Math/patch1-Math-2-GenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/GenProg/Math/patch1-Math-81-GenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/GenProg/Math/patch1-Math-31-GenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/GenProg/Chart/patch1-Chart-1-GenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/GenProg/Chart/patch1-Chart-25-GenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/GenProg/Chart/patch1-Chart-12-GenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/GenProg/Chart/patch1-Chart-13-GenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/GenProg/Chart/patch1-Chart-3-GenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/GenProg/Closure/patch1-Closure-75-GenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/GenProg/Closure/patch1-Closure-21-GenProg-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-22-RSRepair-plausible.patch",
+      0,
+      0.9573620381222315
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jGenProg/Closure/patch1-Closure-22-jGenProg-plausible.patch",
+      0,
+      0.9363174890857204
+    ],
+    [
+      "Lin2022TOSEM/overfitting/GenProg/Closure/patch1-Closure-22-GenProg-plausible.patch",
+      0,
+      0.9250684963222273
+    ],
+    [
+      "Lin2022TOSEM/overfitting/TBar/Closure/patch1-Closure-22-TBar-plausible.patch",
+      0,
+      0.9208342674965885
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jKali/Closure/patch1-Closure-22-jKali-plausible.patch",
+      0,
+      0.9154176868132461
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/GenProg/Closure/patch1-Closure-10-GenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/GenProg/Closure/patch1-Closure-112-GenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/GenProg/Closure/patch1-Closure-59-GenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/GenProg/Closure/patch1-Closure-67-GenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/GenProg/Closure/patch1-Closure-22-GenProg-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-21-Arja-plausible.patch",
+      0,
+      0.9727997564598225
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jKali/Closure/patch1-Closure-21-jKali-plausible.patch",
+      0,
+      0.9397010535082413
+    ],
+    [
+      "Lin2022TOSEM/overfitting/TBar/Closure/patch1-Closure-21-TBar-plausible.patch",
+      0,
+      0.9390774417388853
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jGenProg/Closure/patch1-Closure-21-jGenProg-plausible.patch",
+      0,
+      0.937829005159539
+    ],
+    [
+      "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-21-Kali-plausible.patch",
+      0,
+      0.9303943276289169
+    ],
+    [
+      "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-21-RSRepair-plausible.patch",
+      0,
+      0.9295100939766101
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jMutRepair/Closure/patch1-Closure-21-jMutRepair-plausible.patch",
+      0,
+      0.929456845196761
+    ],
+    [
+      "Lin2022TOSEM/overfitting/AVATAR/Closure/patch1-Closure-21-AVATAR-plausible.patch",
+      0,
+      0.9264891265915138
+    ],
+    [
+      "Lin2022TOSEM/overfitting/GenProg/Closure/patch1-Closure-21-GenProg-plausible.patch",
+      0,
+      0.9250684963222273
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SimFix/Closure/patch1-Closure-21-SimFix-plausible.patch",
+      0,
+      0.9214438278366545
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/GenProg/Closure/patch1-Closure-55-GenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/GenProg/Closure/patch1-Closure-78-GenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/GenProg/Closure/patch1-Closure-124-GenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/GenProg/Closure/patch1-Closure-114-GenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Lang/patch1-Lang-20-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Lang/patch1-Lang-7-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Lang/patch1-Lang-16-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Math/patch1-Math-40-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Math/patch1-Math-28-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Math/patch1-Math-95-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Math/patch1-Math-56-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Math/patch1-Math-74-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Math/patch1-Math-82-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Math/patch1-Math-81-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Math/patch1-Math-80-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Math/patch1-Math-85-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Math/patch1-Math-84-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Chart/patch1-Chart-19-Arja-plusible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Chart/patch1-Chart-1-Arja-plusible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Chart/patch1-Chart-25-Arja-plusible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Chart/patch1-Chart-7-Arja-plusible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Chart/patch1-Chart-3-Arja-plusible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Chart/patch1-Chart-5-Arja-plusible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Chart/patch1-Chart-13-Arja-plusible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Chart/patch1-Chart-15-Arja-plusible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Chart/patch1-Chart-14-Arja-plusible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-130-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-114-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-68-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-33-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-116-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-120-Arja-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-121-Arja-plausible.patch",
+      0,
+      0.9799787208071533
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-117-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-119-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-121-Arja-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-120-Arja-plausible.patch",
+      0,
+      0.9799787208071533
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-129-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-133-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-112-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-124-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-22-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-78-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-59-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-10-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-7-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-46-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-45-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-21-Arja-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/GenProg/Closure/patch1-Closure-22-GenProg-plausible.patch",
+      0,
+      0.9727997564598225
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jKali/Closure/patch1-Closure-22-jKali-plausible.patch",
+      0,
+      0.9583090194073894
+    ],
+    [
+      "Lin2022TOSEM/overfitting/TBar/Closure/patch1-Closure-22-TBar-plausible.patch",
+      0,
+      0.9450953374865492
+    ],
+    [
+      "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-22-RSRepair-plausible.patch",
+      0,
+      0.9388172754143521
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jGenProg/Closure/patch1-Closure-22-jGenProg-plausible.patch",
+      0,
+      0.9295461569965439
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SimFix/Closure/patch1-Closure-22-SimFix-plausible.patch",
+      0,
+      0.9248929441327182
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-1-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-67-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-75-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-125-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-8-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-55-Arja-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Chart-13-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-78-Nopol2015-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Lang-44-Nopol2017-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/ICSE18/patch1-Lang-58-Nopol2017-plausible.patch",
+      0,
+      0.9915020312153082
+    ],
+    [
+      "Lin2022TOSEM/overfitting/TBar/Lang/patch1-Lang-58-TBar-plausible.patch",
+      0,
+      0.9735084573988378
+    ],
+    [
+      "Lin2022TOSEM/correct/SimFix/Lang/patch1-Lang-58-SimFix.patch",
+      1,
+      0.9717179070912234
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-58-dev.patch",
+      1,
+      0.9705648843906013
+    ],
+    [
+      "Lin2022TOSEM/overfitting/AVATAR/Lang/patch1-Lang-58-AVATAR-plausible.patch",
+      0,
+      0.9681624418460647
+    ],
+    [
+      "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-58-kPAR-plausible.patch",
+      0,
+      0.9449133372306269
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Lang-53-Nopol2015-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-53-HDRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-105-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-4-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-80-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-69-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Lang-39-ACS-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-81-ACS-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-28-jGenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Time-14-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Time-11-jGenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Lang-58-Nopol2017-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/ICSE18/patch1-Lang-44-Nopol2017-plausible.patch",
+      0,
+      0.9915020312153082
+    ],
+    [
+      "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-44-kPAR-plausible.patch",
+      0,
+      0.972043178994425
+    ],
+    [
+      "Lin2022TOSEM/overfitting/TBar/Lang/patch1-Lang-44-TBar-plausible.patch",
+      0,
+      0.9716005981980822
+    ],
+    [
+      "Lin2022TOSEM/correct/ICSE18/patch1-Lang-44-Nopol2015.patch",
+      1,
+      0.9497446184130857
+    ],
+    [
+      "Lin2022TOSEM/overfitting/Nopol/Lang/patch1-Lang-44-Nopol-plausible.patch",
+      0,
+      0.9341915003635984
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-28-ACS-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-57-Nopol2015-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Chart-5-jKali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-87-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-32-jKali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Time-4-jGenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Time-4-jKali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-57-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-39-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Chart-13-Nopol2015-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-85-Nopol2015-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-81-jKali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Chart-7-jGenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-104-Nopol2015-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Chart-15-jKali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-78-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Lang-39-Nopol2015-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-71-Nopol2015-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Lang-46-Nopol2015-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-50-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-40-jKali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Time-11-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Lang-35-ACS-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-73-Nopol2015-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-97-ACS-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Chart-21-Nopol2015-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Time-19-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-33-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-24-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Chart-3-Nopol2015-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-81-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-88-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-88-Nopol2015-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Chart-1-jGenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-95-jGenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-80-jGenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-81-jGenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Time-11-Nopol2015-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Time-4-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Time-7-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-105-Nopol2015-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-85-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-2-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-97-Nopol2015-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-84-jGenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Chart-9-Nopol2017-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/FixMiner/Chart/patch1-Chart-17-FixMiner-plausible.patch",
+      0,
+      0.900450757819691
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Chart-15-jGenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-28-jKali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-41-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Chart-5-jGenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-8-jGenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-50-HDRepair-plausible.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-51-dev.patch",
+      1,
+      0.9020112923505245
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-84-jKali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Lang-51-Nopol2015-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Chart-25-jKali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-2-jGenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Chart-25-jGenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-82-Nopol2015-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Chart-26-Nopol2015-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-49-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-40-jGenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Chart-21-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Chart-26-jKali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Chart-25-Nopol2015-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-95-jKali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-58-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Chart-13-jGenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Lang-53-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-87-Nopol2015-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-85-HDRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Chart-25-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-33-Nopol2015-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Time-18-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Time-12-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-82-HDRepair-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SimFix/Math/patch1-Math-88-SimFix-plausible.patch",
+      0,
+      0.9372416245724863
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-2-jKali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-42-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-81-Nopol2015-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Chart-13-jKali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-40-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-58-Nopol2015-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-82-jGenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Chart-26-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-28-Nopol2017-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ACS/Math/patch1-Math-73-ACS-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ACS/Math/patch1-Math-93-ACS-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ACS/Math/patch2-Math-81-ACS-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ACS/Math/patch2-Math-97-ACS-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/ACS/Math/patch1-Math-4-ACS-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SOFix/Math/patch2-Math-2-SOFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jMutRepair/Lang/patch1-Lang-27-jMutRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jMutRepair/Lang/patch1-Lang-22-jMutRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jMutRepair/Math/patch1-Math-81-jMutRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jMutRepair/Math/patch1-Math-50-jMutRepair-plausible.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-51-dev.patch",
+      1,
+      0.9281391088718429
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/jMutRepair/Math/patch1-Math-28-jMutRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jMutRepair/Math/patch1-Math-80-jMutRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jMutRepair/Math/patch1-Math-52-jMutRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jMutRepair/Math/patch1-Math-2-jMutRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jMutRepair/Math/patch1-Math-57-jMutRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jMutRepair/Chart/patch1-Chart-25-jMutRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jMutRepair/Chart/patch1-Chart-26-jMutRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jMutRepair/Chart/patch1-Chart-7-jMutRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jMutRepair/Closure/patch1-Closure-21-jMutRepair-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/TBar/Closure/patch1-Closure-22-TBar-plausible.patch",
+      0,
+      0.9883721132217039
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SimFix/Closure/patch1-Closure-22-SimFix-plausible.patch",
+      0,
+      0.9351384448269755
+    ],
+    [
+      "Lin2022TOSEM/overfitting/GenProg/Closure/patch1-Closure-22-GenProg-plausible.patch",
+      0,
+      0.929456845196761
+    ],
+    [
+      "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-22-RSRepair-plausible.patch",
+      0,
+      0.9165939555779957
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jKali/Closure/patch1-Closure-22-jKali-plausible.patch",
+      0,
+      0.9106313216221519
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jGenProg/Closure/patch1-Closure-22-jGenProg-plausible.patch",
+      0,
+      0.900969804837333
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/jMutRepair/Closure/patch1-Closure-126-jMutRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Lang/patch1-Lang-20-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Lang/patch1-Lang-13-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Lang/patch1-Lang-59-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Lang/patch1-Lang-63-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Lang/patch1-Lang-39-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Lang/patch1-Lang-22-AVATAR-plausible.patch": [
+    [
+      "Lin2022TOSEM/correct/ACS/Math/patch2-Math-99-ACS.patch",
+      1,
+      0.9007062194239883
+    ],
+    [
+      "Lin2022TOSEM/correct/ICSE18/patch1-Math-99-ACS.patch",
+      1,
+      0.9005188213936866
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/AVATAR/Lang/patch1-Lang-58-AVATAR-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/TBar/Lang/patch1-Lang-44-TBar-plausible.patch",
+      0,
+      0.9720713296368673
+    ],
+    [
+      "Lin2022TOSEM/overfitting/ICSE18/patch1-Lang-44-Nopol2017-plausible.patch",
+      0,
+      0.9681624418460647
+    ],
+    [
+      "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-44-kPAR-plausible.patch",
+      0,
+      0.9679170514530724
+    ],
+    [
+      "Lin2022TOSEM/correct/ICSE18/patch1-Lang-44-Nopol2015.patch",
+      1,
+      0.945259430957112
+    ],
+    [
+      "Lin2022TOSEM/overfitting/Nopol/Lang/patch1-Lang-44-Nopol-plausible.patch",
+      0,
+      0.9320187593631195
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/AVATAR/Lang/patch1-Lang-51-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Math/patch1-Math-57-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Math/patch1-Math-62-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Math/patch1-Math-88-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Math/patch1-Math-82-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Math/patch1-Math-2-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Math/patch1-Math-6-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Math/patch1-Math-80-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Math/patch1-Math-84-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Math/patch1-Math-81-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Math/patch1-Math-95-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Math/patch1-Math-49-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Math/patch1-Math-78-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Math/patch1-Math-50-AVATAR-plausible.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-51-dev.patch",
+      1,
+      0.9027889281615548
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/AVATAR/Math/patch1-Math-104-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Chart/patch1-Chart-5-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Chart/patch1-Chart-13-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Chart/patch1-Chart-15-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Chart/patch1-Chart-25-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Chart/patch1-Chart-7-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Chart/patch1-Chart-26-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Chart/patch1-Chart-14-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Closure/patch1-Closure-48-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Closure/patch1-Closure-126-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Closure/patch1-Closure-12-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Closure/patch1-Closure-108-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Closure/patch1-Closure-22-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Closure/patch1-Closure-45-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Closure/patch1-Closure-66-AVATAR-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/AVATAR/Closure/patch1-Closure-21-AVATAR-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/TBar/Closure/patch1-Closure-22-TBar-plausible.patch",
+      0,
+      0.9840022245156439
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SimFix/Closure/patch1-Closure-22-SimFix-plausible.patch",
+      0,
+      0.9523708796526589
+    ],
+    [
+      "Lin2022TOSEM/overfitting/GenProg/Closure/patch1-Closure-22-GenProg-plausible.patch",
+      0,
+      0.9264891265915138
+    ],
+    [
+      "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-22-RSRepair-plausible.patch",
+      0,
+      0.9150161584361922
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jKali/Closure/patch1-Closure-22-jKali-plausible.patch",
+      0,
+      0.904834471735232
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/DynaMoth/Lang/patch1-Lang-51-DynaMoth-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/DynaMoth/Lang/patch1-Lang-63-DynaMoth-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/DynaMoth/Math/patch1-Math-58-DynaMoth-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/DynaMoth/Math/patch1-Math-82-DynaMoth-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/DynaMoth/Math/patch1-Math-105-DynaMoth-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/DynaMoth/Math/patch1-Math-32-DynaMoth-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/DynaMoth/Math/patch1-Math-49-DynaMoth-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/DynaMoth/Math/patch1-Math-81-DynaMoth-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/DynaMoth/Math/patch1-Math-8-DynaMoth-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/DynaMoth/Math/patch1-Math-80-DynaMoth-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/DynaMoth/Math/patch1-Math-71-DynaMoth-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/DynaMoth/Math/patch1-Math-20-DynaMoth-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/DynaMoth/Math/patch1-Math-85-DynaMoth-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/DynaMoth/Math/patch1-Math-41-DynaMoth-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/DynaMoth/Time/patch1-Time-11-DynaMoth-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/DynaMoth/Chart/patch1-Chart-25-DynaMoth-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/DynaMoth/Chart/patch1-Chart-15-DynaMoth-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/DynaMoth/Chart/patch1-Chart-13-DynaMoth-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/DynaMoth/Chart/patch1-Chart-5-DynaMoth-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/DynaMoth/Chart/patch1-Chart-18-DynaMoth-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/DynaMoth/Chart/patch1-Chart-1-DynaMoth-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jKali/Lang/patch1-Lang-22-jKali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jKali/Lang/patch1-Lang-27-jKali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jKali/Math/patch1-Math-29-jKali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jKali/Math/patch2-Math-2-jKali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jKali/Math/patch1-Math-80-jKali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jKali/Math/patch2-Math-32-jKali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jKali/Math/patch1-Math-71-jKali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jKali/Math/patch1-Math-49-jKali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jKali/Math/patch1-Math-8-jKali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jKali/Chart/patch1-Chart-1-jKali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jKali/Chart/patch2-Chart-13-jKali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jKali/Chart/patch2-Chart-5-jKali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jKali/Closure/patch1-Closure-101-jKali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jKali/Closure/patch1-Closure-21-jKali-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-22-RSRepair-plausible.patch",
+      0,
+      0.971563035288824
+    ],
+    [
+      "Lin2022TOSEM/overfitting/GenProg/Closure/patch1-Closure-22-GenProg-plausible.patch",
+      0,
+      0.9397010535082413
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jGenProg/Closure/patch1-Closure-22-jGenProg-plausible.patch",
+      0,
+      0.9374169485561592
+    ],
+    [
+      "Lin2022TOSEM/overfitting/TBar/Closure/patch1-Closure-22-TBar-plausible.patch",
+      0,
+      0.9343467436634404
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jKali/Closure/patch1-Closure-22-jKali-plausible.patch",
+      0,
+      0.9308621025542003
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SimFix/Closure/patch1-Closure-22-SimFix-plausible.patch",
+      0,
+      0.9060017168201707
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/jKali/Closure/patch1-Closure-22-jKali-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-21-Arja-plausible.patch",
+      0,
+      0.9583090194073894
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jGenProg/Closure/patch1-Closure-21-jGenProg-plausible.patch",
+      0,
+      0.9429156441348311
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jKali/Closure/patch1-Closure-21-jKali-plausible.patch",
+      0,
+      0.9308621025542003
+    ],
+    [
+      "Lin2022TOSEM/overfitting/TBar/Closure/patch1-Closure-21-TBar-plausible.patch",
+      0,
+      0.9251677921598455
+    ],
+    [
+      "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-21-RSRepair-plausible.patch",
+      0,
+      0.9198893352949385
+    ],
+    [
+      "Lin2022TOSEM/overfitting/GenProg/Closure/patch1-Closure-21-GenProg-plausible.patch",
+      0,
+      0.9154176868132461
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jMutRepair/Closure/patch1-Closure-21-jMutRepair-plausible.patch",
+      0,
+      0.9106313216221519
+    ],
+    [
+      "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-21-Kali-plausible.patch",
+      0,
+      0.9071165265803492
+    ],
+    [
+      "Lin2022TOSEM/overfitting/AVATAR/Closure/patch1-Closure-21-AVATAR-plausible.patch",
+      0,
+      0.904834471735232
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SimFix/Closure/patch1-Closure-21-SimFix-plausible.patch",
+      0,
+      0.9023609938199334
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/jKali/Closure/patch1-Closure-62-jKali-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/Jaid/Closure/patch1-Closure-63-Jaid-plausible.patch",
+      0,
+      0.9400697634135097
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/jKali/Closure/patch1-Closure-46-jKali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jKali/Closure/patch1-Closure-45-jKali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Lang/patch4-Lang-51-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Lang/patch2-Lang-61-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Lang/patch1-Lang-61-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Lang/patch2-Lang-51-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Lang/patch2-Lang-45-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Lang/patch3-Lang-55-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Lang/patch2-Lang-55-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Lang/patch1-Lang-45-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Lang/patch3-Lang-51-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Lang/patch1-Lang-51-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Lang/patch1-Lang-55-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Math/patch3-Math-85-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Math/patch2-Math-82-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Math/patch2-Math-85-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Math/patch1-Math-32-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Math/patch1-Math-82-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Math/patch2-Math-80-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Math/patch1-Math-80-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Math/patch4-Math-85-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Math/patch1-Math-85-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Math/patch3-Math-53-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Math/patch4-Math-82-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Math/patch3-Math-50-Jaid-plausible.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-51-dev.patch",
+      1,
+      0.9233171121244957
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/Jaid/Math/patch3-Math-80-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Math/patch1-Math-50-Jaid-plausible.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-51-dev.patch",
+      1,
+      0.920838176076454
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/Jaid/Math/patch2-Math-53-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Math/patch3-Math-82-Jaid-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SimFix/Math/patch1-Math-88-SimFix-plausible.patch",
+      0,
+      0.9132136304220329
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/Jaid/Math/patch4-Math-53-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Math/patch1-Math-53-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Chart/patch2-Chart-9-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Chart/patch2-Chart-26-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Chart/patch3-Chart-1-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Chart/patch3-Chart-9-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Chart/patch1-Chart-9-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Chart/patch1-Chart-26-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Chart/patch2-Chart-1-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Chart/patch1-Chart-1-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Closure/patch1-Closure-33-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Closure/patch2-Closure-33-Jaid-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Jaid/Closure/patch1-Closure-63-Jaid-plausible.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-62-dev.patch",
+      1,
+      0.9925024453774509
+    ],
+    [
+      "Lin2022TOSEM/correct/AVATAR/Closure/patch1-Closure-62-AVATAR.patch",
+      1,
+      0.9912551701187905
+    ],
+    [
+      "Lin2022TOSEM/overfitting/Cardumen/Closure/patch1-Closure-62-Cardumen-plausible.patch",
+      0,
+      0.9508702999141645
+    ],
+    [
+      "Lin2022TOSEM/overfitting/kPAR/Closure/patch1-Closure-62-kPAR-plausible.patch",
+      0,
+      0.9431184008010921
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jKali/Closure/patch1-Closure-62-jKali-plausible.patch",
+      0,
+      0.9400697634135097
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/RSRepair/Lang/patch1-Lang-13-RSRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/RSRepair/Lang/patch1-Lang-7-RSRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/RSRepair/Math/patch1-Math-103-RSRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/RSRepair/Math/patch1-Math-40-RSRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/RSRepair/Math/patch1-Math-81-RSRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/RSRepair/Math/patch1-Math-95-RSRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/RSRepair/Math/patch1-Math-84-RSRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/RSRepair/Math/patch1-Math-28-RSRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/RSRepair/Math/patch1-Math-80-RSRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/RSRepair/Math/patch1-Math-33-RSRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/RSRepair/Math/patch1-Math-85-RSRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/RSRepair/Math/patch1-Math-58-RSRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/RSRepair/Chart/patch1-Chart-25-RSRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/RSRepair/Chart/patch1-Chart-5-RSRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/RSRepair/Chart/patch1-Chart-12-RSRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/RSRepair/Chart/patch1-Chart-13-RSRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-121-RSRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-120-RSRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-10-RSRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-59-RSRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-67-RSRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-55-RSRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-33-RSRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-78-RSRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-21-RSRepair-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-22-RSRepair-plausible.patch",
+      0,
+      0.9641296775002106
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jGenProg/Closure/patch1-Closure-22-jGenProg-plausible.patch",
+      0,
+      0.9305948572160088
+    ],
+    [
+      "Lin2022TOSEM/overfitting/GenProg/Closure/patch1-Closure-22-GenProg-plausible.patch",
+      0,
+      0.9295100939766101
+    ],
+    [
+      "Lin2022TOSEM/overfitting/TBar/Closure/patch1-Closure-22-TBar-plausible.patch",
+      0,
+      0.9208899371303686
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jKali/Closure/patch1-Closure-22-jKali-plausible.patch",
+      0,
+      0.9198893352949385
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-114-RSRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-22-RSRepair-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/jKali/Closure/patch1-Closure-21-jKali-plausible.patch",
+      0,
+      0.971563035288824
+    ],
+    [
+      "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-21-RSRepair-plausible.patch",
+      0,
+      0.9641296775002106
+    ],
+    [
+      "Lin2022TOSEM/overfitting/GenProg/Closure/patch1-Closure-21-GenProg-plausible.patch",
+      0,
+      0.9573620381222315
+    ],
+    [
+      "Lin2022TOSEM/overfitting/TBar/Closure/patch1-Closure-21-TBar-plausible.patch",
+      0,
+      0.9450737404033122
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jGenProg/Closure/patch1-Closure-21-jGenProg-plausible.patch",
+      0,
+      0.9398714597502316
+    ],
+    [
+      "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-21-Arja-plausible.patch",
+      0,
+      0.9388172754143521
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SimFix/Closure/patch1-Closure-21-SimFix-plausible.patch",
+      0,
+      0.9200176496774217
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jMutRepair/Closure/patch1-Closure-21-jMutRepair-plausible.patch",
+      0,
+      0.9165939555779957
+    ],
+    [
+      "Lin2022TOSEM/overfitting/AVATAR/Closure/patch1-Closure-21-AVATAR-plausible.patch",
+      0,
+      0.9150161584361922
+    ],
+    [
+      "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-21-Kali-plausible.patch",
+      0,
+      0.9141847019596416
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-61-RSRepair-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-76-Kali-plausible.patch",
+      0,
+      0.9805649594028868
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-112-RSRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-124-RSRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-75-RSRepair-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Lang/patch1-Lang-61-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Lang/patch1-Lang-27-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Lang/patch1-Lang-1-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Lang/patch1-Lang-16-SimFix-plausible.patch": [
+    [
+      "Lin2022TOSEM/correct/kPAR/Lang/patch1-Lang-7-kPAR.patch",
+      1,
+      0.916554431642396
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/SimFix/Lang/patch1-Lang-45-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Lang/patch1-Lang-10-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Lang/patch1-Lang-12-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Lang/patch1-Lang-41-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Lang/patch1-Lang-63-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Lang/patch1-Lang-50-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Math/patch1-Math-84-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Math/patch1-Math-73-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Math/patch1-Math-1-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Math/patch1-Math-63-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Math/patch1-Math-43-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Math/patch1-Math-80-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Math/patch1-Math-50-SimFix-plausible.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-51-dev.patch",
+      1,
+      0.9315425766136988
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/SimFix/Math/patch1-Math-85-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Math/patch1-Math-6-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Math/patch1-Math-69-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Math/patch1-Math-81-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Math/patch1-Math-44-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Math/patch1-Math-88-SimFix-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SketchFix/Math/patch2-Math-82-SketchFix-plausible.patch",
+      0,
+      0.9382126067759986
+    ],
+    [
+      "Lin2022TOSEM/overfitting/ICSE18/patch1-Math-82-HDRepair-plausible.patch",
+      0,
+      0.9372416245724863
+    ],
+    [
+      "Lin2022TOSEM/overfitting/Jaid/Math/patch3-Math-82-Jaid-plausible.patch",
+      0,
+      0.9132136304220329
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/SimFix/Math/patch1-Math-82-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Math/patch1-Math-8-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Chart/patch1-Chart-12-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Chart/patch1-Chart-3-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Chart/patch1-Chart-18-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Chart/patch1-Chart-22-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Chart/patch1-Chart-25-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Closure/patch1-Closure-109-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Closure/patch1-Closure-107-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Closure/patch1-Closure-22-SimFix-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SimFix/Closure/patch1-Closure-21-SimFix-plausible.patch",
+      0,
+      0.9676467230908415
+    ],
+    [
+      "Lin2022TOSEM/overfitting/AVATAR/Closure/patch1-Closure-21-AVATAR-plausible.patch",
+      0,
+      0.9523708796526589
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jMutRepair/Closure/patch1-Closure-21-jMutRepair-plausible.patch",
+      0,
+      0.9351384448269755
+    ],
+    [
+      "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-21-Kali-plausible.patch",
+      0,
+      0.9271430306598315
+    ],
+    [
+      "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-21-Arja-plausible.patch",
+      0,
+      0.9248929441327182
+    ],
+    [
+      "Lin2022TOSEM/overfitting/TBar/Closure/patch1-Closure-21-TBar-plausible.patch",
+      0,
+      0.9117936554504312
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jKali/Closure/patch1-Closure-21-jKali-plausible.patch",
+      0,
+      0.9060017168201707
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/SimFix/Closure/patch1-Closure-21-SimFix-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/TBar/Closure/patch1-Closure-22-TBar-plausible.patch",
+      0,
+      0.9738601639922926
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SimFix/Closure/patch1-Closure-22-SimFix-plausible.patch",
+      0,
+      0.9676467230908415
+    ],
+    [
+      "Lin2022TOSEM/overfitting/GenProg/Closure/patch1-Closure-22-GenProg-plausible.patch",
+      0,
+      0.9214438278366545
+    ],
+    [
+      "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-22-RSRepair-plausible.patch",
+      0,
+      0.9200176496774217
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jKali/Closure/patch1-Closure-22-jKali-plausible.patch",
+      0,
+      0.9023609938199334
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/SimFix/Closure/patch1-Closure-46-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Closure/patch1-Closure-57-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Closure/patch1-Closure-38-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Closure/patch1-Closure-108-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Closure/patch1-Closure-14-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Closure/patch1-Closure-106-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Closure/patch1-Closure-26-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SimFix/Closure/patch1-Closure-126-SimFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SketchFix/Math/patch1-Math-33-SketchFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SketchFix/Math/patch2-Math-82-SketchFix-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SimFix/Math/patch1-Math-88-SimFix-plausible.patch",
+      0,
+      0.9382126067759986
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/SketchFix/Math/patch1-Math-82-SketchFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SketchFix/Math/patch1-Math-70-SketchFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SketchFix/Math/patch2-Math-70-SketchFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SketchFix/Chart/patch1-Chart-1-SketchFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/SketchFix/Chart/patch2-Chart-1-SketchFix-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Math/patch1-Math-95-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Math/patch1-Math-81-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Math/patch1-Math-84-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Math/patch1-Math-31-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Math/patch1-Math-80-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Math/patch1-Math-2-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Chart/patch1-Chart-25-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Chart/patch1-Chart-1-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Chart/patch1-Chart-26-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Chart/patch1-Chart-15-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Chart/patch1-Chart-12-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Chart/patch1-Chart-5-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-3-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-76-Kali-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-61-RSRepair-plausible.patch",
+      0,
+      0.9805649594028868
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-78-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-127-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-125-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-21-Kali-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/TBar/Closure/patch1-Closure-22-TBar-plausible.patch",
+      0,
+      0.9717323920714976
+    ],
+    [
+      "Lin2022TOSEM/overfitting/GenProg/Closure/patch1-Closure-22-GenProg-plausible.patch",
+      0,
+      0.9303943276289169
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SimFix/Closure/patch1-Closure-22-SimFix-plausible.patch",
+      0,
+      0.9271430306598315
+    ],
+    [
+      "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-22-RSRepair-plausible.patch",
+      0,
+      0.9141847019596416
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jKali/Closure/patch1-Closure-22-jKali-plausible.patch",
+      0,
+      0.9071165265803492
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-75-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-22-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-129-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-68-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-119-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-7-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-59-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-117-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-112-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-55-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-67-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-1-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-130-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-122-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-64-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-10-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-33-Kali-plausible.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-35-dev.patch",
+      1,
+      0.9226601077997946
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/Kali/Closure/patch1-Closure-124-Kali-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jGenProg/Lang/patch1-Lang-27-jGenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jGenProg/Lang/patch1-Lang-39-jGenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jGenProg/Math/patch1-Math-85-jGenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jGenProg/Math/patch1-Math-50-jGenProg-plausible.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-51-dev.patch",
+      1,
+      0.9040234917814951
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/jGenProg/Math/patch1-Math-60-jGenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jGenProg/Math/patch2-Math-95-jGenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jGenProg/Math/patch2-Math-81-jGenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jGenProg/Math/patch1-Math-73-jGenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jGenProg/Math/patch2-Math-84-jGenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jGenProg/Math/patch2-Math-8-jGenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jGenProg/Chart/patch2-Chart-25-jGenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jGenProg/Chart/patch1-Chart-3-jGenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jGenProg/Chart/patch2-Chart-13-jGenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jGenProg/Chart/patch2-Chart-5-jGenProg-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/jGenProg/Closure/patch1-Closure-21-jGenProg-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/jGenProg/Closure/patch1-Closure-22-jGenProg-plausible.patch",
+      0,
+      0.9934114324153374
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jKali/Closure/patch1-Closure-22-jKali-plausible.patch",
+      0,
+      0.9429156441348311
+    ],
+    [
+      "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-22-RSRepair-plausible.patch",
+      0,
+      0.9398714597502316
+    ],
+    [
+      "Lin2022TOSEM/overfitting/GenProg/Closure/patch1-Closure-22-GenProg-plausible.patch",
+      0,
+      0.937829005159539
+    ],
+    [
+      "Lin2022TOSEM/overfitting/TBar/Closure/patch1-Closure-22-TBar-plausible.patch",
+      0,
+      0.9000428358802509
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/jGenProg/Closure/patch1-Closure-22-jGenProg-plausible.patch": [
+    [
+      "Lin2022TOSEM/overfitting/jGenProg/Closure/patch1-Closure-21-jGenProg-plausible.patch",
+      0,
+      0.9934114324153374
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jKali/Closure/patch1-Closure-21-jKali-plausible.patch",
+      0,
+      0.9374169485561592
+    ],
+    [
+      "Lin2022TOSEM/overfitting/TBar/Closure/patch1-Closure-21-TBar-plausible.patch",
+      0,
+      0.936465690404425
+    ],
+    [
+      "Lin2022TOSEM/overfitting/GenProg/Closure/patch1-Closure-21-GenProg-plausible.patch",
+      0,
+      0.9363174890857204
+    ],
+    [
+      "Lin2022TOSEM/overfitting/RSRepair/Closure/patch1-Closure-21-RSRepair-plausible.patch",
+      0,
+      0.9305948572160088
+    ],
+    [
+      "Lin2022TOSEM/overfitting/Arja/Closure/patch1-Closure-21-Arja-plausible.patch",
+      0,
+      0.9295461569965439
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jMutRepair/Closure/patch1-Closure-21-jMutRepair-plausible.patch",
+      0,
+      0.900969804837333
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/CapGen/Lang/patch3-Lang-43-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Lang/patch2-Lang-59-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Lang/patch9-Lang-59-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Lang/patch2-Lang-43-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Lang/patch13-Lang-59-CapGen-plausible.patch": [
+    [
+      "Lin2022TOSEM/correct/TBar/Lang/patch1-Lang-47-TBar.patch",
+      1,
+      0.9522361902480719
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-47-dev.patch",
+      1,
+      0.9360937960225656
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/CapGen/Lang/patch1-Lang-43-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Lang/patch4-Lang-59-CapGen-plausible.patch": [
+    [
+      "Lin2022TOSEM/correct/TBar/Lang/patch1-Lang-47-TBar.patch",
+      1,
+      0.9412199231019307
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-47-dev.patch",
+      1,
+      0.9262187325684554
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/CapGen/Lang/patch1-Lang-59-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Lang/patch12-Lang-59-CapGen-plausible.patch": [
+    [
+      "Lin2022TOSEM/correct/TBar/Lang/patch1-Lang-47-TBar.patch",
+      1,
+      0.9523402015814219
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-47-dev.patch",
+      1,
+      0.9356516136645711
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/CapGen/Lang/patch6-Lang-59-CapGen-plausible.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-47-dev.patch",
+      1,
+      0.9264962286644155
+    ],
+    [
+      "Lin2022TOSEM/correct/TBar/Lang/patch1-Lang-47-TBar.patch",
+      1,
+      0.9141621646603276
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/CapGen/Lang/patch10-Lang-59-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Lang/patch7-Lang-59-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Lang/patch11-Lang-59-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Lang/patch8-Lang-59-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Lang/patch3-Lang-59-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Lang/patch5-Lang-59-CapGen-plausible.patch": [
+    [
+      "Lin2022TOSEM/correct/TBar/Lang/patch1-Lang-47-TBar.patch",
+      1,
+      0.9412494697315924
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-47-dev.patch",
+      1,
+      0.926607018416527
+    ]
+  ],
+  "Lin2022TOSEM/overfitting/CapGen/Math/patch6-Math-80-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Math/patch3-Math-63-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Math/patch8-Math-63-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Math/patch1-Math-85-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Math/patch7-Math-80-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Math/patch2-Math-63-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Math/patch7-Math-63-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Math/patch3-Math-85-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Math/patch8-Math-80-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Math/patch4-Math-63-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Math/patch6-Math-63-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Math/patch1-Math-5-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Math/patch9-Math-80-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Math/patch2-Math-80-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Math/patch2-Math-5-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Math/patch3-Math-5-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Math/patch1-Math-63-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Math/patch2-Math-53-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Math/patch5-Math-80-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Math/patch5-Math-63-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Math/patch3-Math-80-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Math/patch2-Math-85-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Math/patch1-Math-80-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Math/patch4-Math-80-CapGen-plausible.patch": [],
+  "Lin2022TOSEM/overfitting/CapGen/Math/patch10-Math-80-CapGen-plausible.patch": []
+}

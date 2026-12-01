@@ -1,0 +1,29 @@
+--- src/main/java/org/apache/commons/math/distribution/NormalDistributionImpl.java	2025-12-17 19:13:16.916000000 +0800
++++ src/main/java/org/apache/commons/math/distribution/NormalDistributionImpl.java	2026-01-22 14:00:34.617378617 +0800
+@@ -123,20 +123,21 @@
+      */
+     public double cumulativeProbability(double x) throws MathException {
+         final double dev = x - mean;
++    if (Double.isInfinite(x) || x == Double.MAX_VALUE || x == -Double.MAX_VALUE) {
++        return (x < mean) ? 0.0 : 1.0;
++    }
+         try {
+-        return 0.5 * (1.0 + Erf.erf((dev) /
+-                    (standardDeviation * FastMath.sqrt(2.0))));
++        return 0.5 * (1.0 + Erf.erf((dev) / (standardDeviation * FastMath.sqrt(2.0))));
+         } catch (MaxIterationsExceededException ex) {
+-            if (x < (mean - 20 * standardDeviation)) { // JDK 1.5 blows at 38
++        if (x < (mean - 20 * standardDeviation)) {
+                 return 0;
+             } else if (x > (mean + 20 * standardDeviation)) {
+                 return 1;
+             } else {
+-                throw ex;
++            throw new MathException("Convergence failed for input: " + x, ex);
+             }
+         }
+     }
+-
+     /**
+      * Return the absolute accuracy setting of the solver used to estimate
+      * inverse cumulative probabilities.

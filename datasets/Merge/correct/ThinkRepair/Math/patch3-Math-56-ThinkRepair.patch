@@ -1,0 +1,45 @@
+--- src/main/java/org/apache/commons/math/util/MultidimensionalCounter.java	2025-12-17 19:13:00.411000000 +0800
++++ src/main/java/org/apache/commons/math/util/MultidimensionalCounter.java	2026-01-22 14:10:18.178389727 +0800
+@@ -214,9 +214,8 @@
+      * {@code 0} and the value returned by {@link #getSize()} (excluded).
+      */
+     public int[] getCounts(int index) {
+-        if (index < 0 ||
+-            index >= totalSize) {
+-            throw new OutOfRangeException(index, 0, totalSize);
++    if (index < 0 || index >= totalSize) {
++        throw new OutOfRangeException(index, 0, totalSize - 1);
+         }
+ 
+         final int[] indices = new int[dimension];
+@@ -225,26 +224,19 @@
+         for (int i = 0; i < last; i++) {
+             int idx = 0;
+             final int offset = uniCounterOffset[i];
+-            while (count <= index) {
++        // Correctly accumulate count until next addition would exceed index
++        while (count + offset <= index) {
+                 count += offset;
+                 ++idx;
+             }
+-            --idx;
+-            count -= offset;
+             indices[i] = idx;
+         }
+ 
+-        int idx = 1;
+-        while (count < index) {
+-            count += idx;
+-            ++idx;
+-        }
+-        --idx;
+-        indices[last] = idx;
++    // Handle the last dimension correctly without loop that causes timeout
++    indices[last] = index - count;
+ 
+         return indices;
+     }
+-
+     /**
+      * Convert to unidimensional counter.
+      *

@@ -1,0 +1,45 @@
+--- src/main/java/org/apache/commons/lang3/StringUtils.java	2025-12-17 19:08:02.730000000 +0800
++++ src/main/java/org/apache/commons/lang3/StringUtils.java	2026-01-22 14:10:14.826389663 +0800
+@@ -1441,21 +1441,36 @@
+ 		if (isEmpty(cs) || ArrayUtils.isEmpty(searchChars)) {
+ 			return false;
+ 		}
+-		int csLength = cs.length();
+-		int searchLength = searchChars.length;
++    final int csLength = cs.length();
++    final int searchLength = searchChars.length;
++    outer:
+ 		for (int i = 0; i < csLength; i++) {
+-			char ch = cs.charAt(i);
++        final char ch = cs.charAt(i);
++        // Check for supplementary character pair
++        if (Character.isHighSurrogate(ch) && i + 1 < csLength) {
++            char ch2 = cs.charAt(i + 1);
++            if (Character.isLowSurrogate(ch2)) {
++                int codePoint = Character.toCodePoint(ch, ch2);
++                // Because searchChars is a char array, supplementary characters are represented as surrogate pairs too,
++                // so we must check if searchChars contains ch and ch2 in consecutive indices
++                for (int j = 0; j < searchLength - 1; j++) {
++                    if (searchChars[j] == ch && searchChars[j + 1] == ch2) {
++                        return true;
++                    }
++                }
++                i++; // skip low surrogate
++                continue outer;
++            }
++        }
++        // Non supplementary char, simple check
+ 			for (int j = 0; j < searchLength; j++) {
+ 				if (searchChars[j] == ch) {
+-						// ch is a supplementary character
+-						// ch is in the Basic Multilingual Plane
+ 						return true;
+ 				}
+ 			}
+ 		}
+ 		return false;
+ 	}
+-
+     /**
+      * <p>
+      * Checks if the CharSequence contains any character in the given set of characters.

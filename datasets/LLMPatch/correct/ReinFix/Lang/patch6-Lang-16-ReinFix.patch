@@ -1,0 +1,28 @@
+--- src/main/java/org/apache/commons/lang3/math/NumberUtils.java	2025-12-17 19:07:12.140000000 +0800
++++ src/main/java/org/apache/commons/lang3/math/NumberUtils.java	2026-01-22 14:00:31.773378562 +0800
+@@ -455,8 +455,8 @@
+             // a wrong value.
+             return null;
+         }
+-        if (str.startsWith("0x") || str.startsWith("-0x")) {
+-            return createInteger(str);
++    if (str.matches("(?i)^(-)?0x[0-9a-f]+$")) { /* bug is here */
++        return createHexInteger(str);
+         }   
+         char lastChar = str.charAt(str.length() - 1);
+         String mant;
+@@ -593,6 +593,14 @@
+         }
+     }
+ 
++public static Integer createHexInteger(String str) {
++    boolean negative = str.startsWith("-");
++    if (negative) {
++        str = str.substring(1);
++    }
++    int value = Integer.parseUnsignedInt(str.replaceFirst("(?i)^0x", ""), 16);
++    return negative ? -value : value;
++}
+     /**
+      * <p>Utility method for {@link #createNumber(java.lang.String)}.</p>
+      *

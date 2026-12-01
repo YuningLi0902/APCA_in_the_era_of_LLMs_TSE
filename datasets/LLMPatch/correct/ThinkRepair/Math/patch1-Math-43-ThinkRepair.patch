@@ -1,0 +1,24 @@
+--- src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java	2025-12-17 19:12:15.450000000 +0800
++++ src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java	2026-01-22 14:10:17.801389720 +0800
+@@ -155,18 +155,17 @@
+         secondMoment.increment(value);
+         // If mean, variance or geomean have been overridden,
+         // need to increment these
+-        if (!(meanImpl instanceof Mean)) {
++    if (meanImpl != mean) {
+             meanImpl.increment(value);
+         }
+-        if (!(varianceImpl instanceof Variance)) {
++    if (varianceImpl != variance) {
+             varianceImpl.increment(value);
+         }
+-        if (!(geoMeanImpl instanceof GeometricMean)) {
++    if (geoMeanImpl != geoMean) {
+             geoMeanImpl.increment(value);
+         }
+         n++;
+     }
+-
+     /**
+      * Returns the number of available values
+      * @return The number of available values

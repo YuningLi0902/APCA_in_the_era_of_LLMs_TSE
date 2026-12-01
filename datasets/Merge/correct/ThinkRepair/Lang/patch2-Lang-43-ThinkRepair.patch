@@ -1,0 +1,47 @@
+--- src/java/org/apache/commons/lang/text/ExtendedMessageFormat.java	2025-12-17 19:08:36.980000000 +0800
++++ src/java/org/apache/commons/lang/text/ExtendedMessageFormat.java	2026-01-22 14:10:15.536389677 +0800
+@@ -418,21 +418,31 @@
+             StringBuffer appendTo, boolean escapingOn) {
+         int start = pos.getIndex();
+         char[] c = pattern.toCharArray();
++
++    // Fix the initial condition:
++    // Original buggy line returned appendTo immediately if escapingOn && c[start] == QUOTE,
++    // which does not advance the index or handle the quote properly.
++    // Fix is to advance pos index by 1 and append the quote char to appendTo if not null.
+         if (escapingOn && c[start] == QUOTE) {
++        pos.setIndex(start + 1);
+             return appendTo == null ? null : appendTo.append(QUOTE);
+         }
++
+         int lastHold = start;
+-        for (int i = pos.getIndex(); i < pattern.length(); i++) {
+-            if (escapingOn && pattern.substring(i).startsWith(ESCAPED_QUOTE)) {
+-                appendTo.append(c, lastHold, pos.getIndex() - lastHold).append(
+-                        QUOTE);
++    for (int i = pos.getIndex(); i < pattern.length(); i = pos.getIndex()) {
++        if (escapingOn && pattern.startsWith(ESCAPED_QUOTE, i)) {
++            // Append the segment before the escaped quote, then the quote char,
++            // update the index correctly
++            appendTo.append(c, lastHold, i - lastHold).append(QUOTE);
+                 pos.setIndex(i + ESCAPED_QUOTE.length());
+                 lastHold = pos.getIndex();
+                 continue;
+             }
+-            switch (c[pos.getIndex()]) {
++        char ch = c[pos.getIndex()];
++        switch (ch) {
+             case QUOTE:
+                 next(pos);
++            // Append everything from lastHold to current index (inclusive of closing quote)
+                 return appendTo == null ? null : appendTo.append(c, lastHold,
+                         pos.getIndex() - lastHold);
+             default:
+@@ -442,7 +452,6 @@
+         throw new IllegalArgumentException(
+                 "Unterminated quoted string at position " + start);
+     }
+-
+     /**
+      * Consume quoted string only
+      * 

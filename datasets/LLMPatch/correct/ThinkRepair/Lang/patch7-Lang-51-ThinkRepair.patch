@@ -1,0 +1,23 @@
+--- src/java/org/apache/commons/lang/BooleanUtils.java	2025-12-17 19:09:02.520000000 +0800
++++ src/java/org/apache/commons/lang/BooleanUtils.java	2026-01-22 14:10:15.722389680 +0800
+@@ -679,6 +679,7 @@
+                         (str.charAt(1) == 'E' || str.charAt(1) == 'e') &&
+                         (str.charAt(2) == 'S' || str.charAt(2) == 's');
+                 }
++            return false;  // Added missing return here
+             }
+             case 4: {
+                 char ch = str.charAt(0);
+@@ -694,11 +695,11 @@
+                         (str.charAt(2) == 'U' || str.charAt(2) == 'u') &&
+                         (str.charAt(3) == 'E' || str.charAt(3) == 'e');
+                 }
++            return false;  // Added missing return here
+             }
+         }
+         return false;
+     }
+-    
+ //    public static void main(String[] args) {
+ //        long start = System.currentTimeMillis();
+ //        boolean flag = true;

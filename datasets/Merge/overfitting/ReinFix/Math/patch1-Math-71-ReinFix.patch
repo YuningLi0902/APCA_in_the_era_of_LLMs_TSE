@@ -1,0 +1,81 @@
+--- src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java	2025-12-21 15:53:32.382000000 +0800
++++ src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java	2026-01-22 14:25:36.110407204 +0800
+@@ -271,7 +271,6 @@
+           }
+ 
+           computeDerivatives(stepStart + c[k-1] * stepSize, yTmp, yDotK[k]);
+-
+         }
+ 
+         // estimate the state at the end of the step
+@@ -297,6 +296,8 @@
+                   // it is so small (much probably exactly 0 due to limited accuracy)
+                   // that the code above would fail handling it.
+                   // So we set up an artificial 0 size step by copying states
++                System.arraycopy(y, 0, yTmp, 0, y.length);
++                stepSize = dt;
+                   loop     = false;
+               } else {
+                   // reject the step to match exactly the next switch time
+@@ -309,8 +310,7 @@
+ 
+         } else {
+           // reject the step and attempt to reduce error by stepsize control
+-          final double factor =
+-              Math.min(maxGrowth,
++        final double factor = Math.min(maxGrowth,
+                        Math.max(minReduction, safety * Math.pow(error, exp)));
+           hNew = filterStep(stepSize * factor, forward, false);
+         }
+@@ -362,9 +362,7 @@
+     final double stopTime = stepStart;
+     resetInternalState();
+     return stopTime;
+-
+   }
+-
+   /** Get the minimal reduction factor for stepsize control.
+    * @return minimal reduction factor
+    */
+--- src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaIntegrator.java	2025-12-21 15:53:32.382000000 +0800
++++ src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaIntegrator.java	2026-01-22 14:25:36.110407204 +0800
+@@ -155,7 +155,6 @@
+           }
+ 
+           computeDerivatives(stepStart + c[k-1] * stepSize, yTmp, yDotK[k]);
+-
+         }
+ 
+         // estimate the state at the end of the step
+@@ -177,6 +176,8 @@
+                 // it is so small (much probably exactly 0 due to limited accuracy)
+                 // that the code above would fail handling it.
+                 // So we set up an artificial 0 size step by copying states
++              System.arraycopy(y, 0, yTmp, 0, y.length);
++              stepSize = dt;
+                 loop     = false;
+             } else {
+                 // reject the step to match exactly the next switch time
+@@ -202,21 +203,18 @@
+       stepStart = nextStep;
+ 
+       if (manager.reset(stepStart, y) && ! lastStep) {
+-        // some events handler has triggered changes that
++      // some event handler has triggered changes that
+         // invalidate the derivatives, we need to recompute them
+         computeDerivatives(stepStart, y, yDotK[0]);
+       }
+ 
+       // make sure step size is set to default before next step
+       stepSize = forward ? step : -step;
+-
+     }
+ 
+     final double stopTime = stepStart;
+     stepStart = Double.NaN;
+     stepSize  = Double.NaN;
+     return stopTime;
+-
+   }
+-
+ }

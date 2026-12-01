@@ -1,0 +1,44 @@
+--- src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java	2025-12-17 19:09:53.811000000 +0800
++++ src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java	2026-01-22 14:00:33.568378597 +0800
+@@ -1391,6 +1391,31 @@
+         add(tmp1, 0, tmp2, 0, tmp2, 0);                 // x^2 + y^2
+         rootN(tmp2, 0, 2, tmp1, 0);                     // r = sqrt(x^2 + y^2)
+ 
++    // Handle special cases
++    if (y[yOffset] == 0.0 && x[xOffset] == 0.0) {
++        result[resultOffset] = ((1 / y[yOffset] > 0) ? 
++                                ((1 / x[xOffset] > 0) ? 0 : Math.PI) : 
++                                ((1 / x[xOffset] > 0) ? -0.0 : -Math.PI));
++        return;
++    }
++
++    if (Double.isInfinite(y[yOffset]) && Double.isInfinite(x[xOffset])) {
++        result[resultOffset] = ((y[yOffset] > 0) ? 
++                                ((x[xOffset] > 0) ? Math.PI / 4 : 3 * Math.PI / 4) : 
++                                ((x[xOffset] > 0) ? -Math.PI / 4 : -3 * Math.PI / 4));
++        return;
++    }
++
++    if (Double.isInfinite(y[yOffset])) {
++        result[resultOffset] = (y[yOffset] > 0) ? Math.PI / 2 : -Math.PI / 2;
++        return;
++    }
++
++    if (Double.isInfinite(x[xOffset])) {
++        result[resultOffset] = (x[xOffset] > 0) ? 0.0 : Math.PI;
++        return;
++    }
++
+         if (x[xOffset] >= 0) {
+ 
+             // compute atan2(y, x) = 2 atan(y / (r + x))
+@@ -1416,9 +1441,7 @@
+         }
+ 
+         // fix value to take special cases (+0/+0, +0/-0, -0/+0, -0/-0, +/-infinity) correctly
+-
+     }
+-
+     /** Compute hyperbolic cosine of a derivative structure.
+      * @param operand array holding the operand
+      * @param operandOffset offset of the operand in its array

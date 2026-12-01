@@ -1,0 +1,34 @@
+--- src/java/org/apache/commons/lang/text/StrBuilder.java	2025-12-21 15:51:55.894000000 +0800
++++ src/java/org/apache/commons/lang/text/StrBuilder.java	2026-01-22 14:25:34.087407165 +0800
+@@ -1670,14 +1670,13 @@
+      */
+     public boolean contains(char ch) {
+         char[] thisBuf = buffer;
+-        for (int i = 0; i < thisBuf.length; i++) {
++    for (int i = 0; i < size && i < thisBuf.length; i++) { // fix bug here
+             if (thisBuf[i] == ch) {
+                 return true;
+             }
+         }
+         return false;
+     }
+-
+     /**
+      * Checks if the string builder contains the specified string.
+      *
+@@ -1727,14 +1726,13 @@
+             return -1;
+         }
+         char[] thisBuf = buffer;
+-        for (int i = startIndex; i < thisBuf.length; i++) {
++    for (int i = startIndex; i < size && i < thisBuf.length; i++) { // fix bug here
+             if (thisBuf[i] == ch) {
+                 return i;
+             }
+         }
+         return -1;
+     }
+-
+     /**
+      * Searches the string builder to find the first reference to the specified string.
+      * <p>

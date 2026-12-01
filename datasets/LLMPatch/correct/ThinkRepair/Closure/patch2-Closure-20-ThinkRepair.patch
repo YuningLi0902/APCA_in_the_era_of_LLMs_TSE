@@ -1,0 +1,24 @@
+--- src/com/google/javascript/jscomp/PeepholeSubstituteAlternateSyntax.java	2025-12-17 19:03:16.433000000 +0800
++++ src/com/google/javascript/jscomp/PeepholeSubstituteAlternateSyntax.java	2026-01-22 14:10:12.054389611 +0800
+@@ -217,7 +217,9 @@
+       // slightly different semantics than '' + (a). See
+       // http://code.google.com/p/closure-compiler/issues/detail?id=759
+       Node value = callTarget.getNext();
+-      if (value != null) {
++    // Check that there is exactly one argument (value) and no additional arguments
++    if (value != null && value.getNext() == null) {
++      if (NodeUtil.isImmutableValue(value)) {
+         Node addition = IR.add(
+             IR.string("").srcref(callTarget),
+             value.detachFromParent());
+@@ -226,9 +228,9 @@
+         return addition;
+       }
+     }
++  }
+     return n;
+   }
+-
+   private Node tryFoldImmediateCallToBoundFunction(Node n) {
+     // Rewriting "(fn.bind(a,b))()" to "fn.call(a,b)" makes it inlinable
+     Preconditions.checkState(n.isCall());

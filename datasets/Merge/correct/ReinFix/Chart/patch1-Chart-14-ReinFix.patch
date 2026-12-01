@@ -1,0 +1,134 @@
+--- source/org/jfree/chart/plot/CategoryPlot.java	2025-12-21 15:48:52.856000000 +0800
++++ source/org/jfree/chart/plot/CategoryPlot.java	2026-01-22 14:25:25.754407007 +0800
+@@ -2152,16 +2152,15 @@
+      *
+      * @since 1.0.10
+      */
+-    public boolean removeDomainMarker(int index, Marker marker, Layer layer,
+-    		boolean notify) {
++public boolean removeDomainMarker(int index, Marker marker, Layer layer, boolean notify) {
+         ArrayList markers;
+         if (layer == Layer.FOREGROUND) {
+-            markers = (ArrayList) this.foregroundDomainMarkers.get(new Integer(
+-                    index));
++        markers = (ArrayList) this.foregroundDomainMarkers.get(new Integer(index));
++    } else {
++        markers = (ArrayList) this.backgroundDomainMarkers.get(new Integer(index));
+         }
+-        else {
+-            markers = (ArrayList) this.backgroundDomainMarkers.get(new Integer(
+-                    index));
++    if (markers == null) {
++        markers = new ArrayList();
+         }
+         boolean removed = markers.remove(marker);
+         if (removed && notify) {
+@@ -2169,7 +2168,6 @@
+         }
+         return removed;
+     }
+-    
+     /**
+      * Adds a marker for display (in the foreground) against the range axis and
+      * sends a {@link PlotChangeEvent} to all registered listeners. Typically a 
+@@ -2431,19 +2429,18 @@
+      * 
+      * @see #addRangeMarker(int, Marker, Layer, boolean)
+      */
+-    public boolean removeRangeMarker(int index, Marker marker, Layer layer,
+-    		boolean notify) {
++public boolean removeRangeMarker(int index, Marker marker, Layer layer, boolean notify) {
+         if (marker == null) {
+             throw new IllegalArgumentException("Null 'marker' argument.");
+         }
+         ArrayList markers;
+         if (layer == Layer.FOREGROUND) {
+-            markers = (ArrayList) this.foregroundRangeMarkers.get(new Integer(
+-                    index));
++        markers = (ArrayList) this.foregroundRangeMarkers.get(new Integer(index));
++    } else {
++        markers = (ArrayList) this.backgroundRangeMarkers.get(new Integer(index));
+         }
+-        else {
+-            markers = (ArrayList) this.backgroundRangeMarkers.get(new Integer(
+-                    index));
++    if (markers == null) {
++        markers = new ArrayList();
+         }
+         boolean removed = markers.remove(marker);
+         if (removed && notify) {
+@@ -2451,7 +2448,6 @@
+         }
+         return removed;
+     }
+-
+     /**
+      * Returns a flag indicating whether or not the range crosshair is visible.
+      *
+--- source/org/jfree/chart/plot/XYPlot.java	2025-12-21 15:48:52.857000000 +0800
++++ source/org/jfree/chart/plot/XYPlot.java	2026-01-22 14:25:25.757407007 +0800
+@@ -2279,16 +2279,15 @@
+      *
+      * @since 1.0.10
+      */
+-    public boolean removeDomainMarker(int index, Marker marker, Layer layer,
+-    		boolean notify) {
++public boolean removeDomainMarker(int index, Marker marker, Layer layer, boolean notify) {
+         ArrayList markers;
+         if (layer == Layer.FOREGROUND) {
+-            markers = (ArrayList) this.foregroundDomainMarkers.get(new Integer(
+-                    index));
++        markers = (ArrayList) this.foregroundDomainMarkers.get(new Integer(index));
++    } else {
++        markers = (ArrayList) this.backgroundDomainMarkers.get(new Integer(index));
+         }
+-        else {
+-            markers = (ArrayList) this.backgroundDomainMarkers.get(new Integer(
+-                    index));
++    if (markers == null) {
++        markers = new ArrayList();
+         }
+         boolean removed = markers.remove(marker);
+         if (removed && notify) {
+@@ -2296,7 +2295,6 @@
+         }
+         return removed;
+     }
+-    
+     /**
+      * Adds a marker for the range axis and sends a {@link PlotChangeEvent} to
+      * all registered listeners.
+@@ -2512,19 +2510,18 @@
+      *
+      * @since 1.0.10
+      */
+-    public boolean removeRangeMarker(int index, Marker marker, Layer layer,
+-    		boolean notify) {
++public boolean removeRangeMarker(int index, Marker marker, Layer layer, boolean notify) {
+         if (marker == null) {
+             throw new IllegalArgumentException("Null 'marker' argument.");
+         }
+         ArrayList markers;
+         if (layer == Layer.FOREGROUND) {
+-            markers = (ArrayList) this.foregroundRangeMarkers.get(new Integer(
+-                    index));
++        markers = (ArrayList) this.foregroundRangeMarkers.get(new Integer(index));
++    } else {
++        markers = (ArrayList) this.backgroundRangeMarkers.get(new Integer(index));
+         }
+-        else {
+-            markers = (ArrayList) this.backgroundRangeMarkers.get(new Integer(
+-                    index));
++    if (markers == null) {
++        markers = new ArrayList();
+         }
+         boolean removed = markers.remove(marker);
+         if (removed && notify) {
+@@ -2532,7 +2529,6 @@
+         }
+         return removed;
+     }
+-
+     /**
+      * Adds an annotation to the plot and sends a {@link PlotChangeEvent} to 
+      * all registered listeners.

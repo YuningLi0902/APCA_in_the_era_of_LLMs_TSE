@@ -1,0 +1,132 @@
+--- src/main/java/org/joda/time/MutableDateTime.java	2025-12-21 15:54:52.423000000 +0800
++++ src/main/java/org/joda/time/MutableDateTime.java	2026-01-22 14:25:37.394407228 +0800
+@@ -636,9 +636,11 @@
+         if (type == null) {
+             throw new IllegalArgumentException("Field must not be null");
+         }
++        if (amount == 0) {
++            return;
++        }
+             setMillis(type.getField(getChronology()).add(getMillis(), amount));
+     }
+-
+     //-----------------------------------------------------------------------
+     /**
+      * Set the year to the specified value.
+@@ -657,9 +659,11 @@
+      * @throws IllegalArgumentException if the value is invalid
+      */
+     public void addYears(final int years) {
++        if (years == 0) {
++            return;
++        }
+             setMillis(getChronology().years().add(getMillis(), years));
+     }
+-
+     //-----------------------------------------------------------------------
+     /**
+      * Set the weekyear to the specified value.
+@@ -678,9 +682,11 @@
+      * @throws IllegalArgumentException if the value is invalid
+      */
+     public void addWeekyears(final int weekyears) {
++        if (weekyears == 0) {
++            return;
++        }
+             setMillis(getChronology().weekyears().add(getMillis(), weekyears));
+     }
+-
+     //-----------------------------------------------------------------------
+     /**
+      * Set the month of the year to the specified value.
+@@ -699,9 +705,11 @@
+      * @throws IllegalArgumentException if the value is invalid
+      */
+     public void addMonths(final int months) {
++        if (months == 0) {
++            return;
++        }
+             setMillis(getChronology().months().add(getMillis(), months));
+     }
+-
+     //-----------------------------------------------------------------------
+     /**
+      * Set the week of weekyear to the specified value.
+@@ -720,9 +728,11 @@
+      * @throws IllegalArgumentException if the value is invalid
+      */
+     public void addWeeks(final int weeks) {
++        if (weeks == 0) {
++            return;
++        }
+             setMillis(getChronology().weeks().add(getMillis(), weeks));
+     }
+-
+     //-----------------------------------------------------------------------
+     /**
+      * Set the day of year to the specified value.
+@@ -761,9 +771,11 @@
+      * @throws IllegalArgumentException if the value is invalid
+      */
+     public void addDays(final int days) {
++        if (days == 0) {
++            return;
++        }
+             setMillis(getChronology().days().add(getMillis(), days));
+     }
+-
+     //-----------------------------------------------------------------------
+     /**
+      * Set the hour of the day to the specified value.
+@@ -782,9 +794,11 @@
+      * @throws IllegalArgumentException if the value is invalid
+      */
+     public void addHours(final int hours) {
++        if (hours == 0) {
++            return;
++        }
+             setMillis(getChronology().hours().add(getMillis(), hours));
+     }
+-    
+     //-----------------------------------------------------------------------
+     /**
+      * Set the minute of the day to the specified value.
+@@ -813,9 +827,11 @@
+      * @throws IllegalArgumentException if the value is invalid
+      */
+     public void addMinutes(final int minutes) {
++        if (minutes == 0) {
++            return;
++        }
+             setMillis(getChronology().minutes().add(getMillis(), minutes));
+     }
+-
+     //-----------------------------------------------------------------------
+     /**
+      * Set the second of the day to the specified value.
+@@ -844,9 +860,11 @@
+      * @throws IllegalArgumentException if the value is invalid
+      */
+     public void addSeconds(final int seconds) {
++        if (seconds == 0) {
++            return;
++        }
+             setMillis(getChronology().seconds().add(getMillis(), seconds));
+     }
+-
+     //-----------------------------------------------------------------------
+     /**
+      * Set the millis of the day to the specified value.
+@@ -877,9 +895,11 @@
+      * @throws IllegalArgumentException if the value is invalid
+      */
+     public void addMillis(final int millis) {
++        if (millis == 0) {
++            return;
++        }
+             setMillis(getChronology().millis().add(getMillis(), millis));
+     }
+-
+     //-----------------------------------------------------------------------
+     /**
+      * Set the date from milliseconds.

@@ -1,0 +1,45 @@
+--- src/com/google/javascript/jscomp/MinimizeExitPoints.java	2025-12-17 19:02:19.509000000 +0800
++++ src/com/google/javascript/jscomp/MinimizeExitPoints.java	2026-01-22 14:00:30.054378530 +0800
+@@ -134,13 +134,20 @@
+         Node catchCodeBlock = catchNode.getLastChild();
+         tryMinimizeExits(catchCodeBlock, exitType, labelName);
+       }
+-      /* Don't try to minimize the exits of finally blocks, as this
+-       * can cause problems if it changes the completion type of the finally
+-       * block. See ECMA 262 Sections 8.9 & 12.14
+-       */
++    // Don't try to minimize the exits of finally blocks, as this
++    // can cause problems if it changes the completion type of the finally
++    // block. See ECMA 262 Sections 8.9 & 12.14
++    // Hence, we skip the finally block.
+       if (NodeUtil.hasFinally(n)) {
+         Node finallyBlock = n.getLastChild();
+-        tryMinimizeExits(finallyBlock, exitType, labelName);
++      // Special handling: ensure calls like `break`, `continue`, or `return`
++      // within the `finally` block are not minimized or transformed.
++      for (Node c : finallyBlock.children()) {
++        if (c.isBreak() || c.isContinue() || c.isReturn()) {
++          continue;
++        }
++        tryMinimizeExits(c, exitType, labelName);
++      }
+       }
+     }
+ 
+@@ -150,7 +157,7 @@
+       tryMinimizeExits(labelBlock, exitType, labelName);
+     }
+ 
+-    // TODO(johnlenz): The last case of SWITCH statement?
++  // TODO: The last case of SWITCH statement?
+ 
+     // The rest assumes a block with at least one child, bail on anything else.
+     if (!n.isBlock() || n.getLastChild() == null) {
+@@ -199,7 +206,6 @@
+       }
+     }
+   }
+-
+   /**
+    * Look for exits (returns, breaks, or continues, depending on the context) at
+    * the end of a block and removes them by moving the if node's siblings,

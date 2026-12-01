@@ -1,0 +1,29 @@
+--- src/java/org/apache/commons/lang/Entities.java	2025-12-17 19:08:32.719000000 +0800
++++ src/java/org/apache/commons/lang/Entities.java	2026-01-22 14:10:15.395389674 +0800
+@@ -829,8 +829,17 @@
+             String entityName = this.entityName(c);
+             if (entityName == null) {
+                 if (c > 0x7F) {
++                // For characters outside BMP, need to write surrogate pairs properly
++                int codepoint = c;
++                if (Character.isHighSurrogate(c) && i + 1 < len) {
++                    char low = str.charAt(i + 1);
++                    if (Character.isLowSurrogate(low)) {
++                        codepoint = Character.toCodePoint(c, low);
++                        i++; // consume low surrogate
++                    }
++                }
+                     writer.write("&#");
+-                    writer.write(Integer.toString(c, 10));
++                writer.write(Integer.toString(codepoint, 10));
+                     writer.write(';');
+                 } else {
+                     writer.write(c);
+@@ -842,7 +851,6 @@
+             }
+         }
+     }
+-
+     /**
+      * <p>
+      * Unescapes the entities in a <code>String</code>.

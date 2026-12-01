@@ -1,0 +1,42 @@
+--- src/com/google/javascript/rhino/jstype/UnionType.java	2025-12-17 19:01:03.409000000 +0800
++++ src/com/google/javascript/rhino/jstype/UnionType.java	2026-01-22 14:10:10.863389588 +0800
+@@ -272,6 +272,7 @@
+ 
+   JSType meet(JSType that) {
+     UnionTypeBuilder builder = new UnionTypeBuilder(registry);
++  // Add all alternates of this union that are subtypes of that
+     for (JSType alternate : alternates) {
+       if (alternate.isSubtype(that)) {
+         builder.addAlternate(alternate);
+@@ -279,16 +280,21 @@
+     }
+ 
+     if (that instanceof UnionType) {
++    // Add all alternates of that union that are subtypes of this
+       for (JSType otherAlternate : ((UnionType) that).alternates) {
+         if (otherAlternate.isSubtype(this)) {
+           builder.addAlternate(otherAlternate);
+         }
+       }
+-    } else if (that.isSubtype(this)) {
++  } else {
++    // If 'that' subtype of 'this' and not already added, add it
++    if (that.isSubtype(this)) {
+       builder.addAlternate(that);
+     }
++  }
++
+     JSType result = builder.build();
+-    if (result != null) {
++  if (result != null && !result.isEmptyType()) {
+       return result;
+     } else if (this.isObject() && that.isObject()) {
+       return getNativeType(JSTypeNative.NO_OBJECT_TYPE);
+@@ -296,7 +302,6 @@
+       return getNativeType(JSTypeNative.NO_TYPE);
+     }
+   }
+-
+   /**
+    * Two union types are equal if they have the same number of alternates
+    * and all alternates are equal.

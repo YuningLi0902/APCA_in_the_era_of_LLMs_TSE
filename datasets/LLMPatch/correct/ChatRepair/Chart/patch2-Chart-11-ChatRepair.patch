@@ -1,0 +1,20 @@
+--- a/source/org/jfree/chart/util/ShapeUtilities.java
++++ b/source/org/jfree/chart/util/ShapeUtilities.java
+@@ -261,6 +261,8 @@
+      *
+      * @return A boolean.
+      */
++
++// buggy line
+     public static boolean equal(GeneralPath p1, GeneralPath p2) {
+         if (p1 == null) {
+             return (p2 == null);
+@@ -272,7 +274,7 @@
+             return false;
+         }
+         PathIterator iterator1 = p1.getPathIterator(null);
+-        PathIterator iterator2 = p1.getPathIterator(null);
++    PathIterator iterator2 = p2.getPathIterator(null); // change p1 to p2
+         double[] d1 = new double[6];
+         double[] d2 = new double[6];
+         boolean done = iterator1.isDone() && iterator2.isDone();

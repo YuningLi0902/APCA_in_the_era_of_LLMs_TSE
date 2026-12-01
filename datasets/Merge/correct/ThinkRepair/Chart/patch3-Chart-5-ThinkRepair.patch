@@ -1,0 +1,63 @@
+--- source/org/jfree/data/xy/XYSeries.java	2025-12-17 19:00:23.290000000 +0800
++++ source/org/jfree/data/xy/XYSeries.java	2026-01-22 14:10:10.207389575 +0800
+@@ -541,11 +541,10 @@
+         if (x == null) {
+             throw new IllegalArgumentException("Null 'x' argument.");
+         }
+-
+-        // if we get to here, we know that duplicate X values are not permitted
+         XYDataItem overwritten = null;
+         int index = indexOf(x);
+-        if (index >= 0 && !this.allowDuplicateXValues) {
++    if (index >= 0) {
++        if (!this.allowDuplicateXValues) {
+             XYDataItem existing = (XYDataItem) this.data.get(index);
+             try {
+                 overwritten = (XYDataItem) existing.clone();
+@@ -554,19 +553,30 @@
+                 throw new SeriesException("Couldn't clone XYDataItem!");
+             }
+             existing.setY(y);
++        } else {
++            // For allowDuplicateXValues == true, insert new item after the last occurrence of x
++            int insertIndex = index;
++            int dataSize = this.data.size();
++            // move forward to find last occurrence with the same x value
++            while (insertIndex + 1 < dataSize) {
++                XYDataItem nextItem = (XYDataItem) this.data.get(insertIndex + 1);
++                if (!nextItem.getX().equals(x)) {
++                    break;
+         }
+-        else {
+-            // if the series is sorted, the negative index is a result from
+-            // Collections.binarySearch() and tells us where to insert the
+-            // new item...otherwise it will be just -1 and we should just
+-            // append the value to the list...
++                insertIndex++;
++            }
++            this.data.add(insertIndex + 1, new XYDataItem(x, y));
++            if (getItemCount() > this.maximumItemCount) {
++                this.data.remove(0);
++            }
++        }
++    } else {
++        // x not found; index is negative insertion point -1
+             if (this.autoSort) {
+                 this.data.add(-index - 1, new XYDataItem(x, y));
+-            }
+-            else {
++        } else {
+                 this.data.add(new XYDataItem(x, y));
+             }
+-            // check if this addition will exceed the maximum item count...
+             if (getItemCount() > this.maximumItemCount) {
+                 this.data.remove(0);
+             }
+@@ -574,7 +584,6 @@
+         fireSeriesChanged();
+         return overwritten;
+     }
+-
+     /**
+      * Returns the index of the item with the specified x-value, or a negative
+      * index if the series does not contain an item with that x-value.  Be

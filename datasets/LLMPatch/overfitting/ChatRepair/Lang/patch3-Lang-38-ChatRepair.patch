@@ -1,0 +1,11 @@
+--- a/src/java/org/apache/commons/lang3/time/FastDateFormat.java
++++ b/src/java/org/apache/commons/lang3/time/FastDateFormat.java
+@@ -869,6 +869,8 @@
+      */
+     public StringBuffer format(Calendar calendar, StringBuffer buf) {
+         if (mTimeZoneForced) {
++int originalHour = calendar.get(Calendar.HOUR_OF_DAY);
++calendar.add(Calendar.HOUR_OF_DAY, mTimeZone.getOffset(calendar.getTimeInMillis()) / 3600000);
+             calendar = (Calendar) calendar.clone();
+             calendar.setTimeZone(mTimeZone);
+         }

@@ -1,0 +1,29 @@
+--- src/java/org/apache/commons/math/distribution/NormalDistributionImpl.java	2025-12-17 19:10:03.685000000 +0800
++++ src/java/org/apache/commons/math/distribution/NormalDistributionImpl.java	2026-01-22 14:10:16.453389694 +0800
+@@ -106,10 +106,23 @@
+      * convergence exception is caught and 0 or 1 is returned.
+      */
+     public double cumulativeProbability(double x) throws MathException {
+-            return 0.5 * (1.0 + Erf.erf((x - mean) /
+-                    (standardDeviation * Math.sqrt(2.0))));
++    if (Double.isNaN(x)) {
++        return Double.NaN;
++    }
++    double dev = x - mean;
++    if (dev == 0) {
++        return 0.5;
++    }
++    double denom = standardDeviation * Math.sqrt(2.0);
++    double d = dev / denom;
++    if (d > 6.0) {
++        return 1.0;
++    }
++    if (d < -20.0) {
++        return 0.0;
++    }
++    return 0.5 * (1.0 + Erf.erf(d));
+     }
+-    
+     /**
+      * For this distribution, X, this method returns the critical point x, such
+      * that P(X &lt; x) = <code>p</code>.

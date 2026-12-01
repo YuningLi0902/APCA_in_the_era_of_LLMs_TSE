@@ -1,0 +1,69 @@
+--- source/org/jfree/data/statistics/DefaultBoxAndWhiskerCategoryDataset.java	2025-12-21 15:49:23.348000000 +0800
++++ source/org/jfree/data/statistics/DefaultBoxAndWhiskerCategoryDataset.java	2026-01-22 14:25:29.752407083 +0800
+@@ -168,8 +168,7 @@
+                 this.maximumRangeValue = maxval;
+                 this.maximumRangeValueRow = r;
+                 this.maximumRangeValueColumn = c;
+-            }
+-            else if (maxval > this.maximumRangeValue) {
++    } else if (maxval > this.maximumRangeValue || Double.isNaN(maxval)) {
+                 this.maximumRangeValue = maxval;
+                 this.maximumRangeValueRow = r;
+                 this.maximumRangeValueColumn = c;
+@@ -179,8 +178,7 @@
+                 this.minimumRangeValue = minval;
+                 this.minimumRangeValueRow = r;
+                 this.minimumRangeValueColumn = c;
+-            }
+-            else if (minval < this.minimumRangeValue) {
++    } else if (minval < this.minimumRangeValue || Double.isNaN(minval)) {
+                 this.minimumRangeValue = minval;
+                 this.minimumRangeValueRow = r;
+                 this.minimumRangeValueColumn = c;
+@@ -191,7 +189,6 @@
+         fireDatasetChanged();
+ 
+     }
+-
+     /**
+      * Return an item from within the dataset.
+      * 
+@@ -737,10 +734,37 @@
+      * the current bounds.
+      */
+     private void updateBounds() {
++    this.minimumRangeValue = Double.POSITIVE_INFINITY;
++    this.maximumRangeValue = Double.NEGATIVE_INFINITY;
++
++    // Iterate over all items in the dataset to find the new min and max values
++    for (int row = 0; row < this.data.getRowCount(); row++) {
++        for (int column = 0; column < this.data.getColumnCount(); column++) {
++            BoxAndWhiskerItem item = (BoxAndWhiskerItem) this.data.getObject(row, column);
++            if (item != null) {
++                Number minOutlier = item.getMinOutlier();
++                Number maxOutlier = item.getMaxOutlier();
++                if (minOutlier != null && minOutlier.doubleValue() < this.minimumRangeValue) {
++                    this.minimumRangeValue = minOutlier.doubleValue();
++                    this.minimumRangeValueRow = row;
++                    this.minimumRangeValueColumn = column;
++                }
++                if (maxOutlier != null && maxOutlier.doubleValue() > this.maximumRangeValue) {
++                    this.maximumRangeValue = maxOutlier.doubleValue();
++                    this.maximumRangeValueRow = row;
++                    this.maximumRangeValueColumn = column;
++                }
++            }
++        }
++    }
++    
++    if (Double.isInfinite(this.minimumRangeValue)) {
+         this.minimumRangeValue = Double.NaN;
++    }
++    if (Double.isInfinite(this.maximumRangeValue)) {
+         this.maximumRangeValue = Double.NaN;
+     }
+-    
++}    
+     /**
+      * Tests this dataset for equality with an arbitrary object.
+      * 

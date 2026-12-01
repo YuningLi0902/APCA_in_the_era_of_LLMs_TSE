@@ -1,0 +1,46 @@
+--- src/main/java/org/apache/commons/lang3/math/NumberUtils.java	2025-12-17 19:07:45.667000000 +0800
++++ src/main/java/org/apache/commons/lang3/math/NumberUtils.java	2026-01-22 14:10:14.446389656 +0800
+@@ -471,12 +471,15 @@
+         String dec;
+         String exp;
+         int decPos = str.indexOf('.');
+-        int expPos = str.indexOf('e') + str.indexOf('E') + 1;
++    
++    int eIndexLower = str.indexOf('e');
++    int eIndexUpper = str.indexOf('E');
++    int expPos = (eIndexLower == -1) ? eIndexUpper : ((eIndexUpper == -1) ? eIndexLower : Math.min(eIndexLower, eIndexUpper));
+ 
+         if (decPos > -1) {
+ 
+             if (expPos > -1) {
+-                if (expPos < decPos) {
++            if (expPos < decPos) { // fix: expPos should not be before decPos
+                     throw new NumberFormatException(str + " is not a valid number.");
+                 }
+                 dec = str.substring(decPos + 1, expPos);
+@@ -506,7 +509,7 @@
+                 case 'L' :
+                     if (dec == null
+                         && exp == null
+-                        && (numeric.charAt(0) == '-' && isDigits(numeric.substring(1)) || isDigits(numeric))) {
++                    && ( (numeric.charAt(0) == '-' && isDigits(numeric.substring(1))) || isDigits(numeric))) {
+                         try {
+                             return createLong(numeric);
+                         } catch (NumberFormatException nfe) {
+@@ -534,7 +537,7 @@
+                 case 'D' :
+                     try {
+                         Double d = NumberUtils.createDouble(numeric);
+-                        if (!(d.isInfinite() || (d.floatValue() == 0.0D && !allZeros))) {
++                    if (!(d.isInfinite() || (d.doubleValue() == 0.0D && !allZeros))) {
+                             return d;
+                         }
+                     } catch (NumberFormatException nfe) {
+@@ -597,7 +600,6 @@
+             }
+         }
+     }
+-
+     /**
+      * <p>Utility method for {@link #createNumber(java.lang.String)}.</p>
+      *

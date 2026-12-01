@@ -1,0 +1,41 @@
+--- src/main/java/org/apache/commons/lang3/StringUtils.java	2025-12-17 19:08:02.730000000 +0800
++++ src/main/java/org/apache/commons/lang3/StringUtils.java	2026-01-22 14:10:14.753389662 +0800
+@@ -1445,17 +1445,34 @@
+ 		int searchLength = searchChars.length;
+ 		for (int i = 0; i < csLength; i++) {
+ 			char ch = cs.charAt(i);
++        boolean chIsHighSurrogate = Character.isHighSurrogate(ch);
++        int csCodePoint = ch;
++        int csCodePointCharCount = 1;
++        if (chIsHighSurrogate && (i + 1) < csLength) {
++            char chLow = cs.charAt(i + 1);
++            if (Character.isLowSurrogate(chLow)) {
++                csCodePoint = Character.toCodePoint(ch, chLow);
++                csCodePointCharCount = 2;
++            }
++        }
+ 			for (int j = 0; j < searchLength; j++) {
+-				if (searchChars[j] == ch) {
+-						// ch is a supplementary character
+-						// ch is in the Basic Multilingual Plane
++            char sc = searchChars[j];
++            boolean scIsHighSurrogate = Character.isHighSurrogate(sc);
++            int searchCodePoint = sc;
++            if (scIsHighSurrogate && (j + 1) < searchLength) {
++                char scLow = searchChars[j + 1];
++                if (Character.isLowSurrogate(scLow)) {
++                    searchCodePoint = Character.toCodePoint(sc, scLow);
++                }
++            }
++            if (searchCodePoint == csCodePoint) {
+ 						return true;
+ 				}
+ 			}
++        i += csCodePointCharCount - 1; // advance by 1 if supplementary char processed
+ 		}
+ 		return false;
+ 	}
+-
+     /**
+      * <p>
+      * Checks if the CharSequence contains any character in the given set of characters.

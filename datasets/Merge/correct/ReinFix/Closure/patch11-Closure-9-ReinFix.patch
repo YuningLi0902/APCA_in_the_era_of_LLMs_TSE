@@ -1,0 +1,48 @@
+--- src/com/google/javascript/jscomp/ProcessCommonJSModules.java	2025-12-21 15:51:05.293000000 +0800
++++ src/com/google/javascript/jscomp/ProcessCommonJSModules.java	2026-01-22 14:25:31.050407108 +0800
+@@ -114,16 +114,21 @@
+   }
+ 
+   private String normalizeSourceName(String filename) {
+-    // The DOS command shell will normalize "/" to "\", so we have to
++    // The DOS command shell will normalize "/" to "\\", so we have to
+     // wrestle it back.
+-
++    filename = filename.replace("\\", "/");
+     if (filename.indexOf(filenamePrefix) == 0) {
+       filename = filename.substring(filenamePrefix.length());
+     }
+-
++    // Ensure no leading or trailing slashes remain in the filename
++    if (filename.startsWith("/")) {
++      filename = filename.substring(1);
++    }
++    if (filename.endsWith("/")) {
++      filename = filename.substring(0, filename.length() - 1);
++    }
+     return filename;
+   }
+-
+   /**
+    * Visits require, every "script" and special module.exports assignments.
+    */
+@@ -181,6 +186,11 @@
+           "ProcessCommonJSModules supports only one invocation per " +
+           "CompilerInput / script node");
+       String moduleName = guessCJSModuleName(normalizeSourceName(script.getSourceFileName()));
++      // Ensure module name consistency by stripping unintended prefixes or suffixes
++      if (moduleName.startsWith("module$")) {
++        moduleName = moduleName.substring("module$".length());
++      }
++      moduleName = "module$" + moduleName;
+       script.addChildToFront(IR.var(IR.name(moduleName), IR.objectlit())
+           .copyInformationFromForTree(script));
+       if (reportDependencies) {
+@@ -202,7 +212,6 @@
+ 
+       compiler.reportCodeChange();
+     }
+-
+     /**
+      * Emit <code>if (moduleName.module$exports) {
+      *    moduleName = moduleName.module$export;

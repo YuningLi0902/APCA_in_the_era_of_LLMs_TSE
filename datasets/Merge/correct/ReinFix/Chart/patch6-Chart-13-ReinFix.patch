@@ -1,0 +1,24 @@
+--- source/org/jfree/chart/block/BorderArrangement.java	2025-12-17 18:59:37.290000000 +0800
++++ source/org/jfree/chart/block/BorderArrangement.java	2026-01-22 14:00:27.927378489 +0800
+@@ -451,8 +451,12 @@
+         }
+         h[3] = h[2];
+         if (this.rightBlock != null) {
++        double availableWidth = constraint.getWidth() - w[2];
++        if (availableWidth < 0) {
++            availableWidth = 0;
++        }
+             RectangleConstraint c4 = new RectangleConstraint(0.0,
+-                    new Range(0.0, constraint.getWidth() - w[2]),
++                new Range(0.0, availableWidth),
+                     LengthConstraintType.RANGE, h[2], null,
+                     LengthConstraintType.FIXED);
+             Size2D size = this.rightBlock.arrange(g2, c4);
+@@ -487,7 +491,6 @@
+         }
+         return new Size2D(constraint.getWidth(), constraint.getHeight());
+     }
+-
+     /**
+      * Clears the layout.
+      */

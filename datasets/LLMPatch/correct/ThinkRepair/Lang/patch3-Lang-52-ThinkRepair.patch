@@ -1,0 +1,33 @@
+--- src/java/org/apache/commons/lang/StringEscapeUtils.java	2025-12-17 19:09:06.762000000 +0800
++++ src/java/org/apache/commons/lang/StringEscapeUtils.java	2026-01-22 14:10:15.825389682 +0800
+@@ -222,8 +222,10 @@
+                     case '\'':
+                         if (escapeSingleQuote) {
+                           out.write('\\');
+-                        }
+                         out.write('\'');
++                    } else {
++                        out.write('\'');
++                    }
+                         break;
+                     case '"':
+                         out.write('\\');
+@@ -233,6 +235,10 @@
+                         out.write('\\');
+                         out.write('\\');
+                         break;
++                case '/':  // Fixed: escape forward slash to prevent XSS issues in JavaScript contexts
++                    out.write('\\');
++                    out.write('/');
++                    break;
+                     default :
+                         out.write(ch);
+                         break;
+@@ -240,7 +246,6 @@
+             }
+         }
+     }
+-
+     /**
+      * <p>Returns an upper case hexadecimal <code>String</code> for the given
+      * character.</p>

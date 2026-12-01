@@ -1,0 +1,44 @@
+--- src/java/org/apache/commons/math/estimation/AbstractEstimator.java	2025-12-21 15:52:16.261000000 +0800
++++ src/java/org/apache/commons/math/estimation/AbstractEstimator.java	2026-01-22 14:25:35.268407188 +0800
+@@ -163,8 +163,8 @@
+ 
+         // compute transpose(J).J, avoiding building big intermediate matrices
+         final int rows = problem.getMeasurements().length;
+-        final int cols = problem.getAllParameters().length;
+-        final int max  = cols * rows;
++    final int cols = problem.getUnboundParameters().length; // Fixed the parameter collection /* bug is here */
++    final int max  = rows * cols; // Update computation to reflect jacobian indexing constraints
+         double[][] jTj = new double[cols][cols];
+         for (int i = 0; i < cols; ++i) {
+             for (int j = i; j < cols; ++j) {
+@@ -186,7 +186,6 @@
+         }
+ 
+     }
+-
+     /**
+      * Guess the errors in unbound estimated parameters.
+      * <p>Guessing is covariance-based, it only gives rough order of magnitude.</p>
+@@ -199,12 +198,12 @@
+     public double[] guessParametersErrors(EstimationProblem problem)
+       throws EstimationException {
+         int m = problem.getMeasurements().length;
+-        int p = problem.getAllParameters().length;
++    int p = problem.getUnboundParameters().length; // Fixed the parameter collection /* bug is here */
+         if (m <= p) {
+             throw new EstimationException("no degrees of freedom ({0} measurements, {1} parameters)",
+                                           new Object[] { new Integer(m), new Integer(p)});
+         }
+-        double[] errors = new double[problem.getAllParameters().length];
++    double[] errors = new double[p]; // Adjust according to unbound parameters length /* bug is here */
+         final double c = Math.sqrt(getChiSquare(problem) / (m - p));
+         double[][] covar = getCovariances(problem);
+         for (int i = 0; i < errors.length; ++i) {
+@@ -212,7 +211,6 @@
+         }
+         return errors;
+     }
+-
+     /**
+      * Initialization of the common parts of the estimation.
+      * <p>This method <em>must</em> be called at the start

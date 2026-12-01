@@ -1,0 +1,61 @@
+--- src/java/org/apache/commons/lang/Entities.java	2025-12-21 15:52:00.211000000 +0800
++++ src/java/org/apache/commons/lang/Entities.java	2026-01-22 14:25:34.680407177 +0800
+@@ -843,9 +843,12 @@
+                         char charAt1 = entityName.charAt(1);
+                         try {
+                             if (charAt1 == 'x' || charAt1=='X') {
+-                                entityValue = Integer.valueOf(entityName.substring(2), 16).intValue();
++                            entityValue = (int) Long.parseLong(entityName.substring(2), 16);
+                             } else {
+-                                entityValue = Integer.parseInt(entityName.substring(1));
++                            entityValue = (int) Long.parseLong(entityName.substring(1));
++                        }
++                        if (entityValue > Character.MAX_VALUE) { // handling overflow
++                            entityValue = -1;
+                             }
+                         } catch (NumberFormatException ex) {
+                             entityValue = -1;
+@@ -868,7 +871,6 @@
+         }
+         return buf.toString();
+     }
+-
+     /**
+      * <p>Unescapes the escaped entities in the <code>String</code> passed and
+      * writes the result to the <code>Writer</code> passed.</p>
+@@ -909,20 +911,26 @@
+                 int entityValue = -1;
+                 int entityContentLen = entityContent.length();
+                 if (entityContentLen > 0) {
+-                    if (entityContent.charAt(0) == '#') { //escaped value content is an integer (decimal or hexidecimal)
++                if (entityContent.charAt(0) == '#') { // escaped value content is an integer (decimal or hexadecimal)
+                         if (entityContentLen > 1) {  
+                             char isHexChar = entityContent.charAt(1);
+                             try {
+                                 switch (isHexChar) {
+                                     case 'X' :
+                                     case 'x' : {
+-                                        entityValue = Integer.parseInt(entityContent.substring(2), 16);
++                                    entityValue = (int) Long.parseLong(entityContent.substring(2), 16);
++                                    break;
+                                     }
+                                     default : {
+-                                        entityValue = Integer.parseInt(entityContent.substring(1), 10);
++                                    entityValue = (int) Long.parseLong(entityContent.substring(1), 10);
++                                    break;
+                                     }
+                                 }
++                            if (entityValue > Character.MAX_VALUE) { // handling overflow
++                                entityValue = -1;
++                            }
+                             } catch (NumberFormatException e) {
++                            // entityValue remains -1
+                             }
+                         }
+                     } else { //escaped value content is an entity name
+@@ -943,5 +951,4 @@
+             }
+         }
+     }
+-    
+ }

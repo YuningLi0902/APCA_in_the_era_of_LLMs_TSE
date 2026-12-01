@@ -1,0 +1,21 @@
+--- src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java	2025-12-17 19:10:49.305000000 +0800
++++ src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java	2026-01-22 14:10:16.869389702 +0800
+@@ -918,10 +918,15 @@
+          * @return the original objective variables, possibly repaired.
+          */
+         public double[] repairAndDecode(final double[] x) {
+-            return
+-                decode(x);
++    if (x == null) {
++        return null;
++    }
++    double[] repaired = new double[x.length];
++    for (int i = 0; i < x.length; i++) {
++        repaired[i] = Math.min(Math.max(x[i], 0.0), 1.0);
++    }
++    return decode(repaired);
+         }
+-
+         /**
+          * @param x Normalized objective variables.
+          * @return the original objective variables.

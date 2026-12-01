@@ -1,0 +1,26 @@
+--- src/com/google/javascript/jscomp/ExploitAssigns.java	2025-12-17 19:02:12.021000000 +0800
++++ src/com/google/javascript/jscomp/ExploitAssigns.java	2026-01-22 14:10:11.283389596 +0800
+@@ -210,15 +210,19 @@
+     }
+     Preconditions.checkArgument(node.isGetProp());
+ 
+-      node = node.getFirstChild();
+-    if (node.isName()
+-        && isNameAssignedTo(node.getString(), replacement)) {
++  Node targetNode = node.getFirstChild();
++  // Defensive: ensure targetNode is not null and is a safe type
++  if (targetNode != null) {
++    if (targetNode.isName() && isNameAssignedTo(targetNode.getString(), replacement)) {
+       return false;
+     }
++    if (targetNode.isGetProp() && !isSafeReplacement(targetNode, replacement)) {
++      return false;
++    }
++  }
+ 
+     return true;
+   }
+-
+   /**
+    * @return Whether name is assigned in the expression rooted at node.
+    */

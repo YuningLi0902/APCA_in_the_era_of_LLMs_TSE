@@ -1,0 +1,20 @@
+--- src/main/java/org/joda/time/field/FieldUtils.java	2025-12-17 19:17:22.071000000 +0800
++++ src/main/java/org/joda/time/field/FieldUtils.java	2026-01-22 14:00:36.038378644 +0800
+@@ -133,6 +133,9 @@
+      * @since 1.2
+      */
+     public static long safeMultiply(long val1, int val2) {
++    if (val1 == Long.MIN_VALUE && val2 == -1) {
++        throw new ArithmeticException("Multiplication overflows a long: " + val1 + " * " + val2);
++    }
+         switch (val2) {
+             case -1:
+                 return -val1;
+@@ -147,7 +150,6 @@
+         }
+         return total;
+     }
+-
+     /**
+      * Multiply two values throwing an exception if overflow occurs.
+      * 

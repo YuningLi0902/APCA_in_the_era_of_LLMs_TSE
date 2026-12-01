@@ -1,0 +1,28 @@
+--- src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java	2025-12-17 19:12:06.617000000 +0800
++++ src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java	2026-01-22 14:00:34.174378608 +0800
+@@ -516,10 +516,7 @@
+                     accum2 += weights[i] * dev;
+                 }
+ 
+-                double sumWts = 0;
+-                for (int i = 0; i < weights.length; i++) {
+-                    sumWts += weights[i];
+-                }
++            double sumWts = sumWeightsSegment(weights, begin, length);
+ 
+                 if (isBiasCorrected) {
+                     var = (accum - (accum2 * accum2 / sumWts)) / (sumWts - 1.0);
+@@ -531,6 +528,13 @@
+         return var;
+     }
+ 
++private double sumWeightsSegment(double[] weights, int begin, int length) {
++    double sumWts = 0;
++    for (int i = begin; i < begin + length; i++) {
++        sumWts += weights[i];
++    }
++    return sumWts;
++}
+     /**
+      * <p>Returns the weighted variance of the values in the input array, using
+      * the precomputed weighted mean value.</p>

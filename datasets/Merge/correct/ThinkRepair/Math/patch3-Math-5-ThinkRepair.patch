@@ -1,0 +1,37 @@
+--- src/main/java/org/apache/commons/math3/complex/Complex.java	2025-12-17 19:12:33.480000000 +0800
++++ src/main/java/org/apache/commons/math3/complex/Complex.java	2026-01-22 14:10:17.814389720 +0800
+@@ -302,24 +302,25 @@
+         }
+ 
+         if (real == 0.0 && imaginary == 0.0) {
+-            return NaN;
++        return INF; // reciprocal of zero returns complex infinity
+         }
+ 
+         if (isInfinite) {
+             return ZERO;
+         }
+ 
+-        if (FastMath.abs(real) < FastMath.abs(imaginary)) {
+-            double q = real / imaginary;
+-            double scale = 1. / (real * q + imaginary);
+-            return createComplex(scale * q, -scale);
+-        } else {
+-            double q = imaginary / real;
+-            double scale = 1. / (imaginary * q + real);
++    double scale;
++    double q;
++    if (FastMath.abs(real) >= FastMath.abs(imaginary)) {
++        q = imaginary / real;
++        scale = 1.0 / (real + imaginary * q);
+             return createComplex(scale, -scale * q);
++    } else {
++        q = real / imaginary;
++        scale = 1.0 / (imaginary + real * q);
++        return createComplex(scale * q, -scale);
+         }
+     }
+-
+     /**
+      * Test for the equality of two Complex objects.
+      * If both the real and imaginary parts of two complex numbers

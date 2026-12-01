@@ -1,0 +1,106 @@
+--- source/org/jfree/data/statistics/DefaultBoxAndWhiskerCategoryDataset.java	2025-12-21 15:49:23.348000000 +0800
++++ source/org/jfree/data/statistics/DefaultBoxAndWhiskerCategoryDataset.java	2026-01-22 14:25:29.666407081 +0800
+@@ -141,20 +141,10 @@
+      * 
+      * @see #add(List, Comparable, Comparable)
+      */
+-    public void add(BoxAndWhiskerItem item, Comparable rowKey, 
+-            Comparable columnKey) {
++public void add(BoxAndWhiskerItem item, Comparable rowKey, Comparable columnKey) {
+ 
+         this.data.addObject(item, rowKey, columnKey);
+         
+-        // update cached min and max values
+-        int r = this.data.getRowIndex(rowKey);
+-        int c = this.data.getColumnIndex(columnKey);
+-        if ((this.maximumRangeValueRow == r && this.maximumRangeValueColumn 
+-                == c) || (this.minimumRangeValueRow == r 
+-                && this.minimumRangeValueColumn == c))  {
+-            updateBounds();
+-        }
+-        
+             double minval = Double.NaN;
+             if (item.getMinOutlier() != null) {
+                 minval = item.getMinOutlier().doubleValue();
+@@ -166,32 +156,34 @@
+         
+             if (Double.isNaN(this.maximumRangeValue)) {
+                 this.maximumRangeValue = maxval;
+-                this.maximumRangeValueRow = r;
+-                this.maximumRangeValueColumn = c;
++        this.maximumRangeValueRow = this.data.getRowIndex(rowKey);
++        this.maximumRangeValueColumn = this.data.getColumnIndex(columnKey);
+             }
+             else if (maxval > this.maximumRangeValue) {
+                 this.maximumRangeValue = maxval;
+-                this.maximumRangeValueRow = r;
+-                this.maximumRangeValueColumn = c;
++        this.maximumRangeValueRow = this.data.getRowIndex(rowKey);
++        this.maximumRangeValueColumn = this.data.getColumnIndex(columnKey);
+             }
+         
+             if (Double.isNaN(this.minimumRangeValue)) {
+                 this.minimumRangeValue = minval;
+-                this.minimumRangeValueRow = r;
+-                this.minimumRangeValueColumn = c;
++        this.minimumRangeValueRow = this.data.getRowIndex(rowKey);
++        this.minimumRangeValueColumn = this.data.getColumnIndex(columnKey);
+             }
+             else if (minval < this.minimumRangeValue) {
+                 this.minimumRangeValue = minval;
+-                this.minimumRangeValueRow = r;
+-                this.minimumRangeValueColumn = c;
++        this.minimumRangeValueRow = this.data.getRowIndex(rowKey);
++        this.minimumRangeValueColumn = this.data.getColumnIndex(columnKey);
+             }
+         
+-        this.rangeBounds = new Range(this.minimumRangeValue,
+-              this.maximumRangeValue);
+-        fireDatasetChanged();
+-
++    if ((this.maximumRangeValueRow == this.data.getRowIndex(rowKey) && this.maximumRangeValueColumn == this.data.getColumnIndex(columnKey)) ||
++        (this.minimumRangeValueRow == this.data.getRowIndex(rowKey) && this.minimumRangeValueColumn == this.data.getColumnIndex(columnKey))) {
++        updateBounds();
+     }
+ 
++    this.rangeBounds = new Range(this.minimumRangeValue, this.maximumRangeValue);
++    fireDatasetChanged();
++}
+     /**
+      * Return an item from within the dataset.
+      * 
+@@ -739,8 +731,33 @@
+     private void updateBounds() {
+         this.minimumRangeValue = Double.NaN;
+         this.maximumRangeValue = Double.NaN;
+-    }
+     
++    for (int row = 0; row < this.data.getRowCount(); row++) {
++        for (int column = 0; column < this.data.getColumnCount(); column++) {
++            BoxAndWhiskerItem item = (BoxAndWhiskerItem) this.data.getObject(row, column);
++            if (item != null) {
++                double minval = Double.NaN;
++                if (item.getMinOutlier() != null) {
++                    minval = item.getMinOutlier().doubleValue();
++                }
++                double maxval = Double.NaN;
++                if (item.getMaxOutlier() != null) {
++                    maxval = item.getMaxOutlier().doubleValue();
++                }
++                if (Double.isNaN(this.maximumRangeValue)) {
++                    this.maximumRangeValue = maxval;
++                } else if (maxval > this.maximumRangeValue) {
++                    this.maximumRangeValue = maxval;
++                }
++                if (Double.isNaN(this.minimumRangeValue)) {
++                    this.minimumRangeValue = minval;
++                } else if (minval < this.minimumRangeValue) {
++                    this.minimumRangeValue = minval;
++                }
++            }
++        }
++    }
++}    
+     /**
+      * Tests this dataset for equality with an arbitrary object.
+      * 

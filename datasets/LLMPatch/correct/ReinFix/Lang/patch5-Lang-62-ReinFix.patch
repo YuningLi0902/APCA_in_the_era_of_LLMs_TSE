@@ -1,0 +1,67 @@
+--- src/java/org/apache/commons/lang/Entities.java	2025-12-21 15:52:00.211000000 +0800
++++ src/java/org/apache/commons/lang/Entities.java	2026-01-22 14:25:34.559407174 +0800
+@@ -843,7 +843,7 @@
+                         char charAt1 = entityName.charAt(1);
+                         try {
+                             if (charAt1 == 'x' || charAt1=='X') {
+-                                entityValue = Integer.valueOf(entityName.substring(2), 16).intValue();
++                            entityValue = Integer.parseInt(entityName.substring(2), 16);
+                             } else {
+                                 entityValue = Integer.parseInt(entityName.substring(1));
+                             }
+@@ -854,7 +854,7 @@
+                 } else {
+                     entityValue = this.entityValue(entityName);
+                 }
+-                if (entityValue == -1) {
++            if (entityValue == -1 || entityValue > Character.MAX_VALUE || entityValue < Character.MIN_VALUE) {  // added bound checking
+                     buf.append('&');
+                     buf.append(entityName);
+                     buf.append(';');
+@@ -868,7 +868,6 @@
+         }
+         return buf.toString();
+     }
+-
+     /**
+      * <p>Unescapes the escaped entities in the <code>String</code> passed and
+      * writes the result to the <code>Writer</code> passed.</p>
+@@ -909,7 +908,7 @@
+                 int entityValue = -1;
+                 int entityContentLen = entityContent.length();
+                 if (entityContentLen > 0) {
+-                    if (entityContent.charAt(0) == '#') { //escaped value content is an integer (decimal or hexidecimal)
++                if (entityContent.charAt(0) == '#') { //escaped value content is an integer (decimal or hexadecimal)
+                         if (entityContentLen > 1) {  
+                             char isHexChar = entityContent.charAt(1);
+                             try {
+@@ -917,12 +916,14 @@
+                                     case 'X' :
+                                     case 'x' : {
+                                         entityValue = Integer.parseInt(entityContent.substring(2), 16);
++                                    break;  // added break
+                                     }
+                                     default : {
+                                         entityValue = Integer.parseInt(entityContent.substring(1), 10);
+                                     }
+                                 }
+                             } catch (NumberFormatException e) {
++                            entityValue = -1;  // added error handling
+                             }
+                         }
+                     } else { //escaped value content is an entity name
+@@ -930,7 +931,7 @@
+                     }
+                 }
+                 
+-                if (entityValue == -1) {
++            if (entityValue == -1 || entityValue > Character.MAX_VALUE || entityValue < Character.MIN_VALUE) {  // added bound checking
+                     writer.write('&');
+                     writer.write(entityContent);
+                     writer.write(';');
+@@ -943,5 +944,4 @@
+             }
+         }
+     }
+-    
+ }

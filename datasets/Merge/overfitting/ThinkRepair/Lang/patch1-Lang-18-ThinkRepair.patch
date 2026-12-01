@@ -1,0 +1,24 @@
+--- src/main/java/org/apache/commons/lang3/time/FastDateFormat.java	2025-12-17 19:07:20.488000000 +0800
++++ src/main/java/org/apache/commons/lang3/time/FastDateFormat.java	2026-01-22 14:10:13.776389643 +0800
+@@ -492,10 +492,10 @@
+                 rule = new TextField(Calendar.ERA, ERAs);
+                 break;
+             case 'y': // year (number)
+-                if (tokenLen >= 4) {
+-                    rule = selectNumberRule(Calendar.YEAR, tokenLen);
++            if (tokenLen == 2) {
++                rule = TwoDigitYearField.INSTANCE; // fixed: only 2 for two-digit year
+                 } else {
+-                    rule = TwoDigitYearField.INSTANCE;
++                rule = selectNumberRule(Calendar.YEAR, tokenLen);
+                 }
+                 break;
+             case 'M': // month in year (text and number)
+@@ -582,7 +582,6 @@
+ 
+         return rules;
+     }
+-
+     /**
+      * <p>Performs the parsing of tokens.</p>
+      *

@@ -1,0 +1,13 @@
+--- src/main/java/org/apache/commons/math/stat/Frequency.java	2025-12-17 19:13:53.690000000 +0800
++++ src/main/java/org/apache/commons/math/stat/Frequency.java	2026-01-22 14:10:18.855389740 +0800
+@@ -300,9 +300,8 @@
+      */
+     @Deprecated
+     public double getPct(Object v) {
+-        return getCumPct((Comparable<?>) v);
++    return getPct((Comparable<?>) v);
+     }
+-
+     /**
+      * Returns the percentage of values that are equal to v
+      * (as a proportion between 0 and 1).

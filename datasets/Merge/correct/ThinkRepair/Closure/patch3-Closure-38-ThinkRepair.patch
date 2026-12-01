@@ -1,0 +1,34 @@
+--- src/com/google/javascript/jscomp/CodeConsumer.java	2025-12-17 19:04:08.337000000 +0800
++++ src/com/google/javascript/jscomp/CodeConsumer.java	2026-01-22 14:10:12.112389612 +0800
+@@ -250,8 +250,8 @@
+       long value = (long) x;
+       long mantissa = value;
+       int exp = 0;
+-      if (Math.abs(x) >= 100) {
+-        while (mantissa / 10 * Math.pow(10, exp + 1) == value) {
++    if (Math.abs(value) >= 100) {
++      while (mantissa % 10 == 0 && mantissa != 0) {
+           mantissa /= 10;
+           exp++;
+         }
+@@ -262,10 +262,19 @@
+         add(Long.toString(value));
+       }
+     } else {
++    // Handle negative zero carefully:
++    // If previous char is '-', add a space before "-0.0" to avoid "--0.0"
++    if (negativeZero) {
++      if (prev == '-') {
++        add(" -0.0");
++      } else {
++        add("-0.0");
++      }
++    } else {
+       add(String.valueOf(x));
+     }
+   }
+-
++}
+   static boolean isNegativeZero(double x) {
+     return x == 0.0 && Math.copySign(1, x) == -1.0;
+   }

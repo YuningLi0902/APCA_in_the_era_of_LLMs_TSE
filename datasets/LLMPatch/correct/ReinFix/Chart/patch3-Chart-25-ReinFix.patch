@@ -1,0 +1,96 @@
+--- source/org/jfree/chart/renderer/category/StatisticalBarRenderer.java	2025-12-21 15:49:33.319000000 +0800
++++ source/org/jfree/chart/renderer/category/StatisticalBarRenderer.java	2026-01-22 14:25:29.971407087 +0800
+@@ -236,7 +236,6 @@
+                                       StatisticalCategoryDataset dataset,
+                                       int row,
+                                       int column) {
+-                                     
+         RectangleEdge xAxisLocation = plot.getDomainAxisEdge();
+         
+         // BAR Y
+@@ -256,7 +255,9 @@
+ 
+         // BAR X
+         Number meanValue = dataset.getMeanValue(row, column);
+-
++        if (meanValue == null) {
++            return; // or handle this case in another way if needed
++        }
+         double value = meanValue.doubleValue();
+         double base = 0.0;
+         double lclip = getLowerClip();
+@@ -312,7 +313,9 @@
+         }
+ 
+         // standard deviation lines
+-            double valueDelta = dataset.getStdDevValue(row, column).doubleValue();
++        Number stdDevValue = dataset.getStdDevValue(row, column);
++        if (stdDevValue != null) {
++            double valueDelta = stdDevValue.doubleValue();
+             double highVal = rangeAxis.valueToJava2D(meanValue.doubleValue() 
+                     + valueDelta, dataArea, yAxisLocation);
+             double lowVal = rangeAxis.valueToJava2D(meanValue.doubleValue() 
+@@ -341,6 +344,7 @@
+             line = new Line2D.Double(lowVal, rectY + rectHeight * 0.25, 
+                                      lowVal, rectY + rectHeight * 0.75);
+             g2.draw(line);
++        } 
+         
+         CategoryItemLabelGenerator generator = getItemLabelGenerator(row, 
+                 column);
+@@ -354,9 +358,7 @@
+         if (entities != null) {
+             addItemEntity(entities, dataset, row, column, bar);
+         }
+-
+     }
+-
+     /**
+      * Draws an item for a plot with a vertical orientation.
+      * 
+@@ -379,7 +381,6 @@
+                                     StatisticalCategoryDataset dataset,
+                                     int row,
+                                     int column) {
+-                                     
+         RectangleEdge xAxisLocation = plot.getDomainAxisEdge();
+         
+         // BAR X
+@@ -400,7 +401,9 @@
+ 
+         // BAR Y
+         Number meanValue = dataset.getMeanValue(row, column);
+-
++        if (meanValue == null) {
++            return; // or handle this case in another way if needed
++        }
+         double value = meanValue.doubleValue();
+         double base = 0.0;
+         double lclip = getLowerClip();
+@@ -456,7 +459,9 @@
+         }
+ 
+         // standard deviation lines
+-            double valueDelta = dataset.getStdDevValue(row, column).doubleValue();
++        Number stdDevValue = dataset.getStdDevValue(row, column);
++        if (stdDevValue != null) {
++            double valueDelta = stdDevValue.doubleValue();
+             double highVal = rangeAxis.valueToJava2D(meanValue.doubleValue() 
+                     + valueDelta, dataArea, yAxisLocation);
+             double lowVal = rangeAxis.valueToJava2D(meanValue.doubleValue() 
+@@ -484,6 +489,7 @@
+             line = new Line2D.Double(rectX + rectWidth / 2.0d - 5.0d, lowVal,
+                                      rectX + rectWidth / 2.0d + 5.0d, lowVal);
+             g2.draw(line);
++        } 
+         
+         CategoryItemLabelGenerator generator = getItemLabelGenerator(row, 
+                 column);
+@@ -498,7 +504,6 @@
+             addItemEntity(entities, dataset, row, column, bar);
+         }
+     }
+-    
+     /**
+      * Tests this renderer for equality with an arbitrary object.
+      * 

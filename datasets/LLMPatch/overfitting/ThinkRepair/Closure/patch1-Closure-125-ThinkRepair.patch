@@ -1,0 +1,27 @@
+--- src/com/google/javascript/jscomp/TypeCheck.java	2025-12-17 19:02:15.592000000 +0800
++++ src/com/google/javascript/jscomp/TypeCheck.java	2026-01-22 14:10:11.307389596 +0800
+@@ -1656,7 +1656,7 @@
+   private void visitNew(NodeTraversal t, Node n) {
+     Node constructor = n.getFirstChild();
+     JSType type = getJSType(constructor).restrictByNotNullOrUndefined();
+-    if (type.isConstructor() || type.isEmptyType() || type.isUnknownType()) {
++  if (type.isConstructor()) { // Fixed line: only proceed if type.isConstructor() is true
+       FunctionType fnType = type.toMaybeFunctionType();
+       if (fnType != null) {
+         visitParameterList(t, n, fnType);
+@@ -1664,12 +1664,14 @@
+       } else {
+         ensureTyped(t, n);
+       }
++  } else if (type.isEmptyType() || type.isUnknownType()) {
++    // Allow empty or unknown type without reporting error.
++    ensureTyped(t, n);
+     } else {
+       report(t, n, NOT_A_CONSTRUCTOR);
+       ensureTyped(t, n);
+     }
+   }
+-
+   /**
+    * Check whether there's any property conflict for for a particular super
+    * interface

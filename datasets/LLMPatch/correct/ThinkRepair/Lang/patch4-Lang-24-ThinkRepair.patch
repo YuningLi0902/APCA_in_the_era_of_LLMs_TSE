@@ -1,0 +1,113 @@
+--- src/main/java/org/apache/commons/lang3/math/NumberUtils.java	2025-12-17 19:07:37.366000000 +0800
++++ src/main/java/org/apache/commons/lang3/math/NumberUtils.java	2026-01-22 14:10:14.204389652 +0800
+@@ -1317,7 +1317,7 @@
+      * @return <code>true</code> if the string is a correctly formatted number
+      */
+     public static boolean isNumber(String str) {
+-        if (StringUtils.isEmpty(str)) {
++    if (str == null || str.length() == 0) {
+             return false;
+         }
+         char[] chars = str.toCharArray();
+@@ -1329,16 +1329,17 @@
+         // deal with any possible sign up front
+         int start = (chars[0] == '-') ? 1 : 0;
+         if (sz > start + 1) {
+-            if (chars[start] == '0' && chars[start + 1] == 'x') {
++        if (chars[start] == '0' && (chars[start + 1] == 'x' || chars[start + 1] == 'X')) {
+                 int i = start + 2;
+                 if (i == sz) {
+                     return false; // str == "0x"
+                 }
+                 // checking hex (it can't be anything else)
+                 for (; i < chars.length; i++) {
+-                    if ((chars[i] < '0' || chars[i] > '9')
+-                        && (chars[i] < 'a' || chars[i] > 'f')
+-                        && (chars[i] < 'A' || chars[i] > 'F')) {
++                char ch = chars[i];
++                if ((ch < '0' || ch > '9')
++                    && (ch < 'a' || ch > 'f')
++                    && (ch < 'A' || ch > 'F')) {
+                         return false;
+                     }
+                 }
+@@ -1351,17 +1352,18 @@
+         // loop to the next to last char or to the last char if we need another digit to
+         // make a valid number (e.g. chars[0..5] = "1234E")
+         while (i < sz || (i < sz + 1 && allowSigns && !foundDigit)) {
+-            if (chars[i] >= '0' && chars[i] <= '9') {
++        char ch = chars[i];
++        if (ch >= '0' && ch <= '9') {
+                 foundDigit = true;
+                 allowSigns = false;
+ 
+-            } else if (chars[i] == '.') {
++        } else if (ch == '.') {
+                 if (hasDecPoint || hasExp) {
+                     // two decimal points or dec in exponent   
+                     return false;
+                 }
+                 hasDecPoint = true;
+-            } else if (chars[i] == 'e' || chars[i] == 'E') {
++        } else if (ch == 'e' || ch == 'E') {
+                 // we've already taken care of hex.
+                 if (hasExp) {
+                     // two E's
+@@ -1372,7 +1374,7 @@
+                 }
+                 hasExp = true;
+                 allowSigns = true;
+-            } else if (chars[i] == '+' || chars[i] == '-') {
++        } else if (ch == '+' || ch == '-') {
+                 if (!allowSigns) {
+                     return false;
+                 }
+@@ -1384,15 +1386,16 @@
+             i++;
+         }
+         if (i < chars.length) {
+-            if (chars[i] >= '0' && chars[i] <= '9') {
++        char ch = chars[i];
++        if (ch >= '0' && ch <= '9') {
+                 // no type qualifier, OK
+                 return true;
+             }
+-            if (chars[i] == 'e' || chars[i] == 'E') {
++        if (ch == 'e' || ch == 'E') {
+                 // can't have an E at the last byte
+                 return false;
+             }
+-            if (chars[i] == '.') {
++        if (ch == '.') {
+                 if (hasDecPoint || hasExp) {
+                     // two decimal points or dec in exponent
+                     return false;
+@@ -1401,16 +1404,15 @@
+                 return foundDigit;
+             }
+             if (!allowSigns
+-                && (chars[i] == 'd'
+-                    || chars[i] == 'D'
+-                    || chars[i] == 'f'
+-                    || chars[i] == 'F')) {
++            && (ch == 'd'
++                || ch == 'D'
++                || ch == 'f'
++                || ch == 'F')) {
+                 return foundDigit;
+             }
+-            if (chars[i] == 'l'
+-                || chars[i] == 'L') {
++        if (ch == 'l' || ch == 'L') {
+                 // not allowing L with an exponent or decimal point
+-                return foundDigit && !hasExp;
++            return foundDigit && !hasExp && !hasDecPoint; // FIXED: added check !hasDecPoint
+             }
+             // last character is illegal
+             return false;
+@@ -1419,5 +1421,4 @@
+         // found digit it to make sure weird stuff like '.' and '1E-' doesn't pass
+         return !allowSigns && foundDigit;
+     }
+-    
+ }

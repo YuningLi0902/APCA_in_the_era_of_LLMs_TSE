@@ -1,0 +1,45 @@
+--- src/main/java/org/apache/commons/lang3/StringUtils.java	2025-12-21 15:51:17.375000000 +0800
++++ src/main/java/org/apache/commons/lang3/StringUtils.java	2026-01-22 14:25:31.472407116 +0800
+@@ -3295,7 +3295,8 @@
+             return EMPTY;
+         }
+         
+-        StringBuilder buf = new StringBuilder((array[startIndex] == null ? 16 : array[startIndex].toString().length()) + 1);
++    // Initialize with a safe default size
++    StringBuilder buf = new StringBuilder(16);
+ 
+         for (int i = startIndex; i < endIndex; i++) {
+             if (i > startIndex) {
+@@ -3307,7 +3308,6 @@
+         }
+         return buf.toString();
+     }
+-
+     /**
+      * <p>Joins the elements of the provided array into a single String
+      * containing the provided list of elements.</p>
+@@ -3373,14 +3373,13 @@
+             separator = EMPTY;
+         }
+ 
+-        // endIndex - startIndex > 0:   Len = NofStrings *(len(firstString) + len(separator))
+-        //           (Assuming that all Strings are roughly equally long)
+         int noOfItems = (endIndex - startIndex);
+         if (noOfItems <= 0) {
+             return EMPTY;
+         }
+ 
+-        StringBuilder buf = new StringBuilder((array[startIndex] == null ? 16 : array[startIndex].toString().length()) + separator.length());
++    // Initialize with a safe default size
++    StringBuilder buf = new StringBuilder(16 + separator.length());
+ 
+         for (int i = startIndex; i < endIndex; i++) {
+             if (i > startIndex) {
+@@ -3392,7 +3391,6 @@
+         }
+         return buf.toString();
+     }
+-
+     /**
+      * <p>Joins the elements of the provided {@code Iterator} into
+      * a single String containing the provided elements.</p>

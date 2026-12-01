@@ -1,0 +1,58 @@
+--- src/java/org/apache/commons/lang/text/ExtendedMessageFormat.java	2025-12-17 19:08:36.980000000 +0800
++++ src/java/org/apache/commons/lang/text/ExtendedMessageFormat.java	2026-01-22 14:10:15.505389676 +0800
+@@ -419,30 +419,40 @@
+         int start = pos.getIndex();
+         char[] c = pattern.toCharArray();
+         if (escapingOn && c[start] == QUOTE) {
+-            return appendTo == null ? null : appendTo.append(QUOTE);
++        // If escaping is on and the current char is QUOTE, append it once and move index forward
++        if (appendTo != null) {
++            appendTo.append(QUOTE);
++        }
++        pos.setIndex(start + 1);
++        return appendTo;
+         }
+         int lastHold = start;
+-        for (int i = pos.getIndex(); i < pattern.length(); i++) {
+-            if (escapingOn && pattern.substring(i).startsWith(ESCAPED_QUOTE)) {
+-                appendTo.append(c, lastHold, pos.getIndex() - lastHold).append(
+-                        QUOTE);
+-                pos.setIndex(i + ESCAPED_QUOTE.length());
+-                lastHold = pos.getIndex();
++    for (int i = pos.getIndex(); i < pattern.length(); /* incremented inside */) {
++        if (escapingOn && pattern.startsWith(ESCAPED_QUOTE, i)) {
++            if (appendTo != null) {
++                // append chars from lastHold up to i (exclusive)
++                appendTo.append(c, lastHold, i - lastHold).append(QUOTE);
++            }
++            i += ESCAPED_QUOTE.length();
++            pos.setIndex(i);
++            lastHold = i;
+                 continue;
+             }
+-            switch (c[pos.getIndex()]) {
+-            case QUOTE:
+-                next(pos);
+-                return appendTo == null ? null : appendTo.append(c, lastHold,
+-                        pos.getIndex() - lastHold);
+-            default:
+-                next(pos);
++        char currentChar = c[i];
++        if (currentChar == QUOTE) {
++            // Found closing quote, append chars from lastHold up to i (exclusive)
++            if (appendTo != null) {
++                appendTo.append(c, lastHold, i - lastHold);
++            }
++            pos.setIndex(i + 1);
++            return appendTo;
+             }
++        i++;
++        pos.setIndex(i);
+         }
+         throw new IllegalArgumentException(
+                 "Unterminated quoted string at position " + start);
+     }
+-
+     /**
+      * Consume quoted string only
+      * 

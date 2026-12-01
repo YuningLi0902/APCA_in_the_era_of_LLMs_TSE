@@ -1,0 +1,21 @@
+--- src/com/google/javascript/jscomp/TypeCheck.java	2025-12-17 19:05:24.167000000 +0800
++++ src/com/google/javascript/jscomp/TypeCheck.java	2026-01-22 14:10:12.810389625 +0800
+@@ -513,7 +513,10 @@
+         // Object literal keys are handled with OBJECTLIT
+         if (!NodeUtil.isObjectLitKey(n, n.getParent())) {
+           ensureTyped(t, n, STRING_TYPE);
++      }
+           // Object literal keys are not typeable
++      else {
++        typeable = false;
+         }
+         break;
+ 
+@@ -811,7 +814,6 @@
+ 
+     checkNoTypeCheckSection(n, false);
+   }
+-
+   /**
+    * Counts the given node in the typed statistics.
+    * @param n a node that should be typed

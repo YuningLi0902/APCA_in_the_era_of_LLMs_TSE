@@ -1,0 +1,18 @@
+--- src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java	2025-12-17 19:09:53.811000000 +0800
++++ src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java	2026-01-22 14:10:16.329389692 +0800
+@@ -1416,9 +1416,13 @@
+         }
+ 
+         // fix value to take special cases (+0/+0, +0/-0, -0/+0, -0/-0, +/-infinity) correctly
+-
++    for (int i = 0; i < getSize(); ++i) {
++        if (Double.isNaN(result[resultOffset + i])) {
++            // NaN means both x and y were zero or invalid input, fix by computing Math.atan2 element-wise
++            result[resultOffset + i] = Math.atan2(y[yOffset + i], x[xOffset + i]);
++        }
++    }
+     }
+-
+     /** Compute hyperbolic cosine of a derivative structure.
+      * @param operand array holding the operand
+      * @param operandOffset offset of the operand in its array

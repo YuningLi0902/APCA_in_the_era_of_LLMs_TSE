@@ -1,0 +1,28 @@
+--- src/main/java/org/apache/commons/math3/genetics/ElitisticListPopulation.java	2025-12-21 15:52:38.625000000 +0800
++++ src/main/java/org/apache/commons/math3/genetics/ElitisticListPopulation.java	2026-01-22 14:25:35.530407193 +0800
+@@ -48,9 +48,11 @@
+                                    final int populationLimit,
+                                    final double elitismRate) {
+         super(chromosomes, populationLimit);
++    if (elitismRate < 0 || elitismRate > 1) {
++        throw new OutOfRangeException(0, 1, elitismRate);
++    }
+         this.elitismRate = elitismRate;
+     }
+-
+     /**
+      * Creates a new ListPopulation instance and initializes its inner
+      * chromosome list.
+@@ -62,9 +64,11 @@
+      */
+     public ElitisticListPopulation(final int populationLimit, final double elitismRate) {
+         super(populationLimit);
++    if (elitismRate < 0 || elitismRate > 1) {
++        throw new OutOfRangeException(0, 1, elitismRate);
++    }
+         this.elitismRate = elitismRate;
+     }
+-
+     /**
+      * Start the population for the next generation. The <code>{@link #elitismRate}</code>
+      * percents of the best chromosomes are directly copied to the next generation.

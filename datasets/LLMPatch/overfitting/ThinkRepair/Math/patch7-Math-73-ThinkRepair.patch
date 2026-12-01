@@ -1,0 +1,46 @@
+--- src/main/java/org/apache/commons/math/analysis/solvers/BrentSolver.java	2025-12-17 19:13:47.123000000 +0800
++++ src/main/java/org/apache/commons/math/analysis/solvers/BrentSolver.java	2026-01-22 14:10:18.767389738 +0800
+@@ -112,33 +112,31 @@
+         // return the first endpoint if it is good enough
+         double yMin = f.value(min);
+         if (Math.abs(yMin) <= functionValueAccuracy) {
+-            setResult(yMin, 0);
++        setResult(min, 0);
+             return result;
+         }
+ 
+-        // reduce interval if min and initial bracket the root
+-        if (yInitial * yMin < 0) {
+-            return solve(f, min, yMin, initial, yInitial, min, yMin);
+-        }
+-
+         // return the second endpoint if it is good enough
+         double yMax = f.value(max);
+         if (Math.abs(yMax) <= functionValueAccuracy) {
+-            setResult(yMax, 0);
++        setResult(max, 0);
+             return result;
+         }
+ 
+-        // reduce interval if initial and max bracket the root
++    // check if min and initial bracket the root
++    if (yMin * yInitial < 0) {
++        return solve(f, min, yMin, initial, yInitial, min, yMin);
++    }
++
++    // check if initial and max bracket the root
+         if (yInitial * yMax < 0) {
+             return solve(f, initial, yInitial, max, yMax, initial, yInitial);
+         }
+ 
+-
+-        // full Brent algorithm starting with provided initial guess
+-        return solve(f, min, yMin, max, yMax, initial, yInitial);
++    // no bracket found; throw exception as root is not bracketed within [min,max]
++    throw new IllegalArgumentException("Function values at endpoints do not bracket a root.");
+ 
+     }
+-
+     /**
+      * Find a zero in the given interval.
+      * <p>

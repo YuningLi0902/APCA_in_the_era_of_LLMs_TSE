@@ -1,0 +1,19 @@
+--- src/com/google/javascript/jscomp/TypeCheck.java	2025-12-17 19:02:15.592000000 +0800
++++ src/com/google/javascript/jscomp/TypeCheck.java	2026-01-22 14:10:11.424389599 +0800
+@@ -1660,7 +1660,7 @@
+       FunctionType fnType = type.toMaybeFunctionType();
+       if (fnType != null) {
+         visitParameterList(t, n, fnType);
+-        ensureTyped(t, n, fnType.getInstanceType());
++      ensureTyped(t, n, fnType.isConstructor() ? fnType.getInstanceType() : type);
+       } else {
+         ensureTyped(t, n);
+       }
+@@ -1669,7 +1669,6 @@
+       ensureTyped(t, n);
+     }
+   }
+-
+   /**
+    * Check whether there's any property conflict for for a particular super
+    * interface

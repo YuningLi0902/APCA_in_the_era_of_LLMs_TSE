@@ -1,0 +1,37 @@
+--- src/java/org/apache/commons/lang/math/NumberUtils.java	2025-12-17 19:09:27.817000000 +0800
++++ src/java/org/apache/commons/lang/math/NumberUtils.java	2026-01-22 14:10:16.013389686 +0800
+@@ -416,7 +416,10 @@
+         String dec;
+         String exp;
+         int decPos = str.indexOf('.');
+-        int expPos = str.indexOf('e') + str.indexOf('E') + 1;
++    int expPos = str.indexOf('e');
++    if (expPos < 0) {
++        expPos = str.indexOf('E');
++    }
+ 
+         if (decPos > -1) {
+ 
+@@ -449,9 +452,13 @@
+             switch (lastChar) {
+                 case 'l' :
+                 case 'L' :
++                // Fix: numeric substring must start at 0 for isDigits
++                // and check properly for leading minus.
+                     if (dec == null
+                         && exp == null
+-                        && isDigits(numeric.substring(1))
++                    && (numeric.charAt(0) == '-' 
++                        ? isDigits(numeric.substring(1)) 
++                        : isDigits(numeric))
+                         && (numeric.charAt(0) == '-' || Character.isDigit(numeric.charAt(0)))) {
+                         try {
+                             return createLong(numeric);
+@@ -543,7 +550,6 @@
+             }
+         }
+     }
+-
+     /**
+      * <p>Utility method for {@link #createNumber(java.lang.String)}.</p>
+      *

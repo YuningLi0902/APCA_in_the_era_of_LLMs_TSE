@@ -1,0 +1,43 @@
+--- src/main/java/org/apache/commons/lang3/math/NumberUtils.java	2025-12-17 19:07:45.667000000 +0800
++++ src/main/java/org/apache/commons/lang3/math/NumberUtils.java	2026-01-22 14:10:14.338389654 +0800
+@@ -471,12 +471,21 @@
+         String dec;
+         String exp;
+         int decPos = str.indexOf('.');
+-        int expPos = str.indexOf('e') + str.indexOf('E') + 1;
++    int expPosE = str.indexOf('e');
++    int expPosEE = str.indexOf('E');
++    int expPos = -1;
++    if (expPosE == -1) {
++        expPos = expPosEE;
++    } else if (expPosEE == -1) {
++        expPos = expPosE;
++    } else {
++        expPos = Math.min(expPosE, expPosEE);
++    }
+ 
+         if (decPos > -1) {
+ 
+             if (expPos > -1) {
+-                if (expPos < decPos) {
++            if (expPos < decPos) { // Fixed Line: exp cannot come before decimal point
+                     throw new NumberFormatException(str + " is not a valid number.");
+                 }
+                 dec = str.substring(decPos + 1, expPos);
+@@ -486,7 +495,7 @@
+             mant = str.substring(0, decPos);
+         } else {
+             if (expPos > -1) {
+-                mant = str.substring(0, expPos);
++            mant = str.substring(0, expPos); // Fixed Line: if decimal point missing, mantissa up to exponent
+             } else {
+                 mant = str;
+             }
+@@ -597,7 +606,6 @@
+             }
+         }
+     }
+-
+     /**
+      * <p>Utility method for {@link #createNumber(java.lang.String)}.</p>
+      *

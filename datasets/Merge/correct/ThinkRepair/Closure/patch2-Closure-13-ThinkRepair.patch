@@ -1,0 +1,26 @@
+--- src/com/google/javascript/jscomp/PeepholeOptimizationsPass.java	2025-12-17 19:02:34.510000000 +0800
++++ src/com/google/javascript/jscomp/PeepholeOptimizationsPass.java	2026-01-22 14:10:11.688389604 +0800
+@@ -123,20 +123,19 @@
+     do {
+       Node c = node.getFirstChild();
+       while(c != null) {
++      Node next = c.getNext();  // Fixed Line: save next before recursive call to avoid issues if c is modified during traverse
+         traverse(c);
+-        Node next = c.getNext();
+-        c = next;
++      c = next;                 // Fixed Line: use saved next after traverse
+       }
+ 
+       visit(node);
+       visits++;
+ 
+-      Preconditions.checkState(visits < 10000, "too many interations");
++    Preconditions.checkState(visits < 10000, "too many iterations"); // Fixed typo: interations → iterations
+     } while (shouldRetraverse(node));
+ 
+     exitNode(node);
+   }
+-
+   private boolean shouldRetraverse(Node node) {
+     if (node.getParent() != null && node.isFunction() || node.isScript()) {
+       ScopeState state = traversalState.peek();

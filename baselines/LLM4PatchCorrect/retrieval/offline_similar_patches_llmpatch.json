@@ -1,0 +1,2290 @@
+{
+  "LLMPatch/overfitting/ReinFix/Math/patch1-Math-103-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Chart/patch9-Chart-13-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch5-Math-56-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Chart/patch11-Chart-1-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch1-Closure-57-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch6-Lang-16-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Lang/patch12-Lang-16-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch1-Math-80-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch3-Closure-115-ThinkRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-116-dev.patch",
+      1,
+      0.9656633084149859
+    ]
+  ],
+  "LLMPatch/correct/ThinkRepair/Lang/patch7-Lang-16-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Chart/patch8-Chart-13-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch1-Closure-73-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch4-Chart-25-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch6-Math-11-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch6-Lang-17-ThinkRepair.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Lang/patch2-Lang-6-SequenceR-plausible.patch",
+      0,
+      0.9236852808105551
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-6-dev.patch",
+      1,
+      0.9135758565059305
+    ],
+    [
+      "Lin2022TOSEM/correct/SOFix/Lang/patch1-Lang-6-SOFix.patch",
+      1,
+      0.9135758565059305
+    ],
+    [
+      "Lin2022TOSEM/correct/AVATAR/Lang/patch1-Lang-6-AVATAR.patch",
+      1,
+      0.9132318412639664
+    ]
+  ],
+  "LLMPatch/overfitting/ReinFix/Chart/patch2-Chart-16-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch6-Closure-11-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch3-Lang-35-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch1-Math-105-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch10-Lang-50-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch7-Lang-16-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch10-Math-3-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch3-Lang-27-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch16-Chart-15-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch3-Lang-31-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch8-Lang-27-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Time/patch1-Time-15-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch13-Lang-57-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch1-Math-29-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch1-Closure-52-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch4-Lang-33-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch5-Lang-16-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch1-Lang-20-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch4-Math-20-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Chart/patch12-Chart-1-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch1-Chart-16-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch19-Lang-50-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch5-Closure-56-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Chart/patch6-Chart-5-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch3-Math-5-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch2-Closure-129-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch11-Closure-38-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch8-Math-82-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch5-Closure-86-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch17-Lang-62-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch1-Closure-92-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch8-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9949382224891818
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch1-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9939094102067737
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch10-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.993506251022434
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch5-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.950076964027375
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch9-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9381761454992728
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch6-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9047584392708741
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch2-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9041116424538391
+    ]
+  ],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch2-Lang-18-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch5-Lang-51-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch11-Chart-25-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch3-Lang-51-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch2-Math-5-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-47-dev.patch",
+      1,
+      0.9135151166172248
+    ]
+  ],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch9-Lang-57-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch3-Math-53-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch2-Math-103-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch3-Math-75-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch5-Lang-50-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch4-Closure-9-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch1-Math-11-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch12-Lang-24-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-36-dev.patch",
+      1,
+      0.9111795294888269
+    ]
+  ],
+  "LLMPatch/overfitting/ReinFix/Chart/patch26-Chart-15-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch4-Closure-38-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch1-Math-50-ThinkRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-51-dev.patch",
+      1,
+      0.9169616881771882
+    ]
+  ],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch7-Math-79-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Chart/patch1-Chart-9-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Lang/patch5-Lang-38-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch3-Closure-126-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch2-Closure-86-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch2-Closure-128-ThinkRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-52-dev.patch",
+      1,
+      0.9005081533909384
+    ]
+  ],
+  "LLMPatch/correct/ChatRepair/Chart/patch5-Chart-9-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch9-Closure-38-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch1-Math-59-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch7-Closure-38-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch3-Lang-62-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch2-Math-30-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch9-Lang-27-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch4-Lang-42-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Chart/patch2-Chart-9-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch4-Math-59-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch1-Closure-19-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch1-Math-91-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch6-Lang-16-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch10-Lang-62-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch5-Lang-62-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch12-Math-32-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch17-Math-32-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Lang/patch3-Lang-51-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch3-Lang-22-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch3-Math-89-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch7-Math-85-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch4-Closure-38-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch6-Math-73-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch1-Math-2-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch6-Lang-62-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch3-Math-93-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Time/patch1-Time-19-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-25-dev.patch",
+      1,
+      0.9482034109322517
+    ]
+  ],
+  "LLMPatch/overfitting/ChatRepair/Math/patch5-Math-75-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch3-Math-29-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch4-Math-89-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch5-Closure-40-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch2-Lang-38-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch4-Closure-11-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch7-Closure-80-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch5-Closure-11-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch1-Math-75-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch15-Lang-50-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch9-Math-91-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch1-Lang-44-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch3-Closure-41-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch1-Closure-80-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch13-Lang-24-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch2-Closure-56-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch7-Lang-7-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/overfitting/Nopol/Lang/patch1-Lang-58-Nopol-plausible.patch",
+      0,
+      0.9308776368120928
+    ]
+  ],
+  "LLMPatch/correct/ReinFix/Closure/patch1-Closure-101-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch8-Closure-73-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch6-Closure-104-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch7-Lang-28-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Time/patch4-Time-13-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch5-Math-80-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch6-Lang-63-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch8-Math-81-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch2-Lang-22-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Time/patch1-Time-17-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch2-Chart-24-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch7-Closure-73-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch8-Chart-21-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch12-Closure-9-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch11-Closure-125-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch2-Lang-33-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch4-Lang-28-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch3-Math-20-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch4-Lang-22-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/correct/ACS/Math/patch2-Math-99-ACS.patch",
+      1,
+      0.91168897117671
+    ],
+    [
+      "Lin2022TOSEM/correct/ICSE18/patch1-Math-99-ACS.patch",
+      1,
+      0.910995040278895
+    ]
+  ],
+  "LLMPatch/correct/ChatRepair/Lang/patch9-Lang-16-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch6-Math-10-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Chart/patch1-Chart-10-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch2-Closure-62-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch1-Lang-26-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch4-Math-29-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-49-dev.patch",
+      1,
+      0.9318077210859996
+    ]
+  ],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch1-Closure-2-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch3-Lang-28-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch4-Closure-10-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch2-Math-56-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch5-Lang-16-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch2-Closure-125-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch1-Math-22-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Chart/patch12-Chart-13-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Chart/patch2-Chart-11-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch3-Closure-56-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch1-Closure-52-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch3-Closure-125-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch3-Closure-64-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch11-Math-10-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch15-Chart-15-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch1-Math-36-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch7-Math-11-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch1-Lang-24-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch9-Math-93-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch2-Lang-51-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch1-Closure-126-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch5-Math-11-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch4-Closure-126-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch2-Math-3-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch3-Math-3-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch10-Math-82-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch10-Lang-57-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch12-Lang-62-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch6-Math-29-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch8-Lang-7-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-44-dev.patch",
+      1,
+      0.9048784744301359
+    ],
+    [
+      "Lin2022TOSEM/overfitting/Nopol/Lang/patch1-Lang-58-Nopol-plausible.patch",
+      0,
+      0.9046746081273035
+    ]
+  ],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch5-Lang-38-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch2-Closure-126-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch14-Math-85-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch2-Lang-26-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch4-Chart-13-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch2-Math-47-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch9-Closure-10-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch24-Chart-15-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch10-Closure-18-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch1-Math-2-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch3-Lang-27-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch8-Lang-57-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch9-Math-10-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch3-Closure-52-ThinkRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-128-dev.patch",
+      1,
+      0.9463683768458218
+    ]
+  ],
+  "LLMPatch/overfitting/ChatRepair/Math/patch13-Math-32-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Lang/patch1-Lang-33-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch6-Lang-38-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Chart/patch7-Chart-1-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch4-Math-33-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch6-Lang-57-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch7-Lang-60-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch5-Math-10-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch1-Math-56-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch1-Lang-28-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-19-dev.patch",
+      1,
+      0.9001049630455016
+    ]
+  ],
+  "LLMPatch/correct/ReinFix/Time/patch1-Time-3-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch10-Lang-42-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch10-Math-75-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch1-Math-11-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Chart/patch6-Chart-10-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch6-Closure-80-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch3-Lang-52-ThinkRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/Nopol/Lang/patch1-Lang-46-Nopol.patch",
+      1,
+      0.9293071818839445
+    ],
+    [
+      "Lin2022TOSEM/overfitting/ICSE18/patch1-Lang-46-Nopol2015-plausible.patch",
+      0,
+      0.9129976529673864
+    ]
+  ],
+  "LLMPatch/overfitting/ReinFix/Time/patch3-Time-13-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch3-Closure-125-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch7-Lang-51-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch2-Chart-12-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch9-Lang-35-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch7-Lang-20-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Time/patch2-Time-3-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch3-Chart-1-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch3-Math-30-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Lang/patch5-Lang-33-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch5-Math-10-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch4-Math-69-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch13-Chart-25-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch4-Math-53-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch4-Math-10-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch17-Chart-25-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch5-Closure-131-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch1-Math-32-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch9-Chart-15-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch11-Closure-11-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch1-Lang-54-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-5-dev.patch",
+      1,
+      0.9186538556936418
+    ]
+  ],
+  "LLMPatch/correct/ReinFix/Lang/patch1-Lang-37-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch7-Lang-39-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch4-Math-91-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch2-Math-30-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch1-Lang-6-ThinkRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-17-dev.patch",
+      1,
+      0.9527511025099139
+    ]
+  ],
+  "LLMPatch/overfitting/ReinFix/Closure/patch1-Closure-21-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch4-Chart-21-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch1-Lang-5-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-2-dev.patch",
+      1,
+      0.9106500836814831
+    ]
+  ],
+  "LLMPatch/correct/ReinFix/Math/patch2-Math-100-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch1-Math-94-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch9-Closure-97-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch4-Lang-57-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch7-Lang-27-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch5-Closure-129-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch7-Closure-11-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch1-Math-8-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch9-Closure-104-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch3-Closure-61-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch5-Closure-80-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch2-Closure-40-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch1-Math-88-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Chart/patch3-Chart-10-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch37-Chart-15-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch5-Lang-57-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch13-Math-82-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch1-Closure-62-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/overfitting/Jaid/Closure/patch1-Closure-63-Jaid-plausible.patch",
+      0,
+      0.992746588068497
+    ]
+  ],
+  "LLMPatch/correct/ChatRepair/Math/patch1-Math-94-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch1-Lang-33-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch1-Closure-94-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch7-Lang-37-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch1-Lang-39-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch1-Lang-59-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/TBar/Lang/patch1-Lang-47-TBar.patch",
+      1,
+      0.9369375226230752
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-47-dev.patch",
+      1,
+      0.9150754049455087
+    ]
+  ],
+  "LLMPatch/overfitting/ReinFix/Chart/patch25-Chart-15-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch3-Math-53-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch4-Lang-22-ThinkRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/ACS/Math/patch2-Math-99-ACS.patch",
+      1,
+      0.9156891694080069
+    ],
+    [
+      "Lin2022TOSEM/correct/ICSE18/patch1-Math-99-ACS.patch",
+      1,
+      0.9123748723271475
+    ]
+  ],
+  "LLMPatch/correct/ThinkRepair/Math/patch1-Math-89-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch4-Lang-45-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch4-Math-47-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Chart/patch3-Chart-13-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch1-Lang-57-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch3-Lang-59-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch1-Lang-21-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch8-Closure-38-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch6-Math-32-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch11-Closure-57-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch3-Math-105-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch6-Chart-25-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch1-Lang-42-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch3-Closure-107-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Chart/patch1-Chart-5-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch15-Closure-125-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch2-Math-57-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch2-Chart-13-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch2-Chart-19-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch1-Closure-13-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch1-Chart-4-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch7-Math-56-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch3-Closure-97-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch6-Closure-131-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch3-Chart-16-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch5-Closure-97-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch1-Closure-125-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch2-Lang-17-ThinkRepair.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Lang/patch2-Lang-6-SequenceR-plausible.patch",
+      0,
+      0.9179781774641246
+    ],
+    [
+      "Lin2022TOSEM/correct/AVATAR/Lang/patch1-Lang-6-AVATAR.patch",
+      1,
+      0.9091619169220209
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-6-dev.patch",
+      1,
+      0.9081407385274229
+    ],
+    [
+      "Lin2022TOSEM/correct/SOFix/Lang/patch1-Lang-6-SOFix.patch",
+      1,
+      0.9081407385274229
+    ]
+  ],
+  "LLMPatch/overfitting/ReinFix/Closure/patch2-Closure-64-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch16-Math-10-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch1-Chart-25-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch1-Lang-16-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch5-Lang-6-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-17-dev.patch",
+      1,
+      0.915248620680066
+    ]
+  ],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch1-Closure-109-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch2-Lang-55-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch16-Lang-35-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch5-Closure-92-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch8-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9867734113145902
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch10-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9855503995744996
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch1-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9852343425469708
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch5-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9497711520753481
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch9-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9300643325603909
+    ]
+  ],
+  "LLMPatch/overfitting/ReinFix/Math/patch4-Math-32-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch1-Math-57-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch14-Math-81-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch4-Closure-97-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch11-Lang-57-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch1-Math-41-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch1-Lang-39-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch2-Chart-17-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch9-Math-26-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch15-Math-91-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Lang/patch2-Lang-33-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch2-Math-2-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch6-Closure-40-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch15-Closure-73-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch11-Closure-86-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch2-Math-8-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch8-Closure-86-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch3-Lang-63-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch12-Lang-50-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch2-Lang-47-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch6-Lang-59-CapGen-plausible.patch",
+      0,
+      0.9428983539868132
+    ],
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch13-Lang-59-CapGen-plausible.patch",
+      0,
+      0.9349580934545839
+    ],
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch12-Lang-59-CapGen-plausible.patch",
+      0,
+      0.934599766316923
+    ],
+    [
+      "Lin2022TOSEM/correct/TBar/Lang/patch1-Lang-59-TBar.patch",
+      1,
+      0.9155298824606654
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-59-dev.patch",
+      1,
+      0.9133169399630625
+    ],
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch5-Lang-59-CapGen-plausible.patch",
+      0,
+      0.9132956714592306
+    ],
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch4-Lang-59-CapGen-plausible.patch",
+      0,
+      0.9128821621810861
+    ],
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch2-Lang-59-CapGen-plausible.patch",
+      0,
+      0.9119920068510989
+    ],
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch1-Lang-59-CapGen-plausible.patch",
+      0,
+      0.9115652345734772
+    ],
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch11-Lang-59-CapGen-plausible.patch",
+      0,
+      0.9110017150433193
+    ]
+  ],
+  "LLMPatch/correct/ReinFix/Closure/patch4-Closure-104-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch3-Lang-42-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch3-Math-34-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch5-Lang-28-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch6-Closure-57-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch2-Lang-63-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch1-Closure-5-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch9-Closure-101-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch5-Closure-107-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch3-Math-11-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Chart/patch1-Chart-24-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch24-Chart-21-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch7-Math-91-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch6-Lang-60-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch2-Closure-104-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch12-Math-81-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Chart/patch4-Chart-10-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch4-Math-91-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch3-Lang-51-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch8-Lang-24-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch2-Lang-40-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch4-Closure-124-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch7-Math-81-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch4-Math-56-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch3-Lang-45-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch3-Math-101-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch3-Lang-11-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Chart/patch8-Chart-10-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch8-Math-73-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch4-Lang-6-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-17-dev.patch",
+      1,
+      0.9081104602753017
+    ]
+  ],
+  "LLMPatch/overfitting/ReinFix/Chart/patch9-Chart-16-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch4-Math-85-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Lang/patch3-Lang-61-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch3-Math-73-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch10-Math-47-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch3-Lang-58-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-44-kPAR-plausible.patch",
+      0,
+      0.9290741925521541
+    ],
+    [
+      "Lin2022TOSEM/overfitting/Nopol/Lang/patch1-Lang-44-Nopol-plausible.patch",
+      0,
+      0.9197181407430977
+    ],
+    [
+      "Lin2022TOSEM/overfitting/ICSE18/patch1-Lang-44-Nopol2017-plausible.patch",
+      0,
+      0.9109255879132377
+    ]
+  ],
+  "LLMPatch/overfitting/ReinFix/Lang/patch13-Lang-50-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch2-Math-101-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch4-Math-79-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch16-Lang-62-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch8-Closure-97-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch3-Chart-15-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch2-Math-10-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch1-Math-82-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch7-Math-3-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch13-Math-91-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch3-Math-83-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-88-dev.patch",
+      1,
+      0.9032327389848447
+    ]
+  ],
+  "LLMPatch/correct/ThinkRepair/Lang/patch2-Lang-14-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Chart/patch8-Chart-5-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch25-Math-2-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch2-Chart-5-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch4-Closure-80-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch16-Chart-21-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch4-Chart-1-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch4-Closure-52-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch3-Lang-12-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch3-Math-81-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch5-Lang-12-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch3-Lang-50-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch3-Math-26-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch6-Closure-9-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch10-Chart-21-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch1-Lang-27-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch3-Math-89-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch1-Closure-94-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch6-Lang-39-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch11-Math-81-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch5-Lang-39-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch7-Math-29-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch4-Lang-34-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch14-Math-91-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch4-Closure-57-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch1-Closure-88-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch10-Math-29-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch3-Lang-24-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-36-dev.patch",
+      1,
+      0.9008340862608847
+    ]
+  ],
+  "LLMPatch/correct/ReinFix/Lang/patch8-Lang-35-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch2-Closure-19-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch16-Math-2-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch4-Math-53-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch6-Math-93-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch12-Math-85-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch1-Lang-22-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch1-Math-87-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch2-Lang-59-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch10-Chart-25-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch1-Math-80-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch9-Math-87-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Lang/patch4-Lang-16-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch5-Math-32-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch3-Math-32-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch1-Lang-31-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch4-Math-59-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch10-Closure-86-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch7-Lang-24-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch13-Lang-7-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch2-Lang-6-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Lang/patch13-Lang-16-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch12-Closure-57-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch7-Math-87-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch2-Lang-51-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch7-Lang-27-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-58-kPAR-plausible.patch",
+      0,
+      0.92658154991565
+    ],
+    [
+      "Lin2022TOSEM/overfitting/TBar/Lang/patch1-Lang-58-TBar-plausible.patch",
+      0,
+      0.9218913036354975
+    ],
+    [
+      "Lin2022TOSEM/overfitting/TBar/Lang/patch1-Lang-44-TBar-plausible.patch",
+      0,
+      0.9207250181699489
+    ],
+    [
+      "Lin2022TOSEM/overfitting/ICSE18/patch1-Lang-58-Nopol2017-plausible.patch",
+      0,
+      0.9092997874247137
+    ],
+    [
+      "Lin2022TOSEM/overfitting/ICSE18/patch1-Lang-44-Nopol2017-plausible.patch",
+      0,
+      0.9040343923291867
+    ]
+  ],
+  "LLMPatch/correct/ReinFix/Lang/patch3-Lang-42-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch14-Chart-15-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch1-Closure-66-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch4-Math-75-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch3-Math-2-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch4-Closure-125-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch15-Closure-52-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Chart/patch2-Chart-5-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch3-Lang-18-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch1-Math-85-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch1-Closure-38-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch4-Lang-62-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch11-Lang-50-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch2-Math-53-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch2-Closure-97-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch6-Math-59-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch15-Math-10-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Time/patch1-Time-4-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch6-Closure-129-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch3-Lang-58-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Chart/patch4-Chart-9-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch2-Lang-57-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch1-Math-99-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-22-dev.patch",
+      1,
+      0.9327119758376867
+    ],
+    [
+      "Lin2022TOSEM/overfitting/jKali/Lang/patch1-Lang-22-jKali-plausible.patch",
+      0,
+      0.9024222040845183
+    ]
+  ],
+  "LLMPatch/correct/ThinkRepair/Closure/patch6-Closure-97-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch1-Lang-11-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch6-Math-91-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch3-Closure-125-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch23-Chart-15-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch3-Lang-28-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch2-Math-80-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Time/patch1-Time-15-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch15-Closure-9-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch2-Math-95-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch1-Lang-14-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch4-Closure-131-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch17-Math-81-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch1-Chart-21-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch3-Math-103-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch13-Closure-73-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch5-Math-29-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch2-Chart-4-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Time/patch4-Time-3-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch2-Lang-58-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch12-Closure-11-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch3-Lang-38-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Chart/patch2-Chart-13-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch9-Math-2-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch8-Closure-101-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch16-Math-32-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch11-Closure-9-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch4-Lang-28-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch11-Math-29-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch2-Lang-28-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-19-dev.patch",
+      1,
+      0.9079089652258674
+    ]
+  ],
+  "LLMPatch/correct/ReinFix/Math/patch8-Math-29-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch2-Math-11-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch4-Lang-31-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch2-Closure-9-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch22-Chart-21-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch10-Closure-52-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Time/patch1-Time-19-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-25-dev.patch",
+      1,
+      0.9694781069856641
+    ]
+  ],
+  "LLMPatch/overfitting/ReinFix/Math/patch16-Math-81-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch10-Lang-28-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch4-Math-86-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch12-Chart-15-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch5-Lang-45-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch18-Lang-62-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch1-Math-24-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch4-Lang-12-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch2-Lang-52-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch11-Chart-21-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch9-Lang-20-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch8-Closure-80-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch10-Math-93-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch5-Closure-124-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch7-Lang-50-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Chart/patch1-Chart-1-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch17-Chart-21-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch3-Closure-52-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch5-Lang-24-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch4-Closure-86-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch11-Math-91-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch2-Closure-31-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch7-Lang-35-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch2-Math-101-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch3-Closure-40-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch4-Lang-24-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch2-Closure-38-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch1-Lang-27-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Chart/patch6-Chart-13-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch6-Chart-15-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch2-Math-89-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch21-Closure-52-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch8-Lang-42-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch14-Math-2-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch38-Chart-15-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Lang/patch5-Lang-16-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch10-Closure-97-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch7-Lang-12-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch2-Closure-88-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch4-Closure-31-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch5-Math-86-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch4-Math-35-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Lang/patch4-Lang-33-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch1-Lang-50-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch4-Closure-73-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch2-Math-60-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-103-dev.patch",
+      1,
+      0.9326776410034548
+    ]
+  ],
+  "LLMPatch/overfitting/ReinFix/Chart/patch20-Chart-15-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch2-Lang-39-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch2-Math-97-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch8-Chart-16-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch6-Lang-35-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch4-Lang-51-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch1-Closure-104-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch4-Math-89-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch5-Math-83-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch6-Math-3-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch2-Math-53-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Chart/patch4-Chart-13-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch2-Chart-15-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch1-Lang-45-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch9-Math-85-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch2-Closure-52-ThinkRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-128-dev.patch",
+      1,
+      0.9595845317109539
+    ]
+  ],
+  "LLMPatch/correct/ChatRepair/Closure/patch3-Closure-92-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch10-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9426417302488543
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch8-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9410072405254385
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch1-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.936365929972384
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch5-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9010942523649302
+    ]
+  ],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch1-Lang-43-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch2-Math-20-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch5-Math-85-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Chart/patch10-Chart-10-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch5-Closure-104-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch1-Chart-26-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch9-Lang-24-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch5-Lang-35-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch4-Lang-27-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch1-Math-79-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch17-Closure-73-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch6-Math-87-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch2-Math-105-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch1-Lang-40-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch1-Chart-17-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch13-Closure-52-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch2-Math-75-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch1-Math-59-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch8-Math-47-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch2-Lang-42-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch4-Math-34-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch7-Closure-125-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch6-Lang-27-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch4-Lang-27-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch1-Closure-65-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Time/patch2-Time-19-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-25-dev.patch",
+      1,
+      0.9543120606804858
+    ]
+  ],
+  "LLMPatch/correct/ChatRepair/Lang/patch4-Lang-38-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch10-Chart-15-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch1-Math-26-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch4-Lang-39-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch33-Chart-15-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch1-Math-59-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch17-Closure-52-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch1-Closure-31-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch1-Closure-127-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch1-Math-11-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch2-Closure-73-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch1-Closure-107-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Lang/patch1-Lang-61-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch3-Closure-38-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Chart/patch14-Chart-13-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Chart/patch10-Chart-1-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch8-Closure-9-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch5-Chart-25-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch6-Chart-21-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch1-Math-53-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch3-Chart-21-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch6-Lang-50-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch10-Lang-7-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/overfitting/jMutRepair/Lang/patch1-Lang-27-jMutRepair-plausible.patch",
+      0,
+      0.9071592546362696
+    ]
+  ],
+  "LLMPatch/correct/ReinFix/Math/patch2-Math-11-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch2-Closure-94-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch2-Closure-92-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch8-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.968910361280912
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch10-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9688203527994682
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch1-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9682044595706106
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch5-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9305888336655984
+    ]
+  ],
+  "LLMPatch/correct/ChatRepair/Closure/patch19-Closure-52-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch1-Math-27-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch1-Math-73-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch1-Lang-4-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch17-Chart-15-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch4-Chart-16-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch4-Math-83-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-88-dev.patch",
+      1,
+      0.9047531914976955
+    ]
+  ],
+  "LLMPatch/correct/ThinkRepair/Math/patch1-Math-94-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch2-Lang-12-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch3-Lang-40-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch3-Math-87-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch1-Closure-62-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch10-Math-81-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch3-Math-33-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch1-Closure-62-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch1-Math-5-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-37-dev.patch",
+      1,
+      0.9046767404505112
+    ]
+  ],
+  "LLMPatch/correct/ReinFix/Lang/patch2-Lang-11-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch2-Math-32-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch1-Math-33-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch1-Math-30-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch7-Math-47-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch10-Lang-35-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch4-Lang-35-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch2-Lang-55-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch29-Chart-15-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch3-Lang-20-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch9-Lang-50-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch1-Lang-62-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch2-Lang-45-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch1-Closure-128-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch2-Lang-24-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch4-Closure-44-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch4-Lang-14-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch5-Closure-38-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Chart/patch6-Chart-9-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch2-Chart-25-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch18-Lang-50-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Chart/patch7-Chart-13-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch9-Chart-25-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch1-Lang-38-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch8-Closure-107-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch1-Closure-131-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch1-Closure-38-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch1-Math-30-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch3-Chart-19-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch7-Chart-21-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch3-Lang-16-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch2-Lang-57-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch24-Math-2-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch6-Closure-94-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch2-Math-56-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch21-Math-82-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch1-Closure-9-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch1-Lang-55-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch1-Lang-45-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch3-Closure-2-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch5-Math-58-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch2-Closure-44-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Chart/patch9-Chart-1-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch34-Chart-15-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch5-Lang-28-ThinkRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-19-dev.patch",
+      1,
+      0.900620343689558
+    ]
+  ],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch2-Lang-12-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch1-Lang-51-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch4-Math-11-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Chart/patch3-Chart-5-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch1-Math-95-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch3-Math-91-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch2-Lang-16-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SimFix/Lang/patch1-Lang-27-SimFix-plausible.patch",
+      0,
+      0.9221574269417245
+    ]
+  ],
+  "LLMPatch/correct/ReinFix/Lang/patch16-Lang-50-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch6-Math-56-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch12-Lang-57-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch3-Closure-62-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Chart/patch9-Chart-5-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch2-Lang-24-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-36-dev.patch",
+      1,
+      0.9072907956350245
+    ]
+  ],
+  "LLMPatch/overfitting/ReinFix/Closure/patch1-Closure-64-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch2-Closure-2-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch3-Closure-131-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Lang/patch2-Lang-16-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch1-Math-20-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch4-Chart-19-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch6-Lang-39-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch5-Math-91-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch6-Chart-16-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch7-Lang-42-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch3-Lang-16-ThinkRepair.patch": [
+    [
+      "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-58-kPAR-plausible.patch",
+      0,
+      0.9196950635388251
+    ]
+  ],
+  "LLMPatch/overfitting/ReinFix/Chart/patch21-Chart-15-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch1-Lang-55-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch14-Lang-35-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch1-Lang-52-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch3-Lang-43-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch9-Lang-42-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Time/patch2-Time-13-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch1-Math-101-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch2-Lang-42-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch2-Chart-9-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch5-Math-73-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch7-Closure-19-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch1-Closure-97-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch4-Lang-55-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch1-Lang-60-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch18-Chart-25-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch1-Closure-86-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch1-Lang-41-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch8-Lang-62-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch14-Closure-104-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch4-Closure-64-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch3-Closure-31-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch4-Math-73-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Time/patch1-Time-20-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch5-Math-73-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-72-dev.patch",
+      1,
+      0.9232199978884761
+    ]
+  ],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch2-Closure-109-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch3-Closure-44-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch12-Chart-21-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch6-Lang-37-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch4-Closure-94-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch3-Math-3-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch14-Math-10-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch4-Lang-7-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Chart/patch1-Chart-4-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch1-Math-17-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch3-Chart-25-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch5-Chart-21-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch7-Lang-39-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch7-Closure-101-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch2-Math-81-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch2-Math-86-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch1-Lang-63-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch7-Math-32-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch4-Lang-42-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch7-Lang-24-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch2-Math-86-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch14-Closure-9-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch11-Lang-7-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch7-Math-59-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch2-Closure-20-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch9-Closure-11-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch1-Chart-12-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch5-Closure-9-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch11-Lang-35-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch3-Math-8-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch8-Closure-11-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch1-Closure-86-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch2-Lang-7-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/overfitting/jMutRepair/Lang/patch1-Lang-27-jMutRepair-plausible.patch",
+      0,
+      0.9004285239536396
+    ]
+  ],
+  "LLMPatch/overfitting/ReinFix/Chart/patch14-Chart-25-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch9-Closure-86-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch3-Closure-18-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch1-Math-80-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch1-Chart-15-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch12-Lang-7-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/overfitting/jMutRepair/Lang/patch1-Lang-27-jMutRepair-plausible.patch",
+      0,
+      0.9007556037441656
+    ]
+  ],
+  "LLMPatch/correct/ReinFix/Lang/patch3-Lang-34-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch1-Lang-34-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Chart/patch4-Chart-13-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch2-Chart-21-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch1-Lang-11-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch12-Lang-35-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch2-Math-83-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-88-dev.patch",
+      1,
+      0.9043186036590948
+    ]
+  ],
+  "LLMPatch/correct/ThinkRepair/Closure/patch2-Closure-124-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch13-Math-81-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch3-Lang-6-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-17-dev.patch",
+      1,
+      0.9031175943070648
+    ]
+  ],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch1-Math-103-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch5-Math-93-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch5-Lang-37-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch4-Closure-129-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch3-Closure-101-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch8-Closure-40-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch3-Lang-55-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch2-Closure-52-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch4-Math-96-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch2-Math-87-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Lang/patch2-Lang-43-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch5-Lang-58-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/overfitting/ICSE18/patch1-Lang-44-Nopol2017-plausible.patch",
+      0,
+      0.9507307010675823
+    ],
+    [
+      "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-44-kPAR-plausible.patch",
+      0,
+      0.9277316869593556
+    ],
+    [
+      "Lin2022TOSEM/overfitting/TBar/Lang/patch1-Lang-44-TBar-plausible.patch",
+      0,
+      0.9270012865777788
+    ],
+    [
+      "Lin2022TOSEM/correct/ICSE18/patch1-Lang-44-Nopol2015.patch",
+      1,
+      0.9166962040719219
+    ]
+  ],
+  "LLMPatch/correct/ChatRepair/Closure/patch6-Closure-73-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch3-Math-106-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch4-Math-56-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch6-Lang-24-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch5-Chart-13-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch4-Closure-104-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch1-Lang-46-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch2-Closure-104-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch20-Closure-52-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch5-Lang-22-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch14-Closure-38-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch3-Chart-11-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch1-Math-69-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch2-Math-96-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch10-Closure-10-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch8-Closure-104-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch6-Math-91-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch1-Math-62-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch9-Chart-21-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch5-Lang-27-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch2-Closure-19-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Chart/patch11-Chart-13-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch2-Closure-115-ThinkRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-116-dev.patch",
+      1,
+      0.9636438166708189
+    ]
+  ],
+  "LLMPatch/correct/ReinFix/Chart/patch2-Chart-26-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch15-Chart-25-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Time/patch3-Time-18-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch6-Chart-13-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch3-Lang-26-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch1-Math-83-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Chart/patch7-Chart-10-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Chart/patch4-Chart-1-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch2-Math-58-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch3-Math-59-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch10-Closure-104-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch9-Math-81-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch6-Closure-107-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch1-Lang-35-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch15-Lang-7-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch3-Closure-19-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch18-Math-2-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch2-Math-93-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch1-Math-71-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch13-Closure-11-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch1-Closure-10-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch5-Lang-31-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch1-Lang-51-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch22-Math-82-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch2-Math-59-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch2-Lang-51-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch5-Closure-19-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch2-Closure-18-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch23-Chart-21-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch13-Chart-21-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch2-Math-85-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch1-Chart-9-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch12-Closure-86-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch3-Closure-124-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch12-Closure-125-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch8-Math-93-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch10-Closure-11-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch1-Chart-24-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch4-Lang-17-ThinkRepair.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Lang/patch2-Lang-6-SequenceR-plausible.patch",
+      0,
+      0.9066354509764625
+    ]
+  ],
+  "LLMPatch/overfitting/ChatRepair/Math/patch11-Math-85-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch1-Chart-20-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch4-Lang-38-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch2-Math-59-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch1-Math-69-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch3-Closure-104-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch15-Chart-21-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch22-Chart-15-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch1-Math-3-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch1-Math-97-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch1-Lang-7-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch12-Closure-104-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch2-Math-30-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch3-Math-59-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch3-Math-100-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Chart/patch2-Chart-24-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch2-Lang-58-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-44-kPAR-plausible.patch",
+      0,
+      0.9166683632629506
+    ]
+  ],
+  "LLMPatch/overfitting/ReinFix/Chart/patch28-Chart-15-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Chart/patch1-Chart-12-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch1-Closure-52-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch2-Math-59-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch1-Lang-42-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch1-Lang-22-ThinkRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/ACS/Math/patch2-Math-99-ACS.patch",
+      1,
+      0.9098992377005
+    ],
+    [
+      "Lin2022TOSEM/correct/ICSE18/patch1-Math-99-ACS.patch",
+      1,
+      0.9073181925529142
+    ]
+  ],
+  "LLMPatch/correct/ReinFix/Math/patch3-Math-47-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch10-Math-2-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch23-Math-2-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch1-Math-3-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch3-Math-2-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch2-Math-35-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch5-Math-32-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch2-Math-26-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch9-Lang-62-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch2-Lang-34-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch16-Chart-25-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch2-Lang-60-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch1-Lang-58-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch11-Closure-10-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Chart/patch2-Chart-13-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch1-Lang-28-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch5-Lang-27-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch7-Closure-40-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch10-Math-11-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch6-Closure-38-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch6-Closure-19-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch5-Math-3-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch13-Closure-104-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Chart/patch3-Chart-13-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch1-Chart-13-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch7-Chart-25-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch21-Math-2-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch15-Lang-24-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-36-dev.patch",
+      1,
+      0.9083788112006652
+    ]
+  ],
+  "LLMPatch/correct/ThinkRepair/Chart/patch4-Chart-5-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch1-Closure-11-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch6-Lang-22-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch2-Closure-38-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch1-Chart-8-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch3-Math-32-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch1-Math-32-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch3-Chart-4-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch3-Math-56-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch2-Math-65-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch21-Chart-21-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch3-Closure-94-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch2-Closure-107-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch3-Math-65-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch20-Math-2-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch6-Lang-28-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-19-dev.patch",
+      1,
+      0.9050087601248333
+    ]
+  ],
+  "LLMPatch/correct/ReinFix/Chart/patch19-Chart-15-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch7-Chart-16-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Chart/patch10-Chart-13-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch5-Closure-57-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch10-Math-85-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch3-Math-59-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch1-Lang-47-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch6-Lang-59-CapGen-plausible.patch",
+      0,
+      0.9397775362658327
+    ],
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch13-Lang-59-CapGen-plausible.patch",
+      0,
+      0.9397660293677382
+    ],
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch12-Lang-59-CapGen-plausible.patch",
+      0,
+      0.9387021555295821
+    ],
+    [
+      "Lin2022TOSEM/correct/TBar/Lang/patch1-Lang-59-TBar.patch",
+      1,
+      0.9324941624423393
+    ],
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch5-Lang-59-CapGen-plausible.patch",
+      0,
+      0.9311273054229878
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-59-dev.patch",
+      1,
+      0.9304776661908917
+    ],
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch4-Lang-59-CapGen-plausible.patch",
+      0,
+      0.9300715196299729
+    ]
+  ],
+  "LLMPatch/correct/ThinkRepair/Closure/patch4-Closure-40-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch15-Closure-104-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Lang/patch2-Lang-6-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch2-Closure-101-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch18-Chart-21-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch6-Math-81-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch1-Math-73-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch10-Math-91-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Chart/patch14-Chart-1-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch1-Closure-124-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch3-Lang-24-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch5-Lang-17-ThinkRepair.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Lang/patch2-Lang-6-SequenceR-plausible.patch",
+      0,
+      0.9044360844892412
+    ]
+  ],
+  "LLMPatch/correct/ReinFix/Math/patch6-Math-83-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-88-dev.patch",
+      1,
+      0.9036891712120505
+    ]
+  ],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch3-Closure-10-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch8-Math-2-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch1-Closure-20-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch6-Lang-42-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch1-Math-10-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch2-Lang-35-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch5-Lang-39-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch5-Math-59-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch2-Lang-27-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch9-Lang-24-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-36-dev.patch",
+      1,
+      0.9046969585192358
+    ]
+  ],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch2-Math-10-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch9-Math-47-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch5-Math-89-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch3-Lang-12-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch3-Lang-14-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch4-Closure-19-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch10-Closure-38-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch8-Math-87-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch14-Lang-7-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/overfitting/jMutRepair/Lang/patch1-Lang-27-jMutRepair-plausible.patch",
+      0,
+      0.9052596250112037
+    ]
+  ],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch5-Lang-43-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Chart/patch9-Chart-10-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch2-Math-105-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch1-Closure-56-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Lang/patch10-Lang-24-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-36-dev.patch",
+      1,
+      0.9114987785806932
+    ]
+  ],
+  "LLMPatch/overfitting/ReinFix/Closure/patch5-Closure-94-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Chart/patch7-Chart-5-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch7-Closure-86-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch2-Math-5-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch5-Closure-126-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch6-Lang-24-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch8-Lang-39-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch5-Lang-60-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch3-Math-91-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch8-Math-10-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch1-Lang-57-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch4-Math-32-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch3-Closure-18-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch1-Math-96-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch13-Closure-57-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch3-Closure-9-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch4-Lang-37-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch1-Math-89-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch7-Lang-62-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch12-Chart-25-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch8-Math-75-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch7-Math-73-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch3-Lang-33-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch8-Chart-15-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch3-Lang-61-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch17-Lang-35-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch1-Math-93-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch2-Lang-14-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch15-Lang-35-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch8-Lang-20-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch2-Closure-56-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch2-Closure-13-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch2-Math-73-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch1-Lang-53-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-65-dev.patch",
+      1,
+      0.9804783973293176
+    ]
+  ],
+  "LLMPatch/correct/ReinFix/Math/patch4-Math-73-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-72-dev.patch",
+      1,
+      0.9259563710459795
+    ]
+  ],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch3-Closure-88-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch15-Math-2-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch1-Closure-10-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch3-Math-35-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch2-Math-50-ThinkRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-51-dev.patch",
+      1,
+      0.926436275102563
+    ]
+  ],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch1-Closure-115-ThinkRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-116-dev.patch",
+      1,
+      0.9639572443869557
+    ]
+  ],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch5-Closure-10-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch16-Closure-52-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch9-Lang-37-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch2-Math-106-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch1-Closure-40-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch2-Closure-131-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch8-Chart-25-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch4-Math-59-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch5-Math-79-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Chart/patch1-Chart-12-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch6-Lang-27-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch5-Chart-15-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch2-Lang-16-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch5-Math-30-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Lang/patch8-Lang-16-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch3-Math-30-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch5-Math-53-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch5-Math-87-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch8-Closure-131-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch13-Closure-9-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch9-Math-82-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch11-Lang-62-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch2-Closure-125-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch13-Math-85-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch1-Lang-54-ThinkRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-5-dev.patch",
+      1,
+      0.9266220832189378
+    ]
+  ],
+  "LLMPatch/correct/ReinFix/Math/patch5-Math-91-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch36-Chart-15-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch10-Closure-57-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch1-Closure-56-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch12-Math-91-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch1-Chart-14-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch4-Lang-63-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Time/patch2-Time-18-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch15-Lang-62-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch13-Chart-15-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch1-Math-60-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-103-dev.patch",
+      1,
+      0.917013212264231
+    ]
+  ],
+  "LLMPatch/correct/ReinFix/Lang/patch18-Lang-7-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Time/patch1-Time-12-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch1-Math-104-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch10-Closure-9-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch5-Math-89-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch3-Math-96-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch14-Lang-62-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch5-Math-47-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch1-Closure-10-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch5-Math-33-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch5-Lang-24-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch4-Math-2-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch6-Closure-86-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch6-Lang-12-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch4-Lang-11-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch13-Closure-38-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch1-Lang-59-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch1-Math-57-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch1-Math-65-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch12-Math-10-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch1-Lang-58-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-44-kPAR-plausible.patch",
+      0,
+      0.9248003952055176
+    ],
+    [
+      "Lin2022TOSEM/overfitting/Nopol/Lang/patch1-Lang-44-Nopol-plausible.patch",
+      0,
+      0.9048848032032577
+    ],
+    [
+      "Lin2022TOSEM/overfitting/ICSE18/patch1-Lang-44-Nopol2017-plausible.patch",
+      0,
+      0.9027686738367586
+    ],
+    [
+      "Lin2022TOSEM/correct/ICSE18/patch1-Lang-44-Nopol2015.patch",
+      1,
+      0.9027227838986731
+    ]
+  ],
+  "LLMPatch/overfitting/ReinFix/Math/patch8-Math-91-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch14-Closure-52-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch11-Lang-24-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-36-dev.patch",
+      1,
+      0.9010852664945483
+    ]
+  ],
+  "LLMPatch/correct/ReinFix/Math/patch1-Math-86-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Time/patch1-Time-18-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch6-Math-69-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch11-Closure-73-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch27-Chart-15-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch6-Math-79-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch4-Lang-51-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch4-Lang-60-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch4-Math-81-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch8-Math-11-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch1-Closure-92-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch4-Lang-40-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch5-Math-81-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch15-Math-85-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch1-Math-85-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch8-Closure-10-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch1-Math-70-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Lang/patch3-Lang-59-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch3-Closure-129-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch1-Math-72-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch4-Lang-55-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Time/patch1-Time-13-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch2-Lang-45-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch6-Lang-51-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch8-Closure-57-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch4-Math-82-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch1-Closure-125-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch4-Math-30-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch2-Math-34-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch2-Lang-37-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch2-Lang-31-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch5-Lang-42-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch1-Closure-31-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch1-Closure-18-SequenceR-plausible.patch",
+      0,
+      0.913154263314933
+    ]
+  ],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch1-Math-84-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch2-Closure-41-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch4-Math-105-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch1-Math-86-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch1-Closure-2-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch3-Lang-38-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch5-Math-96-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch3-Math-73-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-72-dev.patch",
+      1,
+      0.9313223227026286
+    ]
+  ],
+  "LLMPatch/correct/ChatRepair/Lang/patch14-Lang-16-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch7-Math-91-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch19-Chart-21-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch2-Math-10-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Chart/patch2-Chart-12-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch1-Math-90-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Chart/patch3-Chart-1-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch5-Lang-51-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch1-Chart-11-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch2-Math-73-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-72-dev.patch",
+      1,
+      0.9158751461467651
+    ]
+  ],
+  "LLMPatch/overfitting/ReinFix/Chart/patch7-Chart-15-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch3-Lang-47-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch6-Lang-59-CapGen-plausible.patch",
+      0,
+      0.9702753457104496
+    ],
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch11-Lang-59-CapGen-plausible.patch",
+      0,
+      0.949599453158755
+    ],
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch2-Lang-59-CapGen-plausible.patch",
+      0,
+      0.948747359288494
+    ],
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch10-Lang-59-CapGen-plausible.patch",
+      0,
+      0.9482836646327942
+    ],
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch1-Lang-59-CapGen-plausible.patch",
+      0,
+      0.947136894593026
+    ],
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch9-Lang-59-CapGen-plausible.patch",
+      0,
+      0.9463851286648692
+    ],
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch8-Lang-59-CapGen-plausible.patch",
+      0,
+      0.9447130747438826
+    ],
+    [
+      "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-59-kPAR-plausible.patch",
+      0,
+      0.9446741512330304
+    ],
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch3-Lang-59-CapGen-plausible.patch",
+      0,
+      0.9439989747094144
+    ],
+    [
+      "Lin2022TOSEM/overfitting/CapGen/Lang/patch7-Lang-59-CapGen-plausible.patch",
+      0,
+      0.9433462771627212
+    ]
+  ],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch7-Lang-57-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch4-Math-93-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch4-Math-87-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch8-Closure-125-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch3-Closure-80-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch4-Math-10-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch6-Math-47-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch6-Lang-7-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/overfitting/Nopol/Lang/patch1-Lang-58-Nopol-plausible.patch",
+      0,
+      0.9154482179478323
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-44-dev.patch",
+      1,
+      0.9087608451695963
+    ]
+  ],
+  "LLMPatch/correct/ThinkRepair/Closure/patch4-Closure-13-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch6-Math-75-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Time/patch2-Time-15-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch7-Closure-104-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Time/patch2-Time-20-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch4-Closure-56-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch1-Closure-1-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch2-Closure-77-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-65-dev.patch",
+      1,
+      0.9760256755477258
+    ]
+  ],
+  "LLMPatch/overfitting/ChatRepair/Time/patch3-Time-19-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-25-dev.patch",
+      1,
+      0.9532842032256731
+    ]
+  ],
+  "LLMPatch/correct/ReinFix/Chart/patch3-Chart-13-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch6-Lang-51-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch3-Lang-60-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch9-Closure-9-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch1-Math-47-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch14-Closure-11-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch2-Math-8-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch4-Lang-50-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch3-Closure-13-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch5-Chart-16-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch3-Math-58-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch1-Closure-41-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch11-Math-11-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch4-Chart-15-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch1-Math-8-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch17-Math-2-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch1-Math-30-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch2-Lang-28-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch7-Math-89-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch6-Lang-38-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch4-Math-3-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch2-Closure-11-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch2-Math-7-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch14-Closure-125-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch9-Math-29-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-49-dev.patch",
+      1,
+      0.9019924970826493
+    ]
+  ],
+  "LLMPatch/correct/ThinkRepair/Closure/patch1-Closure-104-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch1-Math-53-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Chart/patch8-Chart-1-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch7-Math-93-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch6-Closure-101-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch9-Closure-18-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch3-Math-32-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch6-Lang-20-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch10-Closure-125-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch4-Closure-101-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch13-Lang-62-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch3-Closure-57-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch3-Lang-39-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Chart/patch13-Chart-13-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch15-Math-81-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch1-Lang-12-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch3-Math-57-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch18-Math-82-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch13-Lang-35-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch14-Closure-73-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch1-Lang-18-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch6-Closure-92-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch10-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9856723723189565
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch8-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9853182406581502
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch1-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9851275394425741
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch5-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9510138168607271
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch9-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9287867992963721
+    ]
+  ],
+  "LLMPatch/overfitting/ReinFix/Chart/patch20-Chart-21-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch8-Lang-50-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch2-Closure-10-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch3-Lang-17-ThinkRepair.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Lang/patch2-Lang-6-SequenceR-plausible.patch",
+      0,
+      0.9315184865753282
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-6-dev.patch",
+      1,
+      0.9245574581355317
+    ],
+    [
+      "Lin2022TOSEM/correct/SOFix/Lang/patch1-Lang-6-SOFix.patch",
+      1,
+      0.9245574581355317
+    ],
+    [
+      "Lin2022TOSEM/correct/AVATAR/Lang/patch1-Lang-6-AVATAR.patch",
+      1,
+      0.9222492721584675
+    ]
+  ],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch2-Math-32-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch31-Chart-15-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch1-Math-7-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch3-Lang-39-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch5-Closure-38-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Chart/patch2-Chart-10-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch11-Chart-15-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch6-Lang-28-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch3-Closure-86-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch22-Math-2-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch8-Lang-28-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch12-Closure-73-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch4-Lang-43-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Chart/patch1-Chart-13-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch8-Math-26-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch7-Closure-94-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch4-Math-26-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch3-Math-56-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Lang/patch10-Lang-16-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch1-Math-69-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch4-Closure-2-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch5-Closure-52-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch11-Closure-104-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch4-Math-30-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Lang/patch1-Lang-6-ChatRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch1-Math-58-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch3-Lang-37-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch8-Lang-37-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch3-Math-10-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch5-Math-69-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch3-Closure-38-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch4-Lang-18-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch2-Chart-1-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Lang/patch2-Lang-29-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch2-Closure-2-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch1-Math-42-ThinkRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-83-dev.patch",
+      1,
+      0.9115243531578101
+    ]
+  ],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch7-Closure-38-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch1-Lang-38-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch1-Lang-12-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch2-Math-33-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch2-Lang-22-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch2-Lang-27-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch3-Math-69-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch5-Math-26-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch5-Math-20-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch1-Lang-19-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch3-Closure-73-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch1-Closure-59-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch7-Closure-131-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch9-Lang-28-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Lang/patch7-Lang-38-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch12-Math-2-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch6-Lang-6-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch11-Math-93-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch8-Math-3-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch2-Lang-50-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch4-Lang-20-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch1-Closure-44-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch5-Lang-63-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch2-Math-94-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch1-Math-91-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch2-Math-29-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch4-Lang-16-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SimFix/Lang/patch1-Lang-27-SimFix-plausible.patch",
+      0,
+      0.9245145162983488
+    ]
+  ],
+  "LLMPatch/correct/ReinFix/Math/patch1-Math-35-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch5-Math-56-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch1-Closure-61-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch2-Math-91-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch2-Closure-128-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch9-Math-11-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch3-Closure-11-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Lang/patch3-Lang-43-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch1-Math-56-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch1-Math-43-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Chart/patch5-Chart-1-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch2-Lang-62-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch6-Math-89-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Time/patch3-Time-3-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch1-Math-75-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch1-Lang-16-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch5-Lang-20-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch1-Closure-128-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-52-dev.patch",
+      1,
+      0.9007428372789829
+    ]
+  ],
+  "LLMPatch/overfitting/ChatRepair/Math/patch11-Math-32-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch1-Closure-19-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch1-Chart-5-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch30-Chart-15-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch3-Math-79-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch8-Lang-39-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch2-Math-24-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Lang/patch4-Lang-24-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-36-dev.patch",
+      1,
+      0.9033392227800083
+    ]
+  ],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch1-Closure-11-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch4-Lang-59-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch1-Math-78-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch4-Lang-58-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch1-Lang-6-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch35-Chart-15-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch7-Math-75-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch1-Math-101-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch2-Math-91-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch3-Math-86-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch4-Lang-16-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch3-Closure-104-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Closure/patch1-Closure-131-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch1-Lang-61-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Lang/patch1-Lang-29-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch2-Closure-61-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Chart/patch5-Chart-5-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch1-Chart-1-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Chart/patch15-Chart-1-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch2-Math-3-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch1-Chart-19-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch6-Math-26-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch1-Math-10-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Lang/patch3-Lang-16-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch7-Math-26-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch5-Closure-101-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch3-Math-86-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch5-Closure-73-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch2-Closure-80-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Lang/patch1-Lang-16-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch32-Chart-15-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch14-Lang-50-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch14-Math-32-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch5-Lang-42-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch7-Math-83-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-88-dev.patch",
+      1,
+      0.9032327389848447
+    ]
+  ],
+  "LLMPatch/correct/ChatRepair/Closure/patch12-Closure-52-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch15-Lang-16-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch1-Lang-17-ThinkRepair.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Lang/patch2-Lang-6-SequenceR-plausible.patch",
+      0,
+      0.916876468198768
+    ],
+    [
+      "Lin2022TOSEM/correct/SOFix/Lang/patch1-Lang-6-SOFix.patch",
+      1,
+      0.9070437987397405
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-6-dev.patch",
+      1,
+      0.9070437987397405
+    ],
+    [
+      "Lin2022TOSEM/correct/AVATAR/Lang/patch1-Lang-6-AVATAR.patch",
+      1,
+      0.9063521041994821
+    ]
+  ],
+  "LLMPatch/correct/ChatRepair/Lang/patch11-Lang-16-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch2-Chart-11-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch1-Math-34-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch5-Math-35-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch5-Math-59-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch3-Lang-55-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch17-Lang-7-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch1-Math-81-ReinFix.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch3-Math-80-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch1-Closure-129-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch6-Closure-124-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch2-Lang-61-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch1-Math-49-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Chart/patch5-Chart-10-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch6-Math-86-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch17-Lang-50-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch2-Math-69-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch7-Math-10-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch1-Math-106-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Chart/patch14-Chart-21-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Chart/patch3-Chart-9-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch7-Closure-10-ChatRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch2-Closure-62-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch9-Math-3-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch16-Math-85-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch18-Chart-15-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch2-Math-79-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch1-Lang-29-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch2-Lang-20-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Closure/patch7-Closure-9-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Math/patch2-Math-89-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Closure/patch7-Closure-97-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch1-Math-105-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Lang/patch3-Lang-22-ThinkRepair.patch": [],
+  "LLMPatch/correct/ChatRepair/Chart/patch13-Chart-1-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Chart/patch2-Chart-10-ThinkRepair.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch4-Lang-39-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch4-Lang-58-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/overfitting/kPAR/Lang/patch1-Lang-44-kPAR-plausible.patch",
+      0,
+      0.9113418581151643
+    ]
+  ],
+  "LLMPatch/overfitting/ReinFix/Closure/patch2-Closure-18-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch13-Math-10-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Chart/patch3-Chart-26-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Math/patch3-Math-94-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-22-dev.patch",
+      1,
+      0.9132996622163655
+    ]
+  ],
+  "LLMPatch/correct/ReinFix/Lang/patch16-Lang-7-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/overfitting/Nopol/Lang/patch1-Lang-58-Nopol-plausible.patch",
+      0,
+      0.919253696063255
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-44-dev.patch",
+      1,
+      0.9146710134286974
+    ]
+  ],
+  "LLMPatch/correct/ReinFix/Math/patch1-Math-100-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Chart/patch1-Chart-24-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Closure/patch7-Closure-107-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ReinFix/Math/patch1-Math-17-ReinFix.patch": [],
+  "LLMPatch/correct/ThinkRepair/Lang/patch2-Lang-43-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Chart/patch1-Chart-13-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch5-Lang-7-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Closure/patch1-Closure-18-ReinFix.patch": [],
+  "LLMPatch/correct/ChatRepair/Closure/patch1-Closure-119-ChatRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch2-Lang-39-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch9-Lang-7-ReinFix.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Chart/patch1-Chart-17-ThinkRepair.patch": [],
+  "LLMPatch/correct/ReinFix/Math/patch1-Math-77-ReinFix.patch": [],
+  "LLMPatch/overfitting/ReinFix/Lang/patch1-Lang-14-ReinFix.patch": [],
+  "LLMPatch/correct/ReinFix/Lang/patch3-Lang-7-ReinFix.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-44-dev.patch",
+      1,
+      0.9062238272797919
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-3-dev.patch",
+      1,
+      0.9050466261099809
+    ],
+    [
+      "Lin2022TOSEM/overfitting/Nopol/Lang/patch1-Lang-44-Nopol-plausible.patch",
+      0,
+      0.9032534733719487
+    ],
+    [
+      "Lin2022TOSEM/correct/ICSE18/patch1-Lang-58-Nopol2015.patch",
+      1,
+      0.9022663799367414
+    ]
+  ],
+  "LLMPatch/correct/ChatRepair/Closure/patch11-Closure-52-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Lang/patch1-Lang-43-ChatRepair.patch": [],
+  "LLMPatch/overfitting/ThinkRepair/Math/patch1-Math-5-ThinkRepair.patch": [],
+  "LLMPatch/overfitting/ChatRepair/Math/patch6-Math-85-ChatRepair.patch": []
+}

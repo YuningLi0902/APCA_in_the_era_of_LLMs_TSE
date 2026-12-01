@@ -1,0 +1,106 @@
+--- src/java/org/apache/commons/lang/StringEscapeUtils.java	2025-12-21 15:51:42.799000000 +0800
++++ src/java/org/apache/commons/lang/StringEscapeUtils.java	2026-01-22 14:25:32.674407139 +0800
+@@ -83,9 +83,8 @@
+      * @return String with escaped values, <code>null</code> if null string input
+      */
+     public static String escapeJava(String str) {
+-        return escapeJavaStyleString(str, false);
++    return escapeJavaStyleString(str, false, false);
+     }
+-
+     /**
+      * <p>Escapes the characters in a <code>String</code> using Java String rules to
+      * a <code>Writer</code>.</p>
+@@ -99,9 +98,8 @@
+      * @throws IOException if error occurs on underlying Writer
+      */
+     public static void escapeJava(Writer out, String str) throws IOException {
+-        escapeJavaStyleString(out, str, false);
++    escapeJavaStyleString(out, str, false, false);
+     }
+-
+     /**
+      * <p>Escapes the characters in a <code>String</code> using JavaScript String rules.</p>
+      * <p>Escapes any values it finds into their JavaScript String form.
+@@ -124,9 +122,8 @@
+      * @return String with escaped values, <code>null</code> if null string input
+      */
+     public static String escapeJavaScript(String str) {
+-        return escapeJavaStyleString(str, true);
++    return escapeJavaStyleString(str, true, true);
+     }
+-
+     /**
+      * <p>Escapes the characters in a <code>String</code> using JavaScript String rules
+      * to a <code>Writer</code>.</p>
+@@ -140,9 +137,8 @@
+      * @throws IOException if error occurs on underlying Writer
+      **/
+     public static void escapeJavaScript(Writer out, String str) throws IOException {
+-        escapeJavaStyleString(out, str, true);
++    escapeJavaStyleString(out, str, true, true);
+     }
+-
+     /**
+      * <p>Worker method for the {@link #escapeJavaScript(String)} method.</p>
+      * 
+@@ -151,13 +147,13 @@
+      * @param escapeForwardSlash TODO
+      * @return the escaped string
+      */
+-    private static String escapeJavaStyleString(String str, boolean escapeSingleQuotes) {
++private static String escapeJavaStyleString(String str, boolean escapeSingleQuotes, boolean escapeForwardSlash) {
+         if (str == null) {
+             return null;
+         }
+         try {
+             StringWriter writer = new StringWriter(str.length() * 2);
+-            escapeJavaStyleString(writer, str, escapeSingleQuotes);
++        escapeJavaStyleString(writer, str, escapeSingleQuotes, escapeForwardSlash);
+             return writer.toString();
+         } catch (IOException ioe) {
+             // this should never ever happen while writing to a StringWriter
+@@ -165,7 +161,6 @@
+             return null;
+         }
+     }
+-
+     /**
+      * <p>Worker method for the {@link #escapeJavaScript(String)} method.</p>
+      * 
+@@ -175,15 +170,14 @@
+      * @param escapeForwardSlash TODO
+      * @throws IOException if an IOException occurs
+      */
+-    private static void escapeJavaStyleString(Writer out, String str, boolean escapeSingleQuote) throws IOException {
++private static void escapeJavaStyleString(Writer out, String str, boolean escapeSingleQuote, boolean escapeForwardSlash) throws IOException {
+         if (out == null) {
+             throw new IllegalArgumentException("The Writer must not be null");
+         }
+         if (str == null) {
+             return;
+         }
+-        int sz;
+-        sz = str.length();
++    int sz = str.length();
+         for (int i = 0; i < sz; i++) {
+             char ch = str.charAt(i);
+ 
+@@ -241,7 +235,9 @@
+                         out.write('\\');
+                         break;
+                     case '/' :
++                    if (escapeForwardSlash) {
+                             out.write('\\');
++                    }
+                         out.write('/');
+                         break;
+                     default :
+@@ -251,7 +247,6 @@
+             }
+         }
+     }
+-
+     /**
+      * <p>Returns an upper case hexadecimal <code>String</code> for the given
+      * character.</p>

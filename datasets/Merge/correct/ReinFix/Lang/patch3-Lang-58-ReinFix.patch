@@ -1,0 +1,28 @@
+--- src/java/org/apache/commons/lang/math/NumberUtils.java	2025-12-17 19:09:27.817000000 +0800
++++ src/java/org/apache/commons/lang/math/NumberUtils.java	2026-01-22 14:00:33.064378587 +0800
+@@ -451,8 +451,7 @@
+                 case 'L' :
+                     if (dec == null
+                         && exp == null
+-                        && isDigits(numeric.substring(1))
+-                        && (numeric.charAt(0) == '-' || Character.isDigit(numeric.charAt(0)))) {
++                    && isValidLongLiteral(numeric)) { /* Updated bug fix */
+                         try {
+                             return createLong(numeric);
+                         } catch (NumberFormatException nfe) {
+@@ -544,6 +543,15 @@
+         }
+     }
+ 
++private static boolean isValidLongLiteral(String str) {
++    int start = (str.charAt(0) == '-') ? 1 : 0;
++    for (int i = start; i < str.length(); i++) {
++        if (!Character.isDigit(str.charAt(i))) {
++            return false;
++        }
++    }
++    return true;
++}
+     /**
+      * <p>Utility method for {@link #createNumber(java.lang.String)}.</p>
+      *

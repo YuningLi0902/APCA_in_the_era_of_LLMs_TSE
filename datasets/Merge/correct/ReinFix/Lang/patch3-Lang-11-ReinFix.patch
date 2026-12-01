@@ -1,0 +1,21 @@
+--- src/main/java/org/apache/commons/lang3/RandomStringUtils.java	2025-12-17 19:06:59.461000000 +0800
++++ src/main/java/org/apache/commons/lang3/RandomStringUtils.java	2026-01-22 14:00:31.317378554 +0800
+@@ -244,6 +244,10 @@
+             }
+         }
+ 
++    if (start >= end) {
++        throw new IllegalArgumentException("The start value (" + start + ") must be less than the end value (" + end + ")");
++    }
++
+         char[] buffer = new char[count];
+         int gap = end - start;
+ 
+@@ -287,7 +291,6 @@
+         }
+         return new String(buffer);
+     }
+-
+     /**
+      * <p>Creates a random string whose length is the number of characters
+      * specified.</p>

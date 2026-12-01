@@ -1,0 +1,28 @@
+--- src/main/java/org/apache/commons/math3/fraction/Fraction.java	2025-12-17 19:11:11.880000000 +0800
++++ src/main/java/org/apache/commons/math3/fraction/Fraction.java	2026-01-22 14:10:17.001389705 +0800
+@@ -178,7 +178,7 @@
+         long overflow = Integer.MAX_VALUE;
+         double r0 = value;
+         long a0 = (long)FastMath.floor(r0);
+-        if (a0 > overflow) {
++    if (a0 > overflow || a0 < Integer.MIN_VALUE) { // fix range check to handle negatives
+             throw new FractionConversionException(value, a0, 1l);
+         }
+ 
+@@ -206,7 +206,7 @@
+             long a1 = (long)FastMath.floor(r1);
+             p2 = (a1 * p1) + p0;
+             q2 = (a1 * q1) + q0;
+-            if ((p2 > overflow) || (q2 > overflow)) {
++        if ((p2 > overflow) || (p2 < Integer.MIN_VALUE) || (q2 > overflow) || (q2 < 1)) { // fix range check on p2 and q2 and ensure q2 positive
+                 throw new FractionConversionException(value, p2, q2);
+             }
+ 
+@@ -236,7 +236,6 @@
+         }
+ 
+     }
+-
+     /**
+      * Create a fraction from an int.
+      * The fraction is num / 1.

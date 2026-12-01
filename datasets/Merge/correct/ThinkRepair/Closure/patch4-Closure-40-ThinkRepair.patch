@@ -1,0 +1,30 @@
+--- src/com/google/javascript/jscomp/NameAnalyzer.java	2025-12-17 19:04:16.350000000 +0800
++++ src/com/google/javascript/jscomp/NameAnalyzer.java	2026-01-22 14:10:12.215389614 +0800
+@@ -606,8 +606,10 @@
+           NameInformation ns = createNameInformation(t, nameNode, n);
+           if (ns != null) {
+             JsName nameInfo = getName(nameNode.getString(), true);
++        if (nameInfo != null) { // Added null check to fix potential NullPointerException
+             recordSet(nameInfo.name, nameNode);
+           }
++      }
+         } else if (NodeUtil.isObjectLitKey(n, parent)) {
+           NameInformation ns = createNameInformation(t, n, parent);
+           if (ns != null) {
+@@ -632,7 +634,7 @@
+         Node nameNode = n.getFirstChild();
+         NameInformation ns = createNameInformation(t, nameNode, n);
+         if (ns != null && ns.onlyAffectsClassDef) {
+-          JsName name = getName(ns.name, false);
++      JsName name = getName(ns.name, true); // Fixed Line: changed false to true to ensure consistent retrieval with declaration
+           if (name != null) {
+           refNodes.add(new ClassDefiningFunctionNode(
+               name, n, parent, parent.getParent()));
+@@ -640,7 +642,6 @@
+         }
+       }
+     }
+-
+     /**
+      * Records the assignment of a value to a global name.
+      *

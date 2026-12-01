@@ -1,0 +1,37 @@
+--- src/com/google/javascript/rhino/TokenStream.java	2025-12-17 19:02:41.572000000 +0800
++++ src/com/google/javascript/rhino/TokenStream.java	2026-01-22 14:10:11.735389604 +0800
+@@ -191,17 +191,31 @@
+       int length = s.length();
+ 
+       if (length == 0 ||
+-          !Character.isJavaIdentifierStart(s.charAt(0))) {
++      !isJSIdentifierStart(s.charAt(0))) { // Fixed Line: Use isJSIdentifierStart to check first char as per JS rules
+         return false;
+       }
+ 
+       for (int i = 1; i < length; i++) {
+-        if (
+-            !Character.isJavaIdentifierPart(s.charAt(i))) {
++    if (!isJSIdentifierPart(s.charAt(i))) { // Fixed Line: Use isJSIdentifierPart to check chars as per JS rules
+           return false;
+         }
+       }
+ 
+       return true;
+     }
++
++// Helper methods to check JS Identifier start and parts, according to ECMAScript spec
++private static boolean isJSIdentifierStart(char ch) {
++    // According to ECMAScript, IdentifierStart includes $, _, or any Unicode letter
++    return (ch == '$' || ch == '_' || Character.isLetter(ch));
+ }
++
++private static boolean isJSIdentifierPart(char ch) {
++    // According to ECMAScript, IdentifierPart includes IdentifierStart plus digits and combining marks
++    return (isJSIdentifierStart(ch) || Character.isDigit(ch) 
++            || ch == '\u200C' /* Zero Width Non-Joiner */
++            || ch == '\u200D' /* Zero Width Joiner */
++            || Character.getType(ch) == Character.NON_SPACING_MARK
++            || Character.getType(ch) == Character.COMBINING_SPACING_MARK
++            || Character.getType(ch) == Character.CONNECTOR_PUNCTUATION);
++}}

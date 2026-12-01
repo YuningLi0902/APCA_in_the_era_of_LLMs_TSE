@@ -1,0 +1,40 @@
+--- a/src/java/org/apache/commons/math/complex/Complex.java
++++ b/src/java/org/apache/commons/math/complex/Complex.java
+@@ -242,28 +242,20 @@
+      *         not equal to this Complex instance
+      * 
+      */
+-    public boolean equals(Object other) {
+-        boolean ret;
+         
++// buggy line
++public boolean equals(Object other) {
+         if (this == other) { 
+-            ret = true;
+-        } else if (other == null) {
+-            ret = false;
+-        } else  {
+-            try {
+-                Complex rhs = (Complex)other;
+-                if (rhs.isNaN()) {
+-                    ret = this.isNaN();
+-                } else {
+-                    ret = (Double.doubleToRawLongBits(real) == Double.doubleToRawLongBits(rhs.getReal())) && (Double.doubleToRawLongBits(imaginary) == Double.doubleToRawLongBits(rhs.getImaginary())); 
++    return true;
+                 }
+-            } catch (ClassCastException ex) {
+-                // ignore exception
+-                ret = false;
++  if (!(other instanceof Complex)) {
++    return false;
+             }
++  Complex rhs = (Complex) other;
++  if (rhs.isNaN() || this.isNaN()) {
++    return this.isNaN() && rhs.isNaN();
+         }
+-      
+-        return ret;
++  return real == rhs.getReal() && imaginary == rhs.getImaginary();
+     }
+     
+     /**

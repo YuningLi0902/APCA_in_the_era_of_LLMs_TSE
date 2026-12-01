@@ -1,0 +1,50 @@
+--- src/main/java/org/apache/commons/math/complex/Complex.java	2025-12-21 15:55:09.556000000 +0800
++++ src/main/java/org/apache/commons/math/complex/Complex.java	2026-01-22 14:25:35.846407199 +0800
+@@ -103,7 +103,6 @@
+         isInfinite = !isNaN &&
+             (Double.isInfinite(real) || Double.isInfinite(imaginary));
+     }
+-
+     /**
+      * Return the absolute value of this complex number.
+      * Returns {@code NaN} if either real or imaginary part is {@code NaN}
+@@ -254,8 +253,12 @@
+         }
+ 
+         if (divisor.getReal() == 0.0 && divisor.getImaginary() == 0.0) {
++        // Check if the current complex number is also zero
++        if (getReal() == 0.0 && getImaginary() == 0.0) {
+             return NaN;
+         }
++        return INF;
++    } 
+ 
+         if (divisor.isInfinite() && !isInfinite()) {
+             return ZERO;
+@@ -276,7 +279,6 @@
+                 (imaginary - real * q) / denominator);
+         }
+     }
+-
+     /**
+      * Returns a {@code Complex} whose value is {@code (this / divisor)},
+      * with {@code divisor} interpreted as a real number.
+@@ -290,15 +292,17 @@
+             return NaN;
+         }
+         if (divisor == 0d) {
++        if (real == 0.0 && imaginary == 0.0) {
+             return NaN;
+         }
++        return INF;
++    }
+         if (Double.isInfinite(divisor)) {
+             return !isInfinite() ? ZERO : NaN;
+         }
+         return createComplex(real / divisor,
+                              imaginary  / divisor);
+     }
+-
+     /**
+      * Test for the equality of two Complex objects.
+      * If both the real and imaginary parts of two complex numbers

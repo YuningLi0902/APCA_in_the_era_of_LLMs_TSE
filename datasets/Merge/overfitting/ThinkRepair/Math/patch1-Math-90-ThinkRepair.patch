@@ -1,0 +1,27 @@
+--- src/java/org/apache/commons/math/stat/Frequency.java	2025-12-17 19:14:51.463000000 +0800
++++ src/java/org/apache/commons/math/stat/Frequency.java	2026-01-22 14:10:19.748389757 +0800
+@@ -107,7 +107,6 @@
+      */
+     @Deprecated
+     public void addValue(Object v) {
+-    
+     /**
+      * Adds 1 to the frequency count for v.
+      * <p>
+@@ -118,7 +117,7 @@
+      * @param v the value to add.
+      * @throws IllegalArgumentException if <code>v</code> is not comparable with previous entries
+      */
+-        Object obj = v;
++    Comparable obj = (Comparable) v; // Fixed Line: cast to Comparable to ensure proper comparisons
+         if (v instanceof Integer) {
+            obj = Long.valueOf(((Integer) v).longValue());
+         }
+@@ -134,7 +133,6 @@
+             throw new IllegalArgumentException("Value not comparable to existing values.");
+         }
+     }
+-
+     /**
+      * Adds 1 to the frequency count for v.
+      * 

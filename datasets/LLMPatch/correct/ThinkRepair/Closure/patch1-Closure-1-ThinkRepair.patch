@@ -1,0 +1,31 @@
+--- src/com/google/javascript/jscomp/RemoveUnusedVars.java	2025-12-17 19:00:48.334000000 +0800
++++ src/com/google/javascript/jscomp/RemoveUnusedVars.java	2026-01-22 14:10:10.736389585 +0800
+@@ -376,15 +376,18 @@
+     // is removing globals, then it's OK to remove unused function args.
+     //
+     // See http://code.google.com/p/closure-compiler/issues/detail?id=253
+-
+     Node function = fnScope.getRootNode();
+-
+     Preconditions.checkState(function.isFunction());
+     if (NodeUtil.isGetOrSetKey(function.getParent())) {
+       // The parameters object literal setters can not be removed.
+       return;
+     }
+ 
++  // Only remove unreferenced args if aggressive optimizations are enabled
++  if (!removeGlobals) { // Fixed Line: add guard to only remove args if removeGlobals is true
++    return;
++  }
++
+     Node argList = getFunctionArgList(function);
+     boolean modifyCallers = modifyCallSites
+         && callSiteOptimizer.canModifyCallers(function);
+@@ -405,7 +408,6 @@
+     }
+   }
+ 
+-
+   /**
+    * @return the LP node containing the function parameters.
+    */

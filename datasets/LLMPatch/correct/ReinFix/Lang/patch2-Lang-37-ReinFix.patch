@@ -1,0 +1,28 @@
+--- src/java/org/apache/commons/lang3/ArrayUtils.java	2025-12-17 19:08:11.144000000 +0800
++++ src/java/org/apache/commons/lang3/ArrayUtils.java	2026-01-22 14:00:32.326378573 +0800
+@@ -2957,13 +2957,20 @@
+             return clone(array1);
+         }
+         final Class<?> type1 = array1.getClass().getComponentType();
+-        T[] joinedArray = (T[]) Array.newInstance(type1, array1.length + array2.length);
+-        System.arraycopy(array1, 0, joinedArray, 0, array1.length);
+-            System.arraycopy(array2, 0, joinedArray, array1.length, array2.length);
+-            // Check if problem is incompatible types
+-        return joinedArray;
++    final Class<?> type2 = array2.getClass().getComponentType();
++    
++    // Handle incompatible types gracefully by using the common supertype
++    Class<?> commonType = type1.isAssignableFrom(type2) ? type1 : type2;
++    if (!commonType.isAssignableFrom(type1) || !commonType.isAssignableFrom(type2)) {
++        throw new IllegalArgumentException("Arrays have incompatible types: " + type1 + " and " + type2);
+     }
+ 
++    T[] joinedArray = (T[]) Array.newInstance(commonType, array1.length + array2.length);
++    System.arraycopy(array1, 0, joinedArray, 0, array1.length);
++    System.arraycopy(array2, 0, joinedArray, array1.length, array2.length); // bug is here
++    
++    return joinedArray; // bug is here
++}
+     /**
+      * <p>Adds all the elements of the given arrays into a new array.</p>
+      * <p>The new array contains all of the element of <code>array1</code> followed

@@ -1,0 +1,29 @@
+--- src/com/google/javascript/jscomp/DeadAssignmentsElimination.java	2025-12-17 19:06:20.452000000 +0800
++++ src/com/google/javascript/jscomp/DeadAssignmentsElimination.java	2026-01-22 14:10:13.045389629 +0800
+@@ -324,10 +324,15 @@
+       Node n, String variable) {
+     if (NodeUtil.isName(n) && variable.equals(n.getString())) {
+       if (NodeUtil.isLhs(n, n.getParent())) {
+-        // The expression to which the assignment is made is evaluated before
+-        // the RHS is evaluated (normal left to right evaluation) but the KILL
+-        // occurs after the RHS is evaluated.
+-        return VariableLiveness.KILL;
++      // The LHS expression is evaluated before the RHS,
++      // but the variable is considered killed at this point because
++      // the assignment kills the previous value after RHS evaluation.
++      // Since RHS may use the variable, check if the variable is read in RHS.
++      Node rhs = n.getNext();
++      if (rhs != null && isVariableReadBeforeKill(rhs, variable) == VariableLiveness.READ) {
++        return VariableLiveness.READ;
++      }
++      return VariableLiveness.KILL; // Fixed Line: determine liveness by examining RHS usage
+       } else {
+         return VariableLiveness.READ;
+       }
+@@ -344,5 +349,4 @@
+       }
+     }
+     return VariableLiveness.MAYBE_LIVE;
+-  }
+-}
++}}

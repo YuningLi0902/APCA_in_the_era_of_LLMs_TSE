@@ -1,0 +1,34 @@
+--- src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java	2025-12-17 19:11:39.379000000 +0800
++++ src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java	2026-01-22 14:00:34.100378607 +0800
+@@ -133,7 +133,11 @@
+ 
+         if (v.length == 0) {
+             final BSPTree<Euclidean2D> tree = getTree(false);
+-            if ((Boolean) tree.getAttribute()) {
++        Object attribute = tree.getAttribute();
++        if (attribute instanceof BoundaryAttribute) {
++            // we should handle the BoundaryAttribute case
++            BoundaryAttribute boundaryAttr = (BoundaryAttribute) attribute;
++            if (boundaryAttr.getPlusOutside() == null && boundaryAttr.getPlusInside() == null) {
+                 // the instance covers the whole space
+                 setSize(Double.POSITIVE_INFINITY);
+                 setBarycenter(Vector2D.NaN);
+@@ -141,6 +145,10 @@
+                 setSize(0);
+                 setBarycenter(new Vector2D(0, 0));
+             }
++        } else {
++            setSize(0);
++            setBarycenter(new Vector2D(0, 0));
++        }
+         } else if (v[0][0] == null) {
+             // there is at least one open-loop: the polygon is infinite
+             setSize(Double.POSITIVE_INFINITY);
+@@ -179,7 +187,6 @@
+         }
+ 
+     }
+-
+     /** Get the vertices of the polygon.
+      * <p>The polygon boundary can be represented as an array of loops,
+      * each loop being itself an array of vertices.</p>

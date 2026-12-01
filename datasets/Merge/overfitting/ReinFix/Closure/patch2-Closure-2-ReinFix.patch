@@ -1,0 +1,27 @@
+--- src/com/google/javascript/jscomp/TypeCheck.java	2025-12-17 19:03:12.366000000 +0800
++++ src/com/google/javascript/jscomp/TypeCheck.java	2026-01-22 14:00:30.499378538 +0800
+@@ -1568,11 +1568,11 @@
+       HashMap<String, ObjectType> currentProperties,
+       ObjectType interfaceType) {
+     ObjectType implicitProto = interfaceType.getImplicitPrototype();
+-    Set<String> currentPropertyNames;
+-      // This can be the case if interfaceType is proxy to a non-existent
+-      // object (which is a bad type annotation, but shouldn't crash).
+-      currentPropertyNames = implicitProto.getOwnPropertyNames();
+-    for (String name : currentPropertyNames) {
++  if (implicitProto == null) {
++    return; // handle the null scenario appropriately here.
++  }
++  Set<String> currentPropertyNames = implicitProto.getOwnPropertyNames(); // bug is fixed here.
++  for (String name : currentPropertyNames) { // bug is fixed here.
+       ObjectType oType = properties.get(name);
+       if (oType != null) {
+         if (!interfaceType.getPropertyType(name).isEquivalentTo(
+@@ -1590,7 +1590,6 @@
+           currentProperties, iType);
+     }
+   }
+-
+   /**
+    * Visits a {@link Token#FUNCTION} node.
+    *

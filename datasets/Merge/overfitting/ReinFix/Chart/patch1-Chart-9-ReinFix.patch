@@ -1,0 +1,21 @@
+--- source/org/jfree/data/time/TimeSeries.java	2025-12-17 19:00:44.464000000 +0800
++++ source/org/jfree/data/time/TimeSeries.java	2026-01-22 14:00:29.257378515 +0800
+@@ -943,6 +943,8 @@
+         }
+         if (endIndex < 0) {
+             emptyRange = true;
++    } else if (endIndex == 0 && startIndex > endIndex) {
++        emptyRange = true;
+         }
+         if (emptyRange) {
+             TimeSeries copy = (TimeSeries) super.clone();
+@@ -952,9 +954,7 @@
+         else {
+             return createCopy(startIndex, endIndex);
+         }
+-
+     }
+-
+     /**
+      * Tests the series for equality with an arbitrary object.
+      *

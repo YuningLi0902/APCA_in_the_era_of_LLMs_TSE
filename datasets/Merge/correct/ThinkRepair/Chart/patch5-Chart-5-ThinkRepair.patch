@@ -1,0 +1,58 @@
+--- source/org/jfree/data/xy/XYSeries.java	2025-12-17 19:00:23.290000000 +0800
++++ source/org/jfree/data/xy/XYSeries.java	2026-01-22 14:10:10.225389576 +0800
+@@ -542,10 +542,10 @@
+             throw new IllegalArgumentException("Null 'x' argument.");
+         }
+ 
+-        // if we get to here, we know that duplicate X values are not permitted
+         XYDataItem overwritten = null;
+         int index = indexOf(x);
+-        if (index >= 0 && !this.allowDuplicateXValues) {
++    if (index >= 0) {
++        if (!this.allowDuplicateXValues) {
+             XYDataItem existing = (XYDataItem) this.data.get(index);
+             try {
+                 overwritten = (XYDataItem) existing.clone();
+@@ -554,8 +554,24 @@
+                 throw new SeriesException("Couldn't clone XYDataItem!");
+             }
+             existing.setY(y);
++        } else {
++            // allow duplicates: insert the new item in the right position
++            if (this.autoSort) {
++                // find insertion point after last occurrence of x
++                int insertIndex = index + 1;
++                while (insertIndex < this.data.size()) {
++                    XYDataItem item = (XYDataItem) this.data.get(insertIndex);
++                    if (item.getX().doubleValue() != x.doubleValue()) {
++                        break;
+         }
+-        else {
++                    insertIndex++;
++                }
++                this.data.add(insertIndex, new XYDataItem(x, y));
++            } else {
++                this.data.add(new XYDataItem(x, y));
++            }
++        }
++    } else {
+             // if the series is sorted, the negative index is a result from
+             // Collections.binarySearch() and tells us where to insert the
+             // new item...otherwise it will be just -1 and we should just
+@@ -566,15 +582,14 @@
+             else {
+                 this.data.add(new XYDataItem(x, y));
+             }
++    }
+             // check if this addition will exceed the maximum item count...
+             if (getItemCount() > this.maximumItemCount) {
+                 this.data.remove(0);
+             }
+-        }
+         fireSeriesChanged();
+         return overwritten;
+     }
+-
+     /**
+      * Returns the index of the item with the specified x-value, or a negative
+      * index if the series does not contain an item with that x-value.  Be

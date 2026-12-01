@@ -1,0 +1,23 @@
+--- src/java/org/apache/commons/lang/LocaleUtils.java	2025-12-17 19:09:15.080000000 +0800
++++ src/java/org/apache/commons/lang/LocaleUtils.java	2026-01-22 14:00:32.994378586 +0800
+@@ -111,7 +111,11 @@
+                 throw new IllegalArgumentException("Invalid locale format: " + str);
+             }
+             char ch3 = str.charAt(3);
+-            char ch4 = str.charAt(4);
++        char ch4 = str.charAt(4); /* bug is here */
++        if (ch3 == '_' && len > 6) {
++            // Handling cases with double underscores like fr__POSIX
++            return new Locale(str.substring(0, 2), "", str.substring(4));
++        }
+             if (ch3 < 'A' || ch3 > 'Z' || ch4 < 'A' || ch4 > 'Z') {
+                 throw new IllegalArgumentException("Invalid locale format: " + str);
+             }
+@@ -125,7 +129,6 @@
+             }
+         }
+     }
+-
+     //-----------------------------------------------------------------------
+     /**
+      * <p>Obtains the list of locales to search through when performing

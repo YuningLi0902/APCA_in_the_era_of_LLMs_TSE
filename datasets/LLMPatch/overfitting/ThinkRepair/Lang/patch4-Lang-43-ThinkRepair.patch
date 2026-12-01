@@ -1,0 +1,56 @@
+--- src/java/org/apache/commons/lang/text/ExtendedMessageFormat.java	2025-12-17 19:08:36.980000000 +0800
++++ src/java/org/apache/commons/lang/text/ExtendedMessageFormat.java	2026-01-22 14:10:15.515389676 +0800
+@@ -419,22 +419,36 @@
+         int start = pos.getIndex();
+         char[] c = pattern.toCharArray();
+         if (escapingOn && c[start] == QUOTE) {
+-            return appendTo == null ? null : appendTo.append(QUOTE);
++        // When escapingOn is true and the first character is a quote,
++        // it means we begin with a quote, so we should start the process 
++        // of appending after that quote, not simply append one quote and return.
++        // The original line returned immediately which is incorrect.
++        // Instead, skip the starting quote by advancing pos.
++        next(pos);
++        if (appendTo != null) {
++            appendTo.append(QUOTE);
++        }
+         }
+-        int lastHold = start;
++    int lastHold = pos.getIndex();
+         for (int i = pos.getIndex(); i < pattern.length(); i++) {
+-            if (escapingOn && pattern.substring(i).startsWith(ESCAPED_QUOTE)) {
+-                appendTo.append(c, lastHold, pos.getIndex() - lastHold).append(
+-                        QUOTE);
+-                pos.setIndex(i + ESCAPED_QUOTE.length());
++        if (escapingOn && pattern.startsWith(ESCAPED_QUOTE, i)) {
++            if (appendTo != null) {
++                appendTo.append(c, lastHold, i - lastHold).append(QUOTE);
++            }
++            // Skip ESCAPED_QUOTE (two chars)
++            i += ESCAPED_QUOTE.length() - 1;
++            pos.setIndex(i + 1);
+                 lastHold = pos.getIndex();
+                 continue;
+             }
+-            switch (c[pos.getIndex()]) {
++        char currentChar = c[pos.getIndex()];
++        switch (currentChar) {
+             case QUOTE:
+                 next(pos);
+-                return appendTo == null ? null : appendTo.append(c, lastHold,
+-                        pos.getIndex() - lastHold);
++            if (appendTo != null) {
++                appendTo.append(c, lastHold, pos.getIndex() - lastHold);
++            }
++            return appendTo;
+             default:
+                 next(pos);
+             }
+@@ -442,7 +456,6 @@
+         throw new IllegalArgumentException(
+                 "Unterminated quoted string at position " + start);
+     }
+-
+     /**
+      * Consume quoted string only
+      * 

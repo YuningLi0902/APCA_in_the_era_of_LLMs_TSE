@@ -1,0 +1,193 @@
+--- source/org/jfree/chart/renderer/category/StatisticalBarRenderer.java	2025-12-21 15:49:33.319000000 +0800
++++ source/org/jfree/chart/renderer/category/StatisticalBarRenderer.java	2026-01-22 14:25:30.234407092 +0800
+@@ -236,7 +236,6 @@
+                                       StatisticalCategoryDataset dataset,
+                                       int row,
+                                       int column) {
+-                                     
+         RectangleEdge xAxisLocation = plot.getDomainAxisEdge();
+         
+         // BAR Y
+@@ -249,14 +248,15 @@
+             double seriesGap = dataArea.getHeight() * getItemMargin()
+                                / (categoryCount * (seriesCount - 1));
+             rectY = rectY + row * (state.getBarWidth() + seriesGap);
+-        }
+-        else {
++    } else {
+             rectY = rectY + row * state.getBarWidth();
+         }
+ 
+         // BAR X
+         Number meanValue = dataset.getMeanValue(row, column);
+-
++    if (meanValue == null) {
++        return; // Skip rendering if meanValue is null
++    }
+         double value = meanValue.doubleValue();
+         double base = 0.0;
+         double lclip = getLowerClip();
+@@ -270,18 +270,15 @@
+             if (value <= lclip) {
+                 value = lclip;
+             }
+-        }
+-        else if (lclip <= 0.0) { // cases 5, 6, 7 and 8
++    } else if (lclip <= 0.0) { // cases 5, 6, 7 and 8
+             if (value >= uclip) {
+                 value = uclip;
+-            }
+-            else {
++        } else {
+                 if (value <= lclip) {
+                     value = lclip;
+                 }
+             }
+-        }
+-        else { // cases 9, 10, 11 and 12
++    } else { // cases 9, 10, 11 and 12
+             if (value <= lclip) {
+                 return; // bar is not visible
+             }
+@@ -312,7 +309,9 @@
+         }
+ 
+         // standard deviation lines
+-            double valueDelta = dataset.getStdDevValue(row, column).doubleValue();
++    Number tempValueDelta = dataset.getStdDevValue(row, column);
++    if (tempValueDelta != null) {
++        double valueDelta = tempValueDelta.doubleValue();
+             double highVal = rangeAxis.valueToJava2D(meanValue.doubleValue() 
+                     + valueDelta, dataArea, yAxisLocation);
+             double lowVal = rangeAxis.valueToJava2D(meanValue.doubleValue() 
+@@ -320,14 +319,12 @@
+ 
+             if (this.errorIndicatorStroke != null) {
+                 g2.setStroke(this.errorIndicatorStroke);
+-            }
+-            else {
++        } else {
+                 g2.setStroke(getItemOutlineStroke(row, column));
+             }
+             if (this.errorIndicatorPaint != null) {
+                 g2.setPaint(this.errorIndicatorPaint);  
+-            }
+-            else {
++        } else {
+                 g2.setPaint(getItemOutlinePaint(row, column));   
+             }
+         
+@@ -341,6 +338,7 @@
+             line = new Line2D.Double(lowVal, rectY + rectHeight * 0.25, 
+                                      lowVal, rectY + rectHeight * 0.75);
+             g2.draw(line);
++    }
+         
+         CategoryItemLabelGenerator generator = getItemLabelGenerator(row, 
+                 column);
+@@ -354,9 +352,7 @@
+         if (entities != null) {
+             addItemEntity(entities, dataset, row, column, bar);
+         }
+-
+     }
+-
+     /**
+      * Draws an item for a plot with a vertical orientation.
+      * 
+@@ -379,7 +375,6 @@
+                                     StatisticalCategoryDataset dataset,
+                                     int row,
+                                     int column) {
+-                                     
+         RectangleEdge xAxisLocation = plot.getDomainAxisEdge();
+         
+         // BAR X
+@@ -393,14 +388,15 @@
+             double seriesGap = dataArea.getWidth() * getItemMargin()
+                                / (categoryCount * (seriesCount - 1));
+             rectX = rectX + row * (state.getBarWidth() + seriesGap);
+-        }
+-        else {
++    } else {
+             rectX = rectX + row * state.getBarWidth();
+         }
+ 
+         // BAR Y
+         Number meanValue = dataset.getMeanValue(row, column);
+-
++    if (meanValue == null) {
++        return; // Skip rendering if meanValue is null
++    }
+         double value = meanValue.doubleValue();
+         double base = 0.0;
+         double lclip = getLowerClip();
+@@ -414,18 +410,15 @@
+             if (value <= lclip) {
+                 value = lclip;
+             }
+-        }
+-        else if (lclip <= 0.0) { // cases 5, 6, 7 and 8
++    } else if (lclip <= 0.0) { // cases 5, 6, 7 and 8
+             if (value >= uclip) {
+                 value = uclip;
+-            }
+-            else {
++        } else {
+                 if (value <= lclip) {
+                     value = lclip;
+                 }
+             }
+-        }
+-        else { // cases 9, 10, 11 and 12
++    } else { // cases 9, 10, 11 and 12
+             if (value <= lclip) {
+                 return; // bar is not visible
+             }
+@@ -456,7 +449,9 @@
+         }
+ 
+         // standard deviation lines
+-            double valueDelta = dataset.getStdDevValue(row, column).doubleValue();
++    Number tempValueDelta = dataset.getStdDevValue(row, column);
++    if (tempValueDelta != null) {
++        double valueDelta = tempValueDelta.doubleValue();
+             double highVal = rangeAxis.valueToJava2D(meanValue.doubleValue() 
+                     + valueDelta, dataArea, yAxisLocation);
+             double lowVal = rangeAxis.valueToJava2D(meanValue.doubleValue() 
+@@ -464,16 +459,15 @@
+ 
+             if (this.errorIndicatorStroke != null) {
+                 g2.setStroke(this.errorIndicatorStroke);
+-            }
+-            else {
++        } else {
+                 g2.setStroke(getItemOutlineStroke(row, column));
+             }
+             if (this.errorIndicatorPaint != null) {
+                 g2.setPaint(this.errorIndicatorPaint);  
+-            }
+-            else {
++        } else {
+                 g2.setPaint(getItemOutlinePaint(row, column));   
+             }
++
+             Line2D line = null;
+             line = new Line2D.Double(rectX + rectWidth / 2.0d, lowVal,
+                                      rectX + rectWidth / 2.0d, highVal);
+@@ -484,6 +478,7 @@
+             line = new Line2D.Double(rectX + rectWidth / 2.0d - 5.0d, lowVal,
+                                      rectX + rectWidth / 2.0d + 5.0d, lowVal);
+             g2.draw(line);
++    }
+         
+         CategoryItemLabelGenerator generator = getItemLabelGenerator(row, 
+                 column);
+@@ -498,7 +493,6 @@
+             addItemEntity(entities, dataset, row, column, bar);
+         }
+     }
+-    
+     /**
+      * Tests this renderer for equality with an arbitrary object.
+      * 

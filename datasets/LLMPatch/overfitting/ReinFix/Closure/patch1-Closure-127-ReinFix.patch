@@ -1,0 +1,34 @@
+--- src/com/google/javascript/jscomp/UnreachableCodeElimination.java	2025-12-17 19:02:23.345000000 +0800
++++ src/com/google/javascript/jscomp/UnreachableCodeElimination.java	2026-01-22 14:00:30.098378531 +0800
+@@ -148,6 +148,11 @@
+         return;
+       }
+ 
++      // Check if the node is inside a finally block
++      if (isInsideFinallyBlock(n)) {
++        return;
++      }
++
+       switch (n.getType()) {
+         case Token.RETURN:
+           if (n.hasChildren()) {
+@@ -174,8 +179,17 @@
+       }
+     }
+ 
+-
+-    private Node computeFollowing(Node n) {
++    private boolean isInsideFinallyBlock(Node n) {
++      for (Node current = n; current != null; current = current.getParent()) {
++        if (current.getType() == Token.BLOCK &&
++            current.getParent() != null &&
++            current.getParent().getType() == Token.TRY &&
++            current.getParent().getChildAtIndex(2) == current) {
++          return true;
++        }
++      }
++      return false;
++    }    private Node computeFollowing(Node n) {
+       Node next = ControlFlowAnalysis.computeFollowNode(n);
+       while (next != null && next.isBlock()) {
+         if (next.hasChildren()) {

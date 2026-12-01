@@ -1,0 +1,17 @@
+--- source/org/jfree/chart/imagemap/StandardToolTipTagFragmentGenerator.java	2025-12-17 18:59:22.447000000 +0800
++++ source/org/jfree/chart/imagemap/StandardToolTipTagFragmentGenerator.java	2026-01-22 14:10:08.696389547 +0800
+@@ -62,8 +62,12 @@
+      * @return The formatted HTML area tag attribute(s).
+      */
+     public String generateToolTipFragment(String toolTipText) {
+-        return " title=\"" + toolTipText
++    if (toolTipText == null) {
++        toolTipText = "";
++    }
++    // Escape special characters in toolTipText to avoid breaking HTML attributes
++    String escapedText = toolTipText.replace("\"", "&quot;").replace("<", "&lt;").replace(">", "&gt;");
++    return " title=\"" + escapedText
+             + "\" alt=\"\"";
+     }
+-
+ }

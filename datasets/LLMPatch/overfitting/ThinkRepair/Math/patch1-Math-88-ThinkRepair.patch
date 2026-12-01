@@ -1,0 +1,21 @@
+--- src/java/org/apache/commons/math/optimization/linear/SimplexTableau.java	2025-12-17 19:14:38.223000000 +0800
++++ src/java/org/apache/commons/math/optimization/linear/SimplexTableau.java	2026-01-22 14:10:19.632389755 +0800
+@@ -334,16 +334,16 @@
+                     (basicRow == null ? 0 : getEntry(basicRow, getRhsOffset())) -
+                     (restrictToNonNegative ? 0 : mostNegative);
+             if (basicRow != null) {
+-                for (int j = getNumObjectiveFunctions(); j < getNumObjectiveFunctions() + i; j++) {
++            for (int j = getNumObjectiveFunctions() + i + 1; j < getNumObjectiveFunctions() + getOriginalNumDecisionVariables(); j++) {
+                     if (tableau.getEntry(basicRow, j) == 1) {
+                          coefficients[i] = 0;
++                    break;
+                     }
+                 }
+             }
+         }
+         return new RealPointValuePair(coefficients, f.getValue(coefficients));
+     }
+-
+     /**
+      * Subtracts a multiple of one row from another.
+      * <p>

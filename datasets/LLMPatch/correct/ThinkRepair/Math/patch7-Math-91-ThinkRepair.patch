@@ -1,0 +1,22 @@
+--- src/java/org/apache/commons/math/fraction/Fraction.java	2025-12-17 19:14:55.973000000 +0800
++++ src/java/org/apache/commons/math/fraction/Fraction.java	2026-01-22 14:10:19.790389758 +0800
+@@ -256,11 +256,15 @@
+      *         than <tt>object</tt>, 0 if they are equal.
+      */
+     public int compareTo(Fraction object) {
+-        double nOd = doubleValue();
+-        double dOn = object.doubleValue();
+-        return (nOd < dOn) ? -1 : ((nOd > dOn) ? +1 : 0);
+-    }
++    // Instead of converting to double which may cause precision issues,
++    // compare using cross multiplication to avoid floating point errors.
++    // a/b < c/d if and only if a*d < c*b
++    // So, compare this.numerator * object.denominator vs object.numerator * this.denominator
++    long lhs = (long) this.numerator * object.denominator;
++    long rhs = (long) object.numerator * this.denominator;
+     
++    return Long.compare(lhs, rhs);
++}    
+     /**
+      * Gets the fraction as a <tt>double</tt>. This calculates the fraction as
+      * the numerator divided by denominator.

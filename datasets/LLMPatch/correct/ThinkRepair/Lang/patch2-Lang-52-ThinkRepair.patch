@@ -1,0 +1,43 @@
+--- src/java/org/apache/commons/lang/StringEscapeUtils.java	2025-12-17 19:09:06.762000000 +0800
++++ src/java/org/apache/commons/lang/StringEscapeUtils.java	2026-01-22 14:10:15.781389682 +0800
+@@ -175,8 +175,7 @@
+         if (str == null) {
+             return;
+         }
+-        int sz;
+-        sz = str.length();
++    int sz = str.length();
+         for (int i = 0; i < sz; i++) {
+             char ch = str.charAt(i);
+ 
+@@ -222,8 +221,10 @@
+                     case '\'':
+                         if (escapeSingleQuote) {
+                           out.write('\\');
+-                        }
+                         out.write('\'');
++                    } else {
++                        out.write('\'');
++                    }
+                         break;
+                     case '"':
+                         out.write('\\');
+@@ -233,6 +234,10 @@
+                         out.write('\\');
+                         out.write('\\');
+                         break;
++                case '/':  // Fixed: escape forward slash to prevent </script> issues in JS
++                    out.write('\\');
++                    out.write('/');
++                    break;
+                     default :
+                         out.write(ch);
+                         break;
+@@ -240,7 +245,6 @@
+             }
+         }
+     }
+-
+     /**
+      * <p>Returns an upper case hexadecimal <code>String</code> for the given
+      * character.</p>

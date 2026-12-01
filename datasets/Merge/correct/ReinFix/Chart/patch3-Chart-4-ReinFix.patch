@@ -1,0 +1,55 @@
+--- source/org/jfree/chart/plot/XYPlot.java	2025-12-17 19:00:12.863000000 +0800
++++ source/org/jfree/chart/plot/XYPlot.java	2026-01-22 14:00:28.617378502 +0800
+@@ -4474,22 +4474,19 @@
+                 if (isDomainAxis) {
+                     if (r != null) {
+                         result = Range.combine(result, r.findDomainBounds(d));
+-                    }
+-                    else {
++                } else {
+                         result = Range.combine(result,
+                                 DatasetUtilities.findDomainBounds(d));
+                     }
+-                }
+-                else {
++            } else {
+                     if (r != null) {
+                         result = Range.combine(result, r.findRangeBounds(d));
+-                    }
+-                    else {
++                } else {
+                         result = Range.combine(result,
+                                 DatasetUtilities.findRangeBounds(d));
+                     }
+                 }
+-                
++            if (r != null) {
+                     Collection c = r.getAnnotations();
+                     Iterator i = c.iterator();
+                     while (i.hasNext()) {
+@@ -4500,6 +4497,7 @@
+                     }
+             }
+         }
++    }
+ 
+         Iterator it = includedAnnotations.iterator();
+         while (it.hasNext()) {
+@@ -4507,8 +4505,7 @@
+             if (xyabi.getIncludeInDataBounds()) {
+                 if (isDomainAxis) {
+                     result = Range.combine(result, xyabi.getXRange());
+-                }
+-                else {
++            } else {
+                     result = Range.combine(result, xyabi.getYRange());
+                 }
+             }
+@@ -4517,7 +4514,6 @@
+         return result;
+ 
+     }
+-
+     /**
+      * Receives notification of a change to the plot's dataset.
+      * <P>

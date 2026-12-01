@@ -1,0 +1,23 @@
+--- a/src/com/google/javascript/jscomp/ClosureCodingConvention.java
++++ b/src/com/google/javascript/jscomp/ClosureCodingConvention.java
+@@ -185,8 +185,9 @@
+     return extractClassNameIfGoog(node, parent, "goog.require");
+   }
+ 
+-  private static String extractClassNameIfGoog(Node node, Node parent,
+-      String functionName){
++
++// Corrected line
++private static String extractClassNameIfGoog(Node node, Node parent, String functionName){
+     String className = null;
+     if (NodeUtil.isExprCall(parent)) {
+       Node callee = node.getFirstChild();
+@@ -194,7 +195,7 @@
+         String qualifiedName = callee.getQualifiedName();
+         if (functionName.equals(qualifiedName)) {
+           Node target = callee.getNext();
+-          if (target != null) {
++        if (target != null && target.getType() == Token.STRING) {
+             className = target.getString();
+           }
+         }

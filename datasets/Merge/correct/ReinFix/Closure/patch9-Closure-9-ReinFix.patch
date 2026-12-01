@@ -1,0 +1,32 @@
+--- src/com/google/javascript/jscomp/ProcessCommonJSModules.java	2025-12-21 15:51:05.293000000 +0800
++++ src/com/google/javascript/jscomp/ProcessCommonJSModules.java	2026-01-22 14:25:30.981407106 +0800
+@@ -114,16 +114,16 @@
+   }
+ 
+   private String normalizeSourceName(String filename) {
+-    // The DOS command shell will normalize "/" to "\", so we have to
+-    // wrestle it back.
+-
++    // The DOS command shell will normalize "/" to "\\", so we have to wrestle it back.
++    filename = filename.replace('\\', '/'); // normalize all path delimiters to '/'
+     if (filename.indexOf(filenamePrefix) == 0) {
+       filename = filename.substring(filenamePrefix.length());
+     }
+-
++    while (filename.startsWith("/")) {  // remove any leading slashes
++      filename = filename.substring(1);
++    }
+     return filename;
+   }
+-
+   /**
+    * Visits require, every "script" and special module.exports assignments.
+    */
+@@ -202,7 +202,6 @@
+ 
+       compiler.reportCodeChange();
+     }
+-
+     /**
+      * Emit <code>if (moduleName.module$exports) {
+      *    moduleName = moduleName.module$export;

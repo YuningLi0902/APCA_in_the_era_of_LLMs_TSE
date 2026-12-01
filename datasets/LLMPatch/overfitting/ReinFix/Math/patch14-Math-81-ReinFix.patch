@@ -1,0 +1,64 @@
+--- src/main/java/org/apache/commons/math/linear/EigenDecompositionImpl.java	2025-12-21 15:53:43.491000000 +0800
++++ src/main/java/org/apache/commons/math/linear/EigenDecompositionImpl.java	2026-01-22 14:25:36.259407207 +0800
+@@ -585,25 +585,34 @@
+             final double radius = ePrevious + eCurrent;
+ 
+             final double lower = dCurrent - radius;
++        if (lowerStart + i < work.length) {
+             work[lowerStart + i] = lower;
++        }
+             lowerSpectra = Math.min(lowerSpectra, lower);
+ 
+             final double upper = dCurrent + radius;
++        if (upperStart + i < work.length) {
+             work[upperStart + i] = upper;
++        }
+             upperSpectra = Math.max(upperSpectra, upper);
+ 
+         }
+ 
+         final double dCurrent = main[m - 1];
+         final double lower = dCurrent - eCurrent;
++    if (lowerStart + m - 1 < work.length) {
+         work[lowerStart + m - 1] = lower;
++    }
+         lowerSpectra = Math.min(lowerSpectra, lower);
+         final double upper = dCurrent + eCurrent;
++    if (upperStart + m - 1 < work.length) {
+         work[upperStart + m - 1] = upper;
++    }
++    upperSpectra = Math.max(upperSpectra, upper);
++
+         minPivot = MathUtils.SAFE_MIN * Math.max(1.0, eMax * eMax);
+ 
+     }
+-
+     /**
+      * Find the realEigenvalues.
+      * @exception InvalidMatrixException if a block cannot be diagonalized
+@@ -926,7 +935,6 @@
+         }
+ 
+     }
+-
+     /**
+      * Perform two iterations with Li's tests for initial splits.
+      * @param n number of rows of the matrix to process
+@@ -1541,6 +1549,9 @@
+ 
+                 // approximate contribution to norm squared from i < nn-2.
+                 if (end - start > 2) {
++                if (nn - 13 < 0 || nn - 15 < 0 || nn - 17 < 0) {
++                    return;
++                }
+                     b2 = work[nn - 13] / work[nn - 15];
+                     a2 = a2 + b2;
+                     for (int i4 = nn - 17; i4 >= 4 * start + 2 + pingPong; i4 -= 4) {
+@@ -1670,7 +1681,6 @@
+         }
+ 
+     }
+-
+     /**
+      * Update sigma.
+      * @param shift shift to apply to sigma

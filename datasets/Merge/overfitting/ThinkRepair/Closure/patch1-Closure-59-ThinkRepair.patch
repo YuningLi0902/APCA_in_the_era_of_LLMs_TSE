@@ -1,0 +1,33 @@
+--- src/com/google/javascript/jscomp/Compiler.java	2025-12-17 19:05:08.225000000 +0800
++++ src/com/google/javascript/jscomp/Compiler.java	2026-01-22 14:10:12.527389620 +0800
+@@ -244,7 +244,7 @@
+       options.checkTypes = false;
+     } else if (!options.checkTypes) {
+       // If DiagnosticGroups did not override the plain checkTypes
+-      // option, and checkTypes is enabled, then turn off the
++    // option, and checkTypes is disabled, then turn off the
+       // parser type warnings.
+       options.setWarningLevel(
+           DiagnosticGroup.forType(
+@@ -252,7 +252,12 @@
+           CheckLevel.OFF);
+     }
+ 
+-    if (options.checkGlobalThisLevel.isOn()) {
++  // Fix: use enables()/disables() on DiagnosticGroups.GLOBAL_THIS to override options.checkGlobalThisLevel
++  if (options.enables(DiagnosticGroups.GLOBAL_THIS)) {
++    options.setWarningLevel(DiagnosticGroups.GLOBAL_THIS, CheckLevel.WARNING);
++  } else if (options.disables(DiagnosticGroups.GLOBAL_THIS)) {
++    options.setWarningLevel(DiagnosticGroups.GLOBAL_THIS, CheckLevel.OFF);
++  } else if (options.checkGlobalThisLevel.isOn()) {
+       options.setWarningLevel(
+           DiagnosticGroups.GLOBAL_THIS,
+           options.checkGlobalThisLevel);
+@@ -286,7 +291,6 @@
+ 
+     this.warningsGuard = composedGuards;
+   }
+-
+   /**
+    * Initializes the instance state needed for a compile job.
+    */

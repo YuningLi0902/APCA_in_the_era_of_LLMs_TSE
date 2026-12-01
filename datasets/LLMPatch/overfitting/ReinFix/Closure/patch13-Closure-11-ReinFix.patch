@@ -1,0 +1,31 @@
+--- src/com/google/javascript/jscomp/TypeCheck.java	2025-12-17 19:01:18.253000000 +0800
++++ src/com/google/javascript/jscomp/TypeCheck.java	2026-01-22 14:00:29.729378523 +0800
+@@ -1310,16 +1310,24 @@
+     JSType childType = getJSType(objNode);
+ 
+     if (childType.isDict()) {
+-      report(t, property, TypeValidator.ILLEGAL_PROPERTY_ACCESS, "'.'", "dict");
+-    } else if (n.getJSType() != null && parent.isAssign()) {
+-      return;
++    report(t, property, TypeValidator.ILLEGAL_PROPERTY_ACCESS, "\'.\'", "dict");
++  } else if (parent.isAssign()) {
++    if (n.getJSType() == null) {
++      // Handle assignment to an unknown type
++      report(t, property, TypeValidator.ILLEGAL_PROPERTY_ACCESS, "\'.\'", "unknown");
++    } else {
++      // Continue validation if the type is known
++      if (validator.expectNotNullOrUndefined(t, n, childType,
++          "No properties on this expression", getNativeType(OBJECT_TYPE))) {
++        checkPropertyAccess(childType, property.getString(), t, n);
++      }
++    }
+     } else if (validator.expectNotNullOrUndefined(t, n, childType,
+         "No properties on this expression", getNativeType(OBJECT_TYPE))) {
+       checkPropertyAccess(childType, property.getString(), t, n);
+     }
+     ensureTyped(t, n);
+   }
+-
+   /**
+    * Emit a warning if we can prove that a property cannot possibly be
+    * defined on an object. Note the difference between JS and a strictly

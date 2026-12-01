@@ -1,0 +1,31 @@
+--- src/main/java/org/apache/commons/math/stat/correlation/PearsonsCorrelation.java	2025-12-17 19:13:31.414000000 +0800
++++ src/main/java/org/apache/commons/math/stat/correlation/PearsonsCorrelation.java	2026-01-22 14:10:18.552389734 +0800
+@@ -168,14 +168,26 @@
+                 } else {
+                     double r = correlationMatrix.getEntry(i, j);
+                     double t = Math.abs(r * Math.sqrt((nObs - 2)/(1 - r * r)));
+-                    out[i][j] = 2 * (1 - tDistribution.cumulativeProbability(t));
++                // Compute two-tailed p-value correctly:
++                // For very large t, cumulativeProbability(t) approaches 1, so 1 - cumulativeProbability(t) close to 0.
++                // The survivalProbability may be more accurate for tail.
++                // Since TDistributionImpl may not have survivalProbability,
++                // to be accurate, use min of two tails:
++                double p;
++                if (t == 0) {
++                    p = 1.0;
++                } else {
++                    p = 2.0 * tDistribution.cumulativeProbability(-t);
++                }
++                // p-values cannot exceed 1
++                p = Math.min(1.0, p);
++                out[i][j] = p;
+                 }
+             }
+         }
+         return new BlockRealMatrix(out);
+     }
+ 
+-
+     /**
+      * Computes the correlation matrix for the columns of the
+      * input matrix.

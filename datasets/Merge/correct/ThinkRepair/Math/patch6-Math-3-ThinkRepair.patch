@@ -1,0 +1,56 @@
+--- src/main/java/org/apache/commons/math3/util/MathArrays.java	2025-12-17 19:11:25.622000000 +0800
++++ src/main/java/org/apache/commons/math3/util/MathArrays.java	2026-01-22 14:10:17.349389711 +0800
+@@ -818,8 +818,7 @@
+             throw new DimensionMismatchException(len, b.length);
+         }
+ 
+-            // Revert to scalar multiplication.
+-
++    // Use Dekker splitting to improve precision.
+         final double[] prodHigh = new double[len];
+         double prodLowSum = 0;
+ 
+@@ -833,17 +832,15 @@
+             final double cb = SPLIT_FACTOR * bi;
+             final double bHigh = cb - (cb - bi);
+             final double bLow = bi - bHigh;
++
+             prodHigh[i] = ai * bi;
+-            final double prodLow = aLow * bLow - (((prodHigh[i] -
+-                                                    aHigh * bHigh) -
+-                                                   aLow * bHigh) -
+-                                                  aHigh * bLow);
++
++        final double prodLow = aLow * bLow - (((prodHigh[i] - aHigh * bHigh) - aLow * bHigh) - aHigh * bLow);
+             prodLowSum += prodLow;
+         }
+ 
+-
+         final double prodHighCur = prodHigh[0];
+-        double prodHighNext = prodHigh[1];
++    double prodHighNext = (len > 1) ? prodHigh[1] : 0.0;
+         double sHighPrev = prodHighCur + prodHighNext;
+         double sPrime = sHighPrev - prodHighNext;
+         double sLowSum = (prodHighNext - (sHighPrev - sPrime)) + (prodHighCur - sPrime);
+@@ -857,7 +854,12 @@
+             sHighPrev = sHighCur;
+         }
+ 
+-        double result = sHighPrev + (prodLowSum + sLowSum);
++    double result;
++    if (len == 1) {
++        result = prodHighCur + prodLowSum;
++    } else {
++        result = sHighPrev + (prodLowSum + sLowSum);
++    }
+ 
+         if (Double.isNaN(result)) {
+             // either we have split infinite numbers or some coefficients were NaNs,
+@@ -870,7 +872,6 @@
+ 
+         return result;
+     }
+-
+     /**
+      * Compute a linear combination accurately.
+      * <p>

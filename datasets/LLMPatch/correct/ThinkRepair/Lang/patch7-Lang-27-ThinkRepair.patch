@@ -1,0 +1,48 @@
+--- src/main/java/org/apache/commons/lang3/math/NumberUtils.java	2025-12-17 19:07:45.667000000 +0800
++++ src/main/java/org/apache/commons/lang3/math/NumberUtils.java	2026-01-22 14:10:14.379389655 +0800
+@@ -470,13 +470,26 @@
+         String mant;
+         String dec;
+         String exp;
++
+         int decPos = str.indexOf('.');
+-        int expPos = str.indexOf('e') + str.indexOf('E') + 1;
++    int expPosE = str.indexOf('e');
++    int expPose = str.indexOf('E');
++    // Get the correct position of the exponent character (lowest positive index or -1 if both absent)
++    int expPos;
++    if (expPosE == -1 && expPose == -1) {
++        expPos = -1;
++    } else if (expPosE == -1) {
++        expPos = expPose;
++    } else if (expPose == -1) {
++        expPos = expPosE;
++    } else {
++        expPos = Math.min(expPosE, expPose);
++    }
+ 
+         if (decPos > -1) {
+ 
+             if (expPos > -1) {
+-                if (expPos < decPos) {
++            if (expPos < decPos) { // Fixed: exponent cannot come before decimal point
+                     throw new NumberFormatException(str + " is not a valid number.");
+                 }
+                 dec = str.substring(decPos + 1, expPos);
+@@ -534,7 +547,7 @@
+                 case 'D' :
+                     try {
+                         Double d = NumberUtils.createDouble(numeric);
+-                        if (!(d.isInfinite() || (d.floatValue() == 0.0D && !allZeros))) {
++                    if (!(d.isInfinite() || (d.doubleValue() == 0.0D && !allZeros))) {
+                             return d;
+                         }
+                     } catch (NumberFormatException nfe) {
+@@ -597,7 +610,6 @@
+             }
+         }
+     }
+-
+     /**
+      * <p>Utility method for {@link #createNumber(java.lang.String)}.</p>
+      *

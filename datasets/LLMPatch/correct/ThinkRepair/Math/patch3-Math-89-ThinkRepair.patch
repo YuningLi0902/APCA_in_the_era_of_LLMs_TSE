@@ -1,0 +1,19 @@
+--- src/java/org/apache/commons/math/stat/Frequency.java	2025-12-17 19:14:42.519000000 +0800
++++ src/java/org/apache/commons/math/stat/Frequency.java	2026-01-22 14:10:19.683389756 +0800
+@@ -107,9 +107,15 @@
+      */
+     @Deprecated
+     public void addValue(Object v) {
++    // The buggy line blindly casts v to Comparable<?> which may cause ClassCastException
++    // Instead, check if v is instance of Comparable before casting
++    if (v instanceof Comparable<?>) {
+             addValue((Comparable<?>) v);            
++    } else {
++        // Handle or reject non-comparable values as needed
++        throw new IllegalArgumentException("Value must be comparable");
++    }
+     }
+-    
+     /**
+      * Adds 1 to the frequency count for v.
+      * <p>

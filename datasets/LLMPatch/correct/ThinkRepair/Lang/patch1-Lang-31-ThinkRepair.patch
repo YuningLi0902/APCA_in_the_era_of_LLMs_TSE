@@ -1,0 +1,40 @@
+--- src/main/java/org/apache/commons/lang3/StringUtils.java	2025-12-17 19:08:02.730000000 +0800
++++ src/main/java/org/apache/commons/lang3/StringUtils.java	2026-01-22 14:10:14.790389663 +0800
+@@ -1445,17 +1445,34 @@
+ 		int searchLength = searchChars.length;
+ 		for (int i = 0; i < csLength; i++) {
+ 			char ch = cs.charAt(i);
++        if (Character.isHighSurrogate(ch) && i < csLength - 1) {
++            char low = cs.charAt(i + 1);
++            if (Character.isLowSurrogate(low)) {
++                int codePoint = Character.toCodePoint(ch, low);
++                // Search for the codePoint in searchChars by checking pairs of chars forming supplementary chars
++                for (int j = 0; j < searchLength - 1; j++) {
++                    char high = searchChars[j];
++                    char lowChar = searchChars[j + 1];
++                    if (Character.isHighSurrogate(high) && Character.isLowSurrogate(lowChar)) {
++                        int searchCodePoint = Character.toCodePoint(high, lowChar);
++                        if (searchCodePoint == codePoint) {
++                            return true;
++                        }
++                    }
++                }
++                i++; // Skip the low surrogate char in cs
++                continue;
++            }
++        }
++        // For BMP char, check if it exists among searchChars
+ 			for (int j = 0; j < searchLength; j++) {
+ 				if (searchChars[j] == ch) {
+-						// ch is a supplementary character
+-						// ch is in the Basic Multilingual Plane
+ 						return true;
+ 				}
+ 			}
+ 		}
+ 		return false;
+ 	}
+-
+     /**
+      * <p>
+      * Checks if the CharSequence contains any character in the given set of characters.

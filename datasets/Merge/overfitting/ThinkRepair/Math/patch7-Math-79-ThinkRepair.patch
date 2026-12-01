@@ -1,0 +1,20 @@
+--- src/main/java/org/apache/commons/math/util/MathUtils.java	2025-12-17 19:14:02.407000000 +0800
++++ src/main/java/org/apache/commons/math/util/MathUtils.java	2026-01-22 14:10:18.992389743 +0800
+@@ -1621,14 +1621,13 @@
+      * @return the L<sub>2</sub> distance between the two points
+      */
+     public static double distance(int[] p1, int[] p2) {
+-      int sum = 0;
++  double sum = 0;  // use double for sum to avoid integer overflow for large values
+       for (int i = 0; i < p1.length; i++) {
+-          final int dp = p1[i] - p2[i];
+-          sum += dp * dp;
++      final long dp = (long)p1[i] - (long)p2[i];  // cast to long to avoid integer overflow during subtraction
++      sum += dp * dp;  // dp*dp is computed as long, but will be promoted to double for sum addition
+       }
+       return Math.sqrt(sum);
+     }
+-
+     /**
+      * Calculates the L<sub>&infin;</sub> (max of abs) distance between two points.
+      *

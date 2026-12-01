@@ -1,0 +1,52 @@
+--- src/main/java/org/apache/commons/lang3/text/translate/NumericEntityUnescaper.java	2025-12-17 19:07:49.941000000 +0800
++++ src/main/java/org/apache/commons/lang3/text/translate/NumericEntityUnescaper.java	2026-01-22 14:10:14.491389657 +0800
+@@ -34,20 +34,29 @@
+     @Override
+     public int translate(CharSequence input, int index, Writer out) throws IOException {
+         // TODO: Protect from ArrayIndexOutOfBounds
+-        if(input.charAt(index) == '&' && input.charAt(index + 1) == '#') {
++    if(input.charAt(index) == '&' && (index + 1) < input.length() && input.charAt(index + 1) == '#') {
+             int start = index + 2;
++        if (start >= input.length()) {
++            return 0; // protective check
++        }
+             boolean isHex = false;
+ 
+             char firstChar = input.charAt(start);
+             if(firstChar == 'x' || firstChar == 'X') {
+                 start++;
+                 isHex = true;
++            if (start >= input.length()) {
++                return 0; // protective check
++            }
+             }
+ 
+             int end = start;
+-            while(input.charAt(end) != ';') {
++        while(end < input.length() && input.charAt(end) != ';') {
+                 end++;
+             }
++        if (end == input.length()) {
++            return 0; // semicolon not found
++        }
+ 
+             int entityValue;
+             try {
+@@ -60,9 +69,14 @@
+                 return 0;
+             }
+ 
++        // handle entityValue properly: if represents surrogate pair use write(char[])
++        if (entityValue <= 0xFFFF) {
+                 out.write(entityValue);
+-            return 2 + (end - start) + (isHex ? 1 : 0) + 1;
+-        }
+-        return 0;
++        } else {  // for supplementary chars, write as surrogate pair
++            char[] chars = Character.toChars(entityValue);
++            out.write(chars);
+     }
++        return (end - index) + 1; // length of parsed substring including semicolon
+ }
++    return 0;
++}}

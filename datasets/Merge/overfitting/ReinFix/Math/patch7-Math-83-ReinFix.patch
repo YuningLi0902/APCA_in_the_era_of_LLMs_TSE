@@ -1,0 +1,44 @@
+--- src/main/java/org/apache/commons/math/optimization/linear/SimplexTableau.java	2025-12-21 15:53:47.793000000 +0800
++++ src/main/java/org/apache/commons/math/optimization/linear/SimplexTableau.java	2026-01-22 14:25:36.858407218 +0800
+@@ -289,7 +289,7 @@
+      */
+     private Integer getBasicRow(final int col, boolean ignoreObjectiveRows) {
+         Integer row = null;
+-        int start = getNumObjectiveFunctions();
++    int start = ignoreObjectiveRows ? getNumObjectiveFunctions() : 0;
+         for (int i = start; i < getHeight(); i++) {
+             if (MathUtils.equals(getEntry(i, col), 1.0, epsilon) && (row == null)) {
+                 row = i;
+@@ -299,7 +299,6 @@
+         }
+         return row;
+     }
+-
+     /**
+      * Removes the phase 1 objective function and artificial variables from this tableau.
+      */
+@@ -338,14 +337,12 @@
+      */
+     protected RealPointValuePair getSolution() {
+       double[] coefficients = new double[getOriginalNumDecisionVariables()];
+-      Integer negativeVarBasicRow = getBasicRow(getNegativeDecisionVariableOffset());
++    Integer negativeVarBasicRow = getBasicRow(getNegativeDecisionVariableOffset(), true);
+       double mostNegative = negativeVarBasicRow == null ? 0 : getEntry(negativeVarBasicRow, getRhsOffset());
+       Set<Integer> basicRows = new HashSet<Integer>();
+       for (int i = 0; i < coefficients.length; i++) {
+-          Integer basicRow = getBasicRow(getNumObjectiveFunctions() + i);
++        Integer basicRow = getBasicRow(getNumObjectiveFunctions() + i, false);
+           if (basicRows.contains(basicRow)) {
+-              // if multiple variables can take a given value 
+-              // then we choose the first and set the rest equal to 0
+               coefficients[i] = 0;
+           } else {
+               basicRows.add(basicRow);
+@@ -356,7 +353,6 @@
+       }
+         return new RealPointValuePair(coefficients, f.getValue(coefficients));
+     }
+-
+     /**
+      * Subtracts a multiple of one row from another.
+      * <p>

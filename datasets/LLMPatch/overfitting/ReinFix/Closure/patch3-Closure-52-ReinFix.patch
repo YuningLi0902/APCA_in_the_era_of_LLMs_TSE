@@ -1,0 +1,56 @@
+--- src/com/google/javascript/jscomp/CodeGenerator.java	2025-12-17 19:04:44.291000000 +0800
++++ src/com/google/javascript/jscomp/CodeGenerator.java	2026-01-22 14:00:30.890378546 +0800
+@@ -735,16 +735,51 @@
+   }
+ 
+   static boolean isSimpleNumber(String s) {
++  if (s == null || s.isEmpty()) {
++    return false;
++  }
++  
+     int len = s.length();
++  boolean hasDecimalPoint = false;
++
+     for (int index = 0; index < len; index++) {
+       char c = s.charAt(index);
+-      if (c < '0' || c > '9') {
++    
++    // Check for octal number with leading zero
++    if (index == 0 && c == '0' && len > 1) {
++      // If it's not followed by a '.' or 'x'/'X', it's invalid
++      if (index + 1 < len && s.charAt(index + 1) != '.' && s.charAt(index + 1) != 'x' && s.charAt(index + 1) != 'X') {
++        return false;
++      }
++    }
++
++    // Check for hexadecimal number prefix
++    if (index == 0 && c == '0' && index + 1 < len && (s.charAt(index + 1) == 'x' || s.charAt(index + 1) == 'X')) {
++      for (int i = 2; i < len; i++) {
++        char hexChar = s.charAt(i);
++        if ((hexChar < '0' || hexChar > '9') && (hexChar < 'a' || hexChar > 'f') && (hexChar < 'A' || hexChar > 'F')) {
+         return false;
+       }
+     }
+-    return len > 0;
++      return true;
+   }
+ 
++    // Check for decimal point in floating-point number
++    if (c == '.') {
++      if (hasDecimalPoint) {
++        return false; // Multiple decimal points are not allowed
++      }
++      hasDecimalPoint = true;
++      continue;
++    }
++
++    if (c < '0' || c > '9') {
++      return false;
++    }
++  }
++  
++  return true;
++}
+   static double getSimpleNumber(String s) {
+     if (isSimpleNumber(s)) {
+       try {

@@ -1,0 +1,91 @@
+--- src/java/org/apache/commons/lang/time/FastDateFormat.java	2025-12-21 15:51:51.800000000 +0800
++++ src/java/org/apache/commons/lang/time/FastDateFormat.java	2026-01-22 14:25:33.450407153 +0800
+@@ -277,34 +277,31 @@
+      *  pattern defined
+      */
+     public static synchronized FastDateFormat getDateInstance(int style, TimeZone timeZone, Locale locale) {
+-        Object key = new Integer(style);
+-        if (timeZone != null) {
+-            key = new Pair(key, timeZone);
++    // Default locale handling
++    if (locale == null) {
++        locale = Locale.getDefault();
+         }
+ 
+-        if (locale != null) {
+-            key = new Pair(key, locale);
++    // Generate key considering locale and timezone
++    Object key = new Pair(new Integer(style), locale);
++    if (timeZone != null) {
++        key = new Pair(key, timeZone);
+         }
+ 
+-
++    // Retrieve from cache or create new instance
+         FastDateFormat format = (FastDateFormat) cDateInstanceCache.get(key);
+         if (format == null) {
+-            if (locale == null) {
+-                locale = Locale.getDefault();
+-            }
+             try {
+                 SimpleDateFormat formatter = (SimpleDateFormat) DateFormat.getDateInstance(style, locale);
+                 String pattern = formatter.toPattern();
+                 format = getInstance(pattern, timeZone, locale);
+                 cDateInstanceCache.put(key, format);
+-                
+             } catch (ClassCastException ex) {
+                 throw new IllegalArgumentException("No date pattern for locale: " + locale);
+             }
+         }
+         return format;
+     }
+-
+     //-----------------------------------------------------------------------
+     /**
+      * <p>Gets a time formatter instance using the specified style in the
+@@ -455,36 +452,32 @@
+      * @throws IllegalArgumentException if the Locale has no date/time
+      *  pattern defined
+      */
+-    public static synchronized FastDateFormat getDateTimeInstance(int dateStyle, int timeStyle, TimeZone timeZone,
+-            Locale locale) {
++public static synchronized FastDateFormat getDateTimeInstance(int dateStyle, int timeStyle, TimeZone timeZone, Locale locale) {
++    // Default locale handling
++    if (locale == null) {
++        locale = Locale.getDefault();
++    }
+ 
+-        Object key = new Pair(new Integer(dateStyle), new Integer(timeStyle));
++    // Generate key considering locale and timezone
++    Object key = new Pair(new Pair(new Integer(dateStyle), new Integer(timeStyle)), locale);
+         if (timeZone != null) {
+             key = new Pair(key, timeZone);
+         }
+-        if (locale != null) {
+-            key = new Pair(key, locale);
+-        }
+ 
++    // Retrieve from cache or create new instance
+         FastDateFormat format = (FastDateFormat) cDateTimeInstanceCache.get(key);
+         if (format == null) {
+-            if (locale == null) {
+-                locale = Locale.getDefault();
+-            }
+             try {
+-                SimpleDateFormat formatter = (SimpleDateFormat) DateFormat.getDateTimeInstance(dateStyle, timeStyle,
+-                        locale);
++            SimpleDateFormat formatter = (SimpleDateFormat) DateFormat.getDateTimeInstance(dateStyle, timeStyle, locale);
+                 String pattern = formatter.toPattern();
+                 format = getInstance(pattern, timeZone, locale);
+                 cDateTimeInstanceCache.put(key, format);
+-
+             } catch (ClassCastException ex) {
+                 throw new IllegalArgumentException("No date time pattern for locale: " + locale);
+             }
+         }
+         return format;
+     }
+-
+     //-----------------------------------------------------------------------
+     /**
+      * <p>Gets the time zone display name, using a cache for performance.</p>

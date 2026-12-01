@@ -1,0 +1,37 @@
+--- src/com/google/javascript/jscomp/PrepareAst.java	2025-12-17 19:02:30.430000000 +0800
++++ src/com/google/javascript/jscomp/PrepareAst.java	2026-01-22 14:10:11.542389601 +0800
+@@ -158,24 +158,30 @@
+     private void annotateCalls(Node n) {
+       Preconditions.checkState(n.isCall());
+ 
+-      // Keep track of of the "this" context of a call.  A call without an
++  // Keep track of the "this" context of a call. A call without an
+       // explicit "this" is a free call.
+       Node first = n.getFirstChild();
+ 
+       // ignore cast nodes.
++  while (first != null && first.isCast()) {
++    Node onlyChild = first.getFirstChild();
++    if (onlyChild == null) {
++      break;
++    }
++    first = onlyChild;
++  }
+ 
+-      if (!NodeUtil.isGet(first)) {
++  if (first == null || !NodeUtil.isGet(first)) {
+         n.putBooleanProp(Node.FREE_CALL, true);
+       }
+ 
+       // Keep track of the context in which eval is called. It is important
+       // to distinguish between "(0, eval)()" and "eval()".
+-      if (first.isName() &&
++  if (first != null && first.isName() &&
+           "eval".equals(first.getString())) {
+         first.putBooleanProp(Node.DIRECT_EVAL, true);
+       }
+     }
+-
+     /**
+      * Translate dispatcher info into the property expected node.
+      */

@@ -1,0 +1,65 @@
+--- src/com/google/javascript/jscomp/ProcessCommonJSModules.java	2025-12-21 15:51:05.293000000 +0800
++++ src/com/google/javascript/jscomp/ProcessCommonJSModules.java	2026-01-22 14:25:31.110407109 +0800
+@@ -114,16 +114,22 @@
+   }
+ 
+   private String normalizeSourceName(String filename) {
+-    // The DOS command shell will normalize "/" to "\", so we have to
+-    // wrestle it back.
++  // The DOS command shell will normalize "/" to "\\", so we have to wrestle it back.
++  filename = filename.replace("\\", "/");
+ 
++  // Ensure that if the filenamePrefix exists as a prefix, it is removed properly,
++  // taking into account potential trailing slashes.
+     if (filename.indexOf(filenamePrefix) == 0) {
+-      filename = filename.substring(filenamePrefix.length());
++    int prefixLength = filenamePrefix.length();
++    if (filename.charAt(prefixLength) == '/') {
++      filename = filename.substring(prefixLength + 1);
++    } else {
++      filename = filename.substring(prefixLength);
++    }
+     }
+ 
+     return filename;
+   }
+-
+   /**
+    * Visits require, every "script" and special module.exports assignments.
+    */
+@@ -178,11 +184,9 @@
+      */
+     private void visitScript(NodeTraversal t, Node script) {
+       Preconditions.checkArgument(scriptNodeCount == 1,
+-          "ProcessCommonJSModules supports only one invocation per " +
+-          "CompilerInput / script node");
++      "ProcessCommonJSModules supports only one invocation per " + "CompilerInput / script node");
+       String moduleName = guessCJSModuleName(normalizeSourceName(script.getSourceFileName()));
+-      script.addChildToFront(IR.var(IR.name(moduleName), IR.objectlit())
+-          .copyInformationFromForTree(script));
++  script.addChildToFront(IR.var(IR.name(moduleName), IR.objectlit()).copyInformationFromForTree(script));
+       if (reportDependencies) {
+         CompilerInput ci = t.getInput();
+         ci.addProvide(moduleName);
+@@ -190,19 +194,16 @@
+         m.addAndOverrideModule(ci);
+         module = m;
+       }
+-      script.addChildToFront(IR.exprResult(
+-          IR.call(IR.getprop(IR.name("goog"), IR.string("provide")),
++  script.addChildToFront(IR.exprResult(IR.call(IR.getprop(IR.name("goog"), IR.string("provide")),
+               IR.string(moduleName))).copyInformationFromForTree(script));
+ 
+       emitOptionalModuleExportsOverride(script, moduleName);
+ 
+       // Rename vars to not conflict in global scope.
+-      NodeTraversal.traverse(compiler, script, new SuffixVarsCallback(
+-          moduleName));
++  NodeTraversal.traverse(compiler, script, new SuffixVarsCallback(moduleName));
+ 
+       compiler.reportCodeChange();
+     }
+-
+     /**
+      * Emit <code>if (moduleName.module$exports) {
+      *    moduleName = moduleName.module$export;

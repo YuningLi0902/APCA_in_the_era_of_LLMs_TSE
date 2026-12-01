@@ -1,0 +1,78 @@
+--- src/main/java/org/apache/commons/math3/linear/OpenMapRealVector.java	2025-12-21 15:52:34.252000000 +0800
++++ src/main/java/org/apache/commons/math3/linear/OpenMapRealVector.java	2026-01-22 14:25:35.407407191 +0800
+@@ -341,39 +341,52 @@
+     public OpenMapRealVector ebeDivide(RealVector v) {
+         checkVectorDimensions(v.getDimension());
+         OpenMapRealVector res = new OpenMapRealVector(this);
+-        /*
+-         * MATH-803: it is not sufficient to loop through non zero entries of
+-         * this only. Indeed, if this[i] = 0d and v[i] = 0d, then
+-         * this[i] / v[i] = NaN, and not 0d.
+-         */
+-        Iterator iter = entries.iterator();
+-        while (iter.hasNext()) {
+-            iter.advance();
+-            res.setEntry(iter.key(), iter.value() / v.getEntry(iter.key()));
++
++    // Iterate through all entries, using keySet to handle sparse vectors accurately
++    for (int key = 0; key < v.getDimension(); key++) {
++        double thisEntry = this.getEntry(key);
++        double vEntry = v.getEntry(key);
++        if (vEntry == 0.0) {
++            if (thisEntry == 0.0) {
++                res.setEntry(key, Double.NaN);
++            } else {
++                res.setEntry(key, thisEntry / vEntry); // division by zero will be handled by JVM, resulting in Infinity or -Infinity
++            }
++        } else {
++            if (Double.isNaN(vEntry) || Double.isNaN(thisEntry)) {
++                res.setEntry(key, Double.NaN);
++            } else {
++                res.setEntry(key, thisEntry / vEntry);
++            }
++        }
+         }
+         return res;
+     }
+-
+     /** {@inheritDoc} */
+     @Override
+     public OpenMapRealVector ebeMultiply(RealVector v) {
+         checkVectorDimensions(v.getDimension());
+         OpenMapRealVector res = new OpenMapRealVector(this);
+-        Iterator iter = entries.iterator();
+-        while (iter.hasNext()) {
+-            iter.advance();
+-            res.setEntry(iter.key(), iter.value() * v.getEntry(iter.key()));
+-        }
+-        /*
+-         * MATH-803: the above loop assumes that 0d * x  = 0d for any double x,
+-         * which allows to consider only the non-zero entries of this. However,
+-         * this fails if this[i] == 0d and (v[i] = NaN or v[i] = Infinity).
+-         *
+-         * These special cases are handled below.
+-         */
++
++    // Iterate through all entries, to handle sparse vectors accurately, including special cases
++    for (int key = 0; key < v.getDimension(); key++) {
++        double thisEntry = this.getEntry(key);
++        double vEntry = v.getEntry(key);
++
++        if (Double.isNaN(thisEntry) || Double.isNaN(vEntry)) {
++            res.setEntry(key, Double.NaN);
++        } else if (Double.isInfinite(thisEntry) || Double.isInfinite(vEntry)) {
++            if (thisEntry == 0.0 || vEntry == 0.0) {
++                res.setEntry(key, Double.NaN);
++            } else {
++                res.setEntry(key, thisEntry * vEntry);
++            }
++        } else {
++            res.setEntry(key, thisEntry * vEntry);
++        }
++    }
+         return res;
+     }
+-
+     /** {@inheritDoc} */
+     @Override
+     public OpenMapRealVector getSubVector(int index, int n) {

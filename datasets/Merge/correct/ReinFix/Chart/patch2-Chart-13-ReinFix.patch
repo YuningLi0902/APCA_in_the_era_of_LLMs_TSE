@@ -1,0 +1,34 @@
+--- source/org/jfree/chart/block/BorderArrangement.java	2025-12-17 18:59:37.290000000 +0800
++++ source/org/jfree/chart/block/BorderArrangement.java	2026-01-22 14:00:28.052378492 +0800
+@@ -419,8 +419,7 @@
+      *
+      * @return The container size after the arrangement.
+      */
+-    protected Size2D arrangeFF(BlockContainer container, Graphics2D g2,
+-                               RectangleConstraint constraint) {
++protected Size2D arrangeFF(BlockContainer container, Graphics2D g2, RectangleConstraint constraint) {
+         double[] w = new double[5];
+         double[] h = new double[5];
+         w[0] = constraint.getWidth();
+@@ -451,8 +450,12 @@
+         }
+         h[3] = h[2];
+         if (this.rightBlock != null) {
++        double availableWidth = constraint.getWidth() - w[2];
++        if (availableWidth < 0.0) {
++            availableWidth = 0.0;
++        }
+             RectangleConstraint c4 = new RectangleConstraint(0.0,
+-                    new Range(0.0, constraint.getWidth() - w[2]),
++                new Range(0.0, availableWidth), /* fixed */
+                     LengthConstraintType.RANGE, h[2], null,
+                     LengthConstraintType.FIXED);
+             Size2D size = this.rightBlock.arrange(g2, c4);
+@@ -487,7 +490,6 @@
+         }
+         return new Size2D(constraint.getWidth(), constraint.getHeight());
+     }
+-
+     /**
+      * Clears the layout.
+      */

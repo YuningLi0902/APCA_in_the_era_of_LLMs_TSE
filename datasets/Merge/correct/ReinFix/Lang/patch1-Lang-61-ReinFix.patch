@@ -1,0 +1,22 @@
+--- src/java/org/apache/commons/lang/text/StrBuilder.java	2025-12-17 19:09:40.540000000 +0800
++++ src/java/org/apache/commons/lang/text/StrBuilder.java	2026-01-22 14:00:33.470378595 +0800
+@@ -1773,9 +1773,9 @@
+             return -1;
+         }
+         char[] thisBuf = buffer;
+-        int len = thisBuf.length - strLen;
++    int len = size - strLen; // Corrected to use 'size' instead of 'thisBuf.length'
+         outer:
+-        for (int i = startIndex; i < len; i++) {
++    for (int i = startIndex; i <= len; i++) {  // Use '<=' to include the last valid position.
+             for (int j = 0; j < strLen; j++) {
+                 if (str.charAt(j) != thisBuf[i + j]) {
+                     continue outer;
+@@ -1785,7 +1785,6 @@
+         }
+         return -1;
+     }
+-
+     /**
+      * Searches the string builder using the matcher to find the first match.
+      * <p>

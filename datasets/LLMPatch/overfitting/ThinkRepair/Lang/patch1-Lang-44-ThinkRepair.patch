@@ -1,0 +1,127 @@
+--- src/java/org/apache/commons/lang/NumberUtils.java	2025-12-17 19:08:41.133000000 +0800
++++ src/java/org/apache/commons/lang/NumberUtils.java	2026-01-22 14:10:15.547389677 +0800
+@@ -143,8 +143,8 @@
+             throw new NumberFormatException("\"\" is not a valid number.");
+         }
+         if (val.startsWith("--")) {
+-            // this is protection for poorness in java.lang.BigDecimal.
+-            // it accepts this as a legal value, but it does not appear 
++        // This is protection for poorness in java.lang.BigDecimal.
++        // It accepts this as a legal value, but it does not appear 
+             // to be in specification of class. OS X Java parses it to 
+             // a wrong value.
+             return null;
+@@ -156,11 +156,21 @@
+         String mant;
+         String dec;
+         String exp;
++
+         int decPos = val.indexOf('.');
+-        int expPos = val.indexOf('e') + val.indexOf('E') + 1;
++    // Fix: Use proper way to find exponent position
++    int expPosE = val.indexOf('e');
++    int expPosBigE = val.indexOf('E');
++    int expPos;
++    if (expPosE == -1) {
++        expPos = expPosBigE;
++    } else if (expPosBigE == -1) {
++        expPos = expPosE;
++    } else {
++        expPos = Math.min(expPosE, expPosBigE);
++    }
+ 
+         if (decPos > -1) {
+-
+             if (expPos > -1) {
+                 if (expPos < decPos) {
+                     throw new NumberFormatException(val + " is not a valid number.");
+@@ -192,35 +202,34 @@
+                 case 'L' :
+                     if (dec == null
+                         && exp == null
+-                        && (numeric.charAt(0) == '-' && isDigits(numeric.substring(1)) || isDigits(numeric))) {
++                    && ((numeric.length() > 0 && numeric.charAt(0) == '-' && isDigits(numeric.substring(1))) 
++                        || isDigits(numeric))) {
+                         try {
+                             return createLong(numeric);
+                         } catch (NumberFormatException nfe) {
+                             //Too big for a long
+                         }
+                         return createBigInteger(numeric);
+-
+                     }
+                     throw new NumberFormatException(val + " is not a valid number.");
+                 case 'f' :
+                 case 'F' :
+                     try {
+-                        Float f = NumberUtils.createFloat(numeric);
++                    Float f = createFloat(numeric);
+                         if (!(f.isInfinite() || (f.floatValue() == 0.0F && !allZeros))) {
+                             //If it's too big for a float or the float value = 0 and the string
+                             //has non-zeros in it, then float does not have the precision we want
+                             return f;
+                         }
+-
+                     } catch (NumberFormatException e) {
+                         // ignore the bad number
+                     }
+-                    //Fall through
++                // fall through
+                 case 'd' :
+                 case 'D' :
+                     try {
+-                        Double d = NumberUtils.createDouble(numeric);
+-                        if (!(d.isInfinite() || (d.floatValue() == 0.0D && !allZeros))) {
++                    Double d = createDouble(numeric);
++                    if (!(d.isInfinite() || (d.doubleValue() == 0.0D && !allZeros))) {
+                             return d;
+                         }
+                     } catch (NumberFormatException nfe) {
+@@ -231,21 +240,17 @@
+                     } catch (NumberFormatException e) {
+                         // empty catch
+                     }
+-                    //Fall through
++                // fall through
+                 default :
+                     throw new NumberFormatException(val + " is not a valid number.");
+-
+             }
+         } else {
+-            //User doesn't have a preference on the return type, so let's start
+-            //small and go from there...
+             if (expPos > -1 && expPos < val.length() - 1) {
+                 exp = val.substring(expPos + 1, val.length());
+             } else {
+                 exp = null;
+             }
+             if (dec == null && exp == null) {
+-                //Must be an int,long,bigint
+                 try {
+                     return createInteger(val);
+                 } catch (NumberFormatException nfe) {
+@@ -257,9 +262,7 @@
+                     // empty catch
+                 }
+                 return createBigInteger(val);
+-
+             } else {
+-                //Must be a float,double,BigDec
+                 boolean allZeros = isAllZeros(mant) && isAllZeros(exp);
+                 try {
+                     Float f = createFloat(val);
+@@ -277,14 +280,10 @@
+                 } catch (NumberFormatException nfe) {
+                     // empty catch
+                 }
+-
+                 return createBigDecimal(val);
+-
+             }
+-
+         }
+     }
+-
+     /**
+      * <p>Utility method for {@link #createNumber(java.lang.String)}.</p>
+      *

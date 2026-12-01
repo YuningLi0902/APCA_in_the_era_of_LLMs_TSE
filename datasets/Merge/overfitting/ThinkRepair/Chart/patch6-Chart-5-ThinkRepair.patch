@@ -1,0 +1,49 @@
+--- source/org/jfree/data/xy/XYSeries.java	2025-12-17 19:00:23.290000000 +0800
++++ source/org/jfree/data/xy/XYSeries.java	2026-01-22 14:10:10.188389575 +0800
+@@ -541,11 +541,10 @@
+         if (x == null) {
+             throw new IllegalArgumentException("Null 'x' argument.");
+         }
+-
+-        // if we get to here, we know that duplicate X values are not permitted
+         XYDataItem overwritten = null;
+         int index = indexOf(x);
+         if (index >= 0 && !this.allowDuplicateXValues) {
++        // update existing item
+             XYDataItem existing = (XYDataItem) this.data.get(index);
+             try {
+                 overwritten = (XYDataItem) existing.clone();
+@@ -556,17 +555,18 @@
+             existing.setY(y);
+         }
+         else {
+-            // if the series is sorted, the negative index is a result from
+-            // Collections.binarySearch() and tells us where to insert the
+-            // new item...otherwise it will be just -1 and we should just
+-            // append the value to the list...
++        // add new item
++        XYDataItem item = new XYDataItem(x, y);
+             if (this.autoSort) {
+-                this.data.add(-index - 1, new XYDataItem(x, y));
++            // indexOf returns:
++            // >= 0: existing index (shouldn't be here if duplicates disallowed and existing found)
++            // < 0: (-insertion point - 1)
++            int insertIndex = (index < 0) ? (-index - 1) : data.size();
++            this.data.add(insertIndex, item);
+             }
+             else {
+-                this.data.add(new XYDataItem(x, y));
++            this.data.add(item);
+             }
+-            // check if this addition will exceed the maximum item count...
+             if (getItemCount() > this.maximumItemCount) {
+                 this.data.remove(0);
+             }
+@@ -574,7 +574,6 @@
+         fireSeriesChanged();
+         return overwritten;
+     }
+-
+     /**
+      * Returns the index of the item with the specified x-value, or a negative
+      * index if the series does not contain an item with that x-value.  Be

@@ -1,0 +1,57 @@
+--- src/main/java/org/apache/commons/lang3/text/translate/NumericEntityUnescaper.java	2025-12-17 19:07:49.941000000 +0800
++++ src/main/java/org/apache/commons/lang3/text/translate/NumericEntityUnescaper.java	2026-01-22 14:10:14.510389657 +0800
+@@ -34,21 +34,31 @@
+     @Override
+     public int translate(CharSequence input, int index, Writer out) throws IOException {
+         // TODO: Protect from ArrayIndexOutOfBounds
+-        if(input.charAt(index) == '&' && input.charAt(index + 1) == '#') {
++    if (input.charAt(index) == '&' && index + 1 < input.length() && input.charAt(index + 1) == '#') {
+             int start = index + 2;
++        if (start >= input.length()) {
++            return 0; // no valid entity
++        }
+             boolean isHex = false;
+ 
+             char firstChar = input.charAt(start);
+             if(firstChar == 'x' || firstChar == 'X') {
+                 start++;
+                 isHex = true;
++            if (start >= input.length()) {
++                return 0; // no valid entity
++            }
+             }
+ 
+             int end = start;
+-            while(input.charAt(end) != ';') {
++        while (end < input.length() && input.charAt(end) != ';') {
+                 end++;
+             }
+ 
++        if (end == input.length()) {
++            return 0; // no terminating semicolon
++        }
++
+             int entityValue;
+             try {
+                 if(isHex) {
+@@ -60,9 +70,18 @@
+                 return 0;
+             }
+ 
++        // Write the character represented by the entity value
++        if (Character.isBmpCodePoint(entityValue)) {
+                 out.write(entityValue);
+-            return 2 + (end - start) + (isHex ? 1 : 0) + 1;
+-        }
++        } else if (Character.isValidCodePoint(entityValue)) {
++            // surrogate pair
++            char[] surrogatePair = Character.toChars(entityValue);
++            out.write(surrogatePair);
++        } else {
++            // invalid code point, ignore
+         return 0;
+     }
++        return (end - index) + 1; // length of entity including starting '&' and ending ';'
+ }
++    return 0;
++}}

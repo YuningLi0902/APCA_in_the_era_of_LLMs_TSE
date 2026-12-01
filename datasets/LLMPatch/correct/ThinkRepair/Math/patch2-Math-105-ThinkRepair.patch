@@ -1,0 +1,17 @@
+--- src/java/org/apache/commons/math/stat/regression/SimpleRegression.java	2025-12-17 19:10:10.163000000 +0800
++++ src/java/org/apache/commons/math/stat/regression/SimpleRegression.java	2026-01-22 14:10:16.477389695 +0800
+@@ -261,9 +261,12 @@
+      * @return sum of squared errors associated with the regression model
+      */
+     public double getSumSquaredErrors() {
+-        return sumYY - sumXY * sumXY / sumXX;
++    double sse = sumYY - (sumXY * sumXY) / sumXX;
++    if (Double.isNaN(sse)) {
++        return Double.NaN;
++    }
++    return sse >= 0 ? sse : 0.0;
+     }
+-
+     /**
+      * Returns the sum of squared deviations of the y values about their mean.
+      * <p>

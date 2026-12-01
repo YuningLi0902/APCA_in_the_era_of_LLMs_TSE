@@ -1,0 +1,57 @@
+--- src/java/org/apache/commons/lang/math/NumberUtils.java	2025-12-17 19:09:27.817000000 +0800
++++ src/java/org/apache/commons/lang/math/NumberUtils.java	2026-01-22 14:10:16.028389686 +0800
+@@ -416,7 +416,10 @@
+         String dec;
+         String exp;
+         int decPos = str.indexOf('.');
+-        int expPos = str.indexOf('e') + str.indexOf('E') + 1;
++    int expPos = str.indexOf('e');
++    if(expPos == -1) {
++        expPos = str.indexOf('E');
++    }
+ 
+         if (decPos > -1) {
+ 
+@@ -449,17 +452,23 @@
+             switch (lastChar) {
+                 case 'l' :
+                 case 'L' :
++                // Fix here: check all digits of numeric (remove first char only if it's a minus sign)
++                String digitsToCheck;
++                if (numeric.startsWith("-")) {
++                    digitsToCheck = numeric.substring(1);
++                } else {
++                    digitsToCheck = numeric;
++                }
+                     if (dec == null
+                         && exp == null
+-                        && isDigits(numeric.substring(1))
+-                        && (numeric.charAt(0) == '-' || Character.isDigit(numeric.charAt(0)))) {
++                    && isDigits(digitsToCheck)
++                    && (numeric.startsWith("-") || Character.isDigit(numeric.charAt(0)))) {
+                         try {
+                             return createLong(numeric);
+                         } catch (NumberFormatException nfe) {
+                             //Too big for a long
+                         }
+                         return createBigInteger(numeric);
+-
+                     }
+                     throw new NumberFormatException(str + " is not a valid number.");
+                 case 'f' :
+@@ -471,7 +480,6 @@
+                             //has non-zeros in it, then float does not have the precision we want
+                             return f;
+                         }
+-
+                     } catch (NumberFormatException nfe) {
+                         // ignore the bad number
+                     }
+@@ -543,7 +551,6 @@
+             }
+         }
+     }
+-
+     /**
+      * <p>Utility method for {@link #createNumber(java.lang.String)}.</p>
+      *

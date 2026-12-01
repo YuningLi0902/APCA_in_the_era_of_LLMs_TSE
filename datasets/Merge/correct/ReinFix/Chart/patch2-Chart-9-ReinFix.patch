@@ -1,0 +1,21 @@
+--- source/org/jfree/data/time/TimeSeries.java	2025-12-17 19:00:44.464000000 +0800
++++ source/org/jfree/data/time/TimeSeries.java	2026-01-22 14:00:29.279378515 +0800
+@@ -941,7 +941,7 @@
+             endIndex = -(endIndex + 1); // this is first item AFTER end period
+             endIndex = endIndex - 1;    // so this is last item BEFORE end
+         }
+-        if (endIndex < 0) {
++    if (endIndex < 0 || endIndex < startIndex) { /* bug fixed here */
+             emptyRange = true;
+         }
+         if (emptyRange) {
+@@ -952,9 +952,7 @@
+         else {
+             return createCopy(startIndex, endIndex);
+         }
+-
+     }
+-
+     /**
+      * Tests the series for equality with an arbitrary object.
+      *

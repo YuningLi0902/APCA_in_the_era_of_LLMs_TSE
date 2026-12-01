@@ -1,0 +1,67 @@
+--- src/main/java/org/apache/commons/math3/linear/OpenMapRealVector.java	2025-12-21 15:52:34.252000000 +0800
++++ src/main/java/org/apache/commons/math3/linear/OpenMapRealVector.java	2026-01-22 14:25:35.326407189 +0800
+@@ -341,39 +341,41 @@
+     public OpenMapRealVector ebeDivide(RealVector v) {
+         checkVectorDimensions(v.getDimension());
+         OpenMapRealVector res = new OpenMapRealVector(this);
+-        /*
+-         * MATH-803: it is not sufficient to loop through non zero entries of
+-         * this only. Indeed, if this[i] = 0d and v[i] = 0d, then
+-         * this[i] / v[i] = NaN, and not 0d.
+-         */
+-        Iterator iter = entries.iterator();
+-        while (iter.hasNext()) {
+-            iter.advance();
+-            res.setEntry(iter.key(), iter.value() / v.getEntry(iter.key()));
++
++    for (int i = 0; i < this.getDimension(); i++) {
++        double thisEntry = this.getEntry(i);
++        double vEntry = v.getEntry(i);
++        if (thisEntry == 0d && vEntry == 0d) {
++            // Handle 0 / 0
++            res.setEntry(i, Double.NaN);
++        } else {
++            res.setEntry(i, thisEntry / vEntry);
++        }
+         }
+         return res;
+     }
+-
+     /** {@inheritDoc} */
+     @Override
+     public OpenMapRealVector ebeMultiply(RealVector v) {
+         checkVectorDimensions(v.getDimension());
+         OpenMapRealVector res = new OpenMapRealVector(this);
+-        Iterator iter = entries.iterator();
+-        while (iter.hasNext()) {
+-            iter.advance();
+-            res.setEntry(iter.key(), iter.value() * v.getEntry(iter.key()));
+-        }
+-        /*
+-         * MATH-803: the above loop assumes that 0d * x  = 0d for any double x,
+-         * which allows to consider only the non-zero entries of this. However,
+-         * this fails if this[i] == 0d and (v[i] = NaN or v[i] = Infinity).
+-         *
+-         * These special cases are handled below.
+-         */
++
++    for (int i = 0; i < this.getDimension(); i++) {
++        double thisEntry = this.getEntry(i);
++        double vEntry = v.getEntry(i);
++        if (thisEntry == 0d) {
++            if (Double.isNaN(vEntry) || Double.isInfinite(vEntry)) {
++                // Handle 0 * NaN or 0 * Infinity
++                res.setEntry(i, Double.NaN);
++            } else {
++                res.setEntry(i, 0d);
++            }
++        } else {
++            res.setEntry(i, thisEntry * vEntry);
++        }
++    }
+         return res;
+     }
+-
+     /** {@inheritDoc} */
+     @Override
+     public OpenMapRealVector getSubVector(int index, int n) {

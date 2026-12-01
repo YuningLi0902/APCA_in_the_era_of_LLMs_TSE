@@ -1,0 +1,23 @@
+--- src/java/org/apache/commons/lang/WordUtils.java	2025-12-17 19:08:45.445000000 +0800
++++ src/java/org/apache/commons/lang/WordUtils.java	2026-01-22 14:10:15.589389678 +0800
+@@ -612,9 +612,11 @@
+         }
+ 
+         // if the lower value is greater than the length of the string,
+-        // set to the length of the string
+-        // if the upper value is -1 (i.e. no limit) or is greater
+-        // than the length of the string, set to the length of the string
++    // set lower to the length of the string
++    if (lower > str.length()) {
++        lower = str.length();
++    }
++    // if the upper value is -1 (i.e. no limit) or is greater than the length of the string, set to the length of the string
+         if (upper == -1 || upper > str.length()) {
+             upper = str.length();
+         }
+@@ -640,5 +642,4 @@
+         }
+         return result.toString();
+     }
+-
+ }

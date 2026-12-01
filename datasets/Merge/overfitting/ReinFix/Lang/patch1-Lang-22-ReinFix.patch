@@ -1,0 +1,42 @@
+--- src/main/java/org/apache/commons/lang3/math/Fraction.java	2025-12-17 19:07:33.053000000 +0800
++++ src/main/java/org/apache/commons/lang3/math/Fraction.java	2026-01-22 14:00:31.993378567 +0800
+@@ -580,20 +580,20 @@
+      */
+     private static int greatestCommonDivisor(int u, int v) {
+         // From Commons Math:
+-        //if either operand is abs 1, return 1:
+-        if (Math.abs(u) <= 1 || Math.abs(v) <= 1) {
+-            return 1;
+-        }
+-        // keep u and v negative, as negative integers range down to
+-        // -2^31, while positive numbers can only be as large as 2^31-1
+-        // (i.e. we can't necessarily negate a negative number without
+-        // overflow)
+-        if (u>0) { u=-u; } // make u negative
+-        if (v>0) { v=-v; } // make v negative
++    // If either operand is 0, return the other value:
++    if (u == 0) return Math.abs(v);
++    if (v == 0) return Math.abs(u);
++
++    // Ensure both u and v are negative to avoid overflow issues
++    if (u > 0) u = -u;
++    if (v > 0) v = -v;
++
+         // B1. [Find power of 2]
+         int k=0;
+         while ((u&1)==0 && (v&1)==0 && k<31) { // while u and v are both even...
+-            u/=2; v/=2; k++; // cast out twos.
++        u /= 2;
++        v /= 2;
++        k++; // cast out twos.
+         }
+         if (k==31) {
+             throw new ArithmeticException("overflow: gcd is 2^31");
+@@ -622,7 +622,6 @@
+         } while (t!=0);
+         return -u*(1<<k); // gcd is u*2^k
+     }
+-
+     // Arithmetic
+     //-------------------------------------------------------------------
+ 

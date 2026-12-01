@@ -1,0 +1,52 @@
+--- src/java/org/apache/commons/lang/time/DurationFormatUtils.java	2025-12-21 15:52:04.357000000 +0800
++++ src/java/org/apache/commons/lang/time/DurationFormatUtils.java	2026-01-22 14:25:34.706407177 +0800
+@@ -259,8 +259,7 @@
+      * @param timezone the millis are defined in
+      * @return the time as a String
+      */
+-    public static String formatPeriod(long startMillis, long endMillis, String format, boolean padWithZeros, 
+-            TimeZone timezone) {
++public static String formatPeriod(long startMillis, long endMillis, String format, boolean padWithZeros, TimeZone timezone) {
+ 
+         long millis = endMillis - startMillis;
+         if (millis < 28 * DateUtils.MILLIS_PER_DAY) {
+@@ -303,12 +302,8 @@
+             days -= 1;
+         }
+         while (days < 0) {
+-            days += 31;
+-//days += 31; // TODO: Need tests to show this is bad and the new code is good.
+-// HEN: It's a tricky subject. Jan 15th to March 10th. If I count days-first it is 
+-// 1 month and 26 days, but if I count month-first then it is 1 month and 23 days.
+-// Also it's contextual - if asked for no M in the format then I should probably 
+-// be doing no calculating here.
++        start.add(Calendar.MONTH, 1);
++        days += start.getActualMaximum(Calendar.DAY_OF_MONTH);
+             months -= 1;
+         }
+         while (months < 0) {
+@@ -324,7 +319,7 @@
+         years -= reduceAndCorrect(start, end, Calendar.YEAR, years);
+ 
+         // This next block of code adds in values that 
+-        // aren't requested. This allows the user to ask for the 
++    // aren’t requested. This allows the user to ask for the 
+         // number of months and get the real count and not just 0->11.
+         if (!Token.containsTokenWithValue(tokens, y)) {
+             if (Token.containsTokenWithValue(tokens, M)) {
+@@ -359,7 +354,6 @@
+ 
+         return format(tokens, years, months, days, hours, minutes, seconds, milliseconds, padWithZeros);
+     }
+-
+     //-----------------------------------------------------------------------
+     /**
+      * <p>The internal method to do the formatting.</p>
+@@ -441,7 +435,6 @@
+             return 0;
+         }
+     }
+-
+     static final Object y = "y";
+     static final Object M = "M";
+     static final Object d = "d";

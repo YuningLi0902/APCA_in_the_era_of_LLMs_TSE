@@ -1,0 +1,14 @@
+--- src/com/google/javascript/jscomp/CodeGenerator.java	2025-12-17 19:02:26.845000000 +0800
++++ src/com/google/javascript/jscomp/CodeGenerator.java	2026-01-22 14:10:11.436389599 +0800
+@@ -788,9 +788,9 @@
+         return false;
+       }
+     }
+-    return len > 0 && s.charAt(0) != '0';
++  // Number is simple if length is greater than 0 and either single '0' or no leading zero
++  return len > 0 && (len == 1 || s.charAt(0) != '0');
+   }
+-
+   static double getSimpleNumber(String s) {
+     if (isSimpleNumber(s)) {
+       try {

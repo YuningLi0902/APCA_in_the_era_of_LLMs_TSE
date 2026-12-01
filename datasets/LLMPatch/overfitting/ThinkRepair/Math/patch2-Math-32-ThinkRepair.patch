@@ -1,0 +1,59 @@
+--- src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java	2025-12-17 19:11:39.379000000 +0800
++++ src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java	2026-01-22 14:10:17.575389716 +0800
+@@ -133,7 +133,8 @@
+ 
+         if (v.length == 0) {
+             final BSPTree<Euclidean2D> tree = getTree(false);
+-            if ((Boolean) tree.getAttribute()) {
++        Object attribute = tree.getAttribute();
++        if (attribute instanceof Boolean && ((Boolean) attribute)) {
+                 // the instance covers the whole space
+                 setSize(Double.POSITIVE_INFINITY);
+                 setBarycenter(Vector2D.NaN);
+@@ -141,8 +142,8 @@
+                 setSize(0);
+                 setBarycenter(new Vector2D(0, 0));
+             }
+-        } else if (v[0][0] == null) {
+-            // there is at least one open-loop: the polygon is infinite
++    } else if (v[0].length == 0 || v[0][0] == null) {
++        // there is at least one open-loop or empty loop: the polygon is infinite
+             setSize(Double.POSITIVE_INFINITY);
+             setBarycenter(Vector2D.NaN);
+         } else {
+@@ -153,6 +154,12 @@
+             double sumY = 0;
+ 
+             for (Vector2D[] loop : v) {
++            if (loop.length == 0) {
++                // empty loop treated as open-loop (infinite polygon)
++                setSize(Double.POSITIVE_INFINITY);
++                setBarycenter(Vector2D.NaN);
++                return;
++            }
+                 double x1 = loop[loop.length - 1].getX();
+                 double y1 = loop[loop.length - 1].getY();
+                 for (final Vector2D point : loop) {
+@@ -168,9 +175,13 @@
+             }
+ 
+             if (sum < 0) {
+-                // the polygon as a finite outside surrounded by an infinite inside
++            // the polygon has a finite outside surrounded by an infinite inside
+                 setSize(Double.POSITIVE_INFINITY);
+                 setBarycenter(Vector2D.NaN);
++        } else if (sum == 0) {
++            // zero area, treat as infinite polygon or empty shape
++            setSize(0);
++            setBarycenter(new Vector2D(0, 0));
+             } else {
+                 setSize(sum / 2);
+                 setBarycenter(new Vector2D(sumX / (3 * sum), sumY / (3 * sum)));
+@@ -179,7 +190,6 @@
+         }
+ 
+     }
+-
+     /** Get the vertices of the polygon.
+      * <p>The polygon boundary can be represented as an array of loops,
+      * each loop being itself an array of vertices.</p>

@@ -1,0 +1,52 @@
+--- src/main/java/org/apache/commons/math/fraction/BigFraction.java	2025-12-21 15:52:43.215000000 +0800
++++ src/main/java/org/apache/commons/math/fraction/BigFraction.java	2026-01-22 14:25:35.677407196 +0800
+@@ -682,12 +682,20 @@
+      */
+     @Override
+     public double doubleValue() {
+-        double result = numerator.doubleValue() / denominator.doubleValue();
+-            // Numerator and/or denominator must be out of range:
+-            // Calculate how far to shift them to put them in range.
+-        return result;
++    // Check if numerator or denominator are zero to avoid division by zero
++    if (numerator.equals(BigInteger.ZERO)) {
++        return 0.0;
+     }
+ 
++    int shift = Math.max(numerator.bitLength(), denominator.bitLength()) - Double.MAX_EXPONENT;
++    if (shift > 0) {
++        BigInteger scaledNumerator = numerator.shiftRight(shift);
++        BigInteger scaledDenominator = denominator.shiftRight(shift);
++        return scaledNumerator.doubleValue() / scaledDenominator.doubleValue();
++    } else {
++        return numerator.doubleValue() / denominator.doubleValue();
++    }
++}
+     /**
+      * <p>
+      * Test for the equality of two fractions. If the lowest term numerator and
+@@ -729,12 +737,20 @@
+      */
+     @Override
+     public float floatValue() {
+-        float result = numerator.floatValue() / denominator.floatValue();
+-            // Numerator and/or denominator must be out of range:
+-            // Calculate how far to shift them to put them in range.
+-        return result;
++    // Check if numerator or denominator are zero to avoid division by zero
++    if (numerator.equals(BigInteger.ZERO)) {
++        return 0.0f;
+     }
+ 
++    int shift = Math.max(numerator.bitLength(), denominator.bitLength()) - Float.MAX_EXPONENT;
++    if (shift > 0) {
++        BigInteger scaledNumerator = numerator.shiftRight(shift);
++        BigInteger scaledDenominator = denominator.shiftRight(shift);
++        return scaledNumerator.floatValue() / scaledDenominator.floatValue();
++    } else {
++        return numerator.floatValue() / denominator.floatValue();
++    }
++}
+     /**
+      * <p>
+      * Access the denominator as a <code>BigInteger</code>.

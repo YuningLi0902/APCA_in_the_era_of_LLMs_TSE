@@ -1,0 +1,33 @@
+--- source/org/jfree/chart/plot/CategoryPlot.java	2025-12-21 15:49:13.036000000 +0800
++++ source/org/jfree/chart/plot/CategoryPlot.java	2026-01-22 14:25:28.278407055 +0800
+@@ -695,9 +695,11 @@
+      * @since 1.0.3
+      */
+     public int getDomainAxisIndex(CategoryAxis axis) {
++    if (axis == null) {
++        throw new IllegalArgumentException("Null 'axis' argument.");
++    }
+         return this.domainAxes.indexOf(axis);
+     }
+-    
+     /**
+      * Returns the domain axis location for the primary domain axis.
+      *
+@@ -970,6 +972,9 @@
+      * @since 1.0.7
+      */
+     public int getRangeAxisIndex(ValueAxis axis) {
++    if (axis == null) {
++        throw new IllegalArgumentException("Null 'axis' argument.");
++    }
+         int result = this.rangeAxes.indexOf(axis);
+         if (result < 0) { // try the parent plot
+             Plot parent = getParent();
+@@ -980,7 +985,6 @@
+         }
+         return result;
+     }
+-    
+     /**
+      * Returns the range axis location.
+      *

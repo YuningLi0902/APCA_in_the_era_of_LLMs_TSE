@@ -1,0 +1,25 @@
+--- src/java/org/apache/commons/lang/Entities.java	2025-12-17 19:08:32.719000000 +0800
++++ src/java/org/apache/commons/lang/Entities.java	2026-01-22 14:00:32.659378579 +0800
+@@ -826,6 +826,13 @@
+         int len = str.length();
+         for (int i = 0; i < len; i++) {
+             char c = str.charAt(i);
++        if (Character.isHighSurrogate(c) && i + 1 < len && Character.isLowSurrogate(str.charAt(i + 1))) {
++            int codePoint = Character.toCodePoint(c, str.charAt(i + 1));
++            writer.write("&#");
++            writer.write(Integer.toString(codePoint, 10));
++            writer.write(';');
++            i++; // Skip the low surrogate character
++        } else {
+             String entityName = this.entityName(c);
+             if (entityName == null) {
+                 if (c > 0x7F) {
+@@ -842,7 +849,7 @@
+             }
+         }
+     }
+-
++}
+     /**
+      * <p>
+      * Unescapes the entities in a <code>String</code>.

@@ -1,0 +1,22 @@
+--- src/java/org/apache/commons/math/distribution/FDistributionImpl.java	2025-12-17 19:15:04.672000000 +0800
++++ src/java/org/apache/commons/math/distribution/FDistributionImpl.java	2026-01-22 14:00:35.353378631 +0800
+@@ -141,13 +141,15 @@
+      * @return initial domain value
+      */
+     protected double getInitialDomain(double p) {
+-        double ret;
++    double ret; /* bug is here */
+         double d = getDenominatorDegreesOfFreedom();
+-            // use mean
++    if (d <= 2.0) { // use mean with a bound check
++        ret = 1.0; // or another safe value ensuring valid domain
++    } else {
+             ret = d / (d - 2.0);
+-        return ret;
+     }
+-    
++    return ret; /* bug is here */
++}    
+     /**
+      * Modify the numerator degrees of freedom.
+      * @param degreesOfFreedom the new numerator degrees of freedom.

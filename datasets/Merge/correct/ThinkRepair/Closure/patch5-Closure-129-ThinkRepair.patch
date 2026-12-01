@@ -1,0 +1,28 @@
+--- src/com/google/javascript/jscomp/PrepareAst.java	2025-12-17 19:02:30.430000000 +0800
++++ src/com/google/javascript/jscomp/PrepareAst.java	2026-01-22 14:10:11.601389602 +0800
+@@ -163,19 +163,22 @@
+       Node first = n.getFirstChild();
+ 
+       // ignore cast nodes.
++  // Fixed line: skip over any cast nodes to get to the actual "first" node
++  while (first != null && first.isCast()) {
++    first = first.getFirstChild();
++  }
+ 
+-      if (!NodeUtil.isGet(first)) {
++  if (first != null && !NodeUtil.isGet(first)) {
+         n.putBooleanProp(Node.FREE_CALL, true);
+       }
+ 
+       // Keep track of the context in which eval is called. It is important
+       // to distinguish between "(0, eval)()" and "eval()".
+-      if (first.isName() &&
++  if (first != null && first.isName() &&
+           "eval".equals(first.getString())) {
+         first.putBooleanProp(Node.DIRECT_EVAL, true);
+       }
+     }
+-
+     /**
+      * Translate dispatcher info into the property expected node.
+      */

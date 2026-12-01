@@ -1,0 +1,23 @@
+--- src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java	2025-12-17 19:14:07.034000000 +0800
++++ src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java	2026-01-22 14:00:34.773378620 +0800
+@@ -180,18 +180,15 @@
+      */
+     public T[] sample(int sampleSize) throws NotStrictlyPositiveException {
+         if (sampleSize <= 0) {
+-            throw new NotStrictlyPositiveException(LocalizedFormats.NUMBER_OF_SAMPLES,
+-                    sampleSize);
++        throw new NotStrictlyPositiveException(LocalizedFormats.NUMBER_OF_SAMPLES, sampleSize);
+         }
+ 
+-        final T[]out = (T[]) java.lang.reflect.Array.newInstance(singletons.get(0).getClass(), sampleSize);
++    final T[] out = (T[]) java.lang.reflect.Array.newInstance(sample().getClass(), sampleSize); // Fix applied here
+ 
+         for (int i = 0; i < sampleSize; i++) {
+             out[i] = sample();
+         }
+ 
+         return out;
+-
+     }
+-
+ }

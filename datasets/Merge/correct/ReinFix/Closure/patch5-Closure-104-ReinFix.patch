@@ -1,0 +1,41 @@
+--- src/com/google/javascript/rhino/jstype/UnionType.java	2025-12-17 19:01:03.409000000 +0800
++++ src/com/google/javascript/rhino/jstype/UnionType.java	2026-01-22 14:00:29.564378520 +0800
+@@ -272,9 +272,12 @@
+ 
+   JSType meet(JSType that) {
+     UnionTypeBuilder builder = new UnionTypeBuilder(registry);
++  boolean hasValidAlternates = false;
++
+     for (JSType alternate : alternates) {
+       if (alternate.isSubtype(that)) {
+         builder.addAlternate(alternate);
++      hasValidAlternates = true;
+       }
+     }
+ 
+@@ -282,13 +285,16 @@
+       for (JSType otherAlternate : ((UnionType) that).alternates) {
+         if (otherAlternate.isSubtype(this)) {
+           builder.addAlternate(otherAlternate);
++        hasValidAlternates = true;
+         }
+       }
+     } else if (that.isSubtype(this)) {
+       builder.addAlternate(that);
++    hasValidAlternates = true;
+     }
++
+     JSType result = builder.build();
+-    if (result != null) {
++  if (result != null && hasValidAlternates) {
+       return result;
+     } else if (this.isObject() && that.isObject()) {
+       return getNativeType(JSTypeNative.NO_OBJECT_TYPE);
+@@ -296,7 +302,6 @@
+       return getNativeType(JSTypeNative.NO_TYPE);
+     }
+   }
+-
+   /**
+    * Two union types are equal if they have the same number of alternates
+    * and all alternates are equal.

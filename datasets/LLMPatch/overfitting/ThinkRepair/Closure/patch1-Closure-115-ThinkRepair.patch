@@ -1,0 +1,29 @@
+--- src/com/google/javascript/jscomp/FunctionInjector.java	2025-12-17 19:01:35.962000000 +0800
++++ src/com/google/javascript/jscomp/FunctionInjector.java	2026-01-22 14:10:11.157389593 +0800
+@@ -695,8 +695,7 @@
+     Node block = fnNode.getLastChild();
+ 
+     boolean hasSideEffects = false;
+-    if (block.hasChildren()) {
+-      Preconditions.checkState(block.hasOneChild());
++  if (block.hasOneChild()) {
+       Node stmt = block.getFirstChild();
+       if (stmt.isReturn()) {
+         hasSideEffects = NodeUtil.mayHaveSideEffects(stmt.getFirstChild(), compiler);
+@@ -727,7 +726,7 @@
+       // For each named parameter check if a mutable argument use more than one.
+       if (fnParam != null) {
+         if (cArg != null) {
+-          if (hasSideEffects && NodeUtil.canBeSideEffected(cArg)) {
++        if (hasSideEffects && NodeUtil.mayEffectMutableState(cArg)) {
+             return CanInlineResult.NO;
+           }
+           // Check for arguments that are evaluated more than once.
+@@ -756,7 +755,6 @@
+ 
+     return CanInlineResult.YES;
+   }
+-
+   /**
+    * Determine if inlining the function is likely to reduce the code size.
+    * @param namesToAlias

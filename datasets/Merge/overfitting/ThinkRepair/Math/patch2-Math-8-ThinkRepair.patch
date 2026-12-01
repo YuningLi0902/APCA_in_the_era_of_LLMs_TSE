@@ -1,0 +1,33 @@
+--- src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java	2025-12-17 19:14:07.034000000 +0800
++++ src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java	2026-01-22 14:10:19.100389745 +0800
+@@ -178,20 +178,23 @@
+      * @throws NotStrictlyPositiveException if {@code sampleSize} is not
+      * positive.
+      */
++@SuppressWarnings("unchecked")
+     public T[] sample(int sampleSize) throws NotStrictlyPositiveException {
+         if (sampleSize <= 0) {
+             throw new NotStrictlyPositiveException(LocalizedFormats.NUMBER_OF_SAMPLES,
+                     sampleSize);
+         }
+-
+-        final T[]out = (T[]) java.lang.reflect.Array.newInstance(singletons.get(0).getClass(), sampleSize);
+-
+-        for (int i = 0; i < sampleSize; i++) {
++    if (singletons.isEmpty()) {
++        // Cannot create array without sample element type
++        throw new IllegalStateException("No sample element available to determine array type");
++    }
++    // Use the runtime class of the component returned by sample() to get exact type
++    T sampleElement = sample();
++    final T[] out = (T[]) java.lang.reflect.Array.newInstance(sampleElement.getClass(), sampleSize);
++    out[0] = sampleElement;
++    for (int i = 1; i < sampleSize; i++) {
+             out[i] = sample();
+         }
+-
+         return out;
+-
+     }
+-
+ }

@@ -1,0 +1,29 @@
+--- src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java	2025-12-17 19:11:39.379000000 +0800
++++ src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java	2026-01-22 14:10:17.530389715 +0800
+@@ -133,7 +133,8 @@
+ 
+         if (v.length == 0) {
+             final BSPTree<Euclidean2D> tree = getTree(false);
+-            if ((Boolean) tree.getAttribute()) {
++        Object attribute = tree.getAttribute();
++        if (attribute instanceof Boolean && ((Boolean) attribute)) {
+                 // the instance covers the whole space
+                 setSize(Double.POSITIVE_INFINITY);
+                 setBarycenter(Vector2D.NaN);
+@@ -168,7 +169,7 @@
+             }
+ 
+             if (sum < 0) {
+-                // the polygon as a finite outside surrounded by an infinite inside
++            // the polygon has a finite outside surrounded by an infinite inside
+                 setSize(Double.POSITIVE_INFINITY);
+                 setBarycenter(Vector2D.NaN);
+             } else {
+@@ -179,7 +180,6 @@
+         }
+ 
+     }
+-
+     /** Get the vertices of the polygon.
+      * <p>The polygon boundary can be represented as an array of loops,
+      * each loop being itself an array of vertices.</p>

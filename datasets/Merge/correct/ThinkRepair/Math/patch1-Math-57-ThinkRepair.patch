@@ -1,0 +1,34 @@
+--- src/main/java/org/apache/commons/math/stat/clustering/KMeansPlusPlusClusterer.java	2025-12-17 19:13:04.740000000 +0800
++++ src/main/java/org/apache/commons/math/stat/clustering/KMeansPlusPlusClusterer.java	2026-01-22 14:10:18.274389729 +0800
+@@ -172,17 +172,17 @@
+         while (resultSet.size() < k) {
+             // For each data point x, compute D(x), the distance between x and
+             // the nearest center that has already been chosen.
+-            int sum = 0;
++        double sum = 0.0;  // Changed int to double for summing squared distances
+             for (int i = 0; i < pointSet.size(); i++) {
+                 final T p = pointSet.get(i);
+                 final Cluster<T> nearest = getNearestCluster(resultSet, p);
+                 final double d = p.distanceFrom(nearest.getCenter());
+-                sum += d * d;
+-                dx2[i] = sum;
++            sum += d * d;     // Accumulate sum of squared distances
++            dx2[i] = sum;     // Store cumulative sum for weighted random selection
+             }
+ 
+             // Add one new data point as a center. Each point x is chosen with
+-            // probability proportional to D(x)2
++        // probability proportional to D(x)^2
+             final double r = random.nextDouble() * sum;
+             for (int i = 0 ; i < dx2.length; i++) {
+                 if (dx2[i] >= r) {
+@@ -194,9 +194,7 @@
+         }
+ 
+         return resultSet;
+-
+     }
+-
+     /**
+      * Get a random point from the {@link Cluster} with the largest distance variance.
+      *

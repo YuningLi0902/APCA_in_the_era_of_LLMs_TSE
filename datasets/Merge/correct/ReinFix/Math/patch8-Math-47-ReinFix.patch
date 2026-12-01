@@ -1,0 +1,62 @@
+--- src/main/java/org/apache/commons/math/complex/Complex.java	2025-12-21 15:55:09.556000000 +0800
++++ src/main/java/org/apache/commons/math/complex/Complex.java	2026-01-22 14:25:35.833407199 +0800
+@@ -100,10 +100,8 @@
+         this.imaginary = imaginary;
+ 
+         isNaN = Double.isNaN(real) || Double.isNaN(imaginary);
+-        isInfinite = !isNaN &&
+-            (Double.isInfinite(real) || Double.isInfinite(imaginary));
++    isInfinite = !isNaN && (Double.isInfinite(real) || Double.isInfinite(imaginary));
+     }
+-
+     /**
+      * Return the absolute value of this complex number.
+      * Returns {@code NaN} if either real or imaginary part is {@code NaN}
+@@ -246,16 +244,18 @@
+      * @return {@code this / divisor}.
+      * @throws NullArgumentException if {@code divisor} is {@code null}.
+      */
+-    public Complex divide(Complex divisor)
+-        throws NullArgumentException {
++public Complex divide(Complex divisor) throws NullArgumentException {
+         MathUtils.checkNotNull(divisor);
+         if (isNaN || divisor.isNaN) {
+             return NaN;
+         }
+ 
+         if (divisor.getReal() == 0.0 && divisor.getImaginary() == 0.0) {
++        if (this.getReal() == 0.0 && this.getImaginary() == 0.0) {
+             return NaN;
+         }
++        return INF;
++    }
+ 
+         if (divisor.isInfinite() && !isInfinite()) {
+             return ZERO;
+@@ -276,7 +276,6 @@
+                 (imaginary - real * q) / denominator);
+         }
+     }
+-
+     /**
+      * Returns a {@code Complex} whose value is {@code (this / divisor)},
+      * with {@code divisor} interpreted as a real number.
+@@ -290,15 +289,17 @@
+             return NaN;
+         }
+         if (divisor == 0d) {
++        if (this.getReal() == 0.0 && this.getImaginary() == 0.0) {
+             return NaN;
+         }
++        return INF;
++    }
+         if (Double.isInfinite(divisor)) {
+             return !isInfinite() ? ZERO : NaN;
+         }
+         return createComplex(real / divisor,
+                              imaginary  / divisor);
+     }
+-
+     /**
+      * Test for the equality of two Complex objects.
+      * If both the real and imaginary parts of two complex numbers

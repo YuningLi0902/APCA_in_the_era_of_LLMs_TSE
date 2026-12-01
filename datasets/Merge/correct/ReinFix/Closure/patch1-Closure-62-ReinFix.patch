@@ -1,0 +1,32 @@
+--- src/com/google/javascript/jscomp/LightweightMessageFormatter.java	2025-12-17 19:05:16.384000000 +0800
++++ src/com/google/javascript/jscomp/LightweightMessageFormatter.java	2026-01-22 14:00:31.063378549 +0800
+@@ -92,10 +92,10 @@
+       int charno = error.getCharno();
+ 
+       // padding equal to the excerpt and arrow at the end
+-      // charno == sourceExpert.length() means something is missing
++    // charno == sourceExcerpt.length() means something is missing
+       // at the end of the line
+-      if (excerpt.equals(LINE)
+-          && 0 <= charno && charno < sourceExcerpt.length()) {
++    if (excerpt.equals(LINE)) {
++      if (0 <= charno && charno <= sourceExcerpt.length()) { 
+         for (int i = 0; i < charno; i++) {
+           char c = sourceExcerpt.charAt(i);
+           if (Character.isWhitespace(c)) {
+@@ -104,12 +104,14 @@
+             b.append(' ');
+           }
+         }
++
++        // Append the caret (^) even if charno is at the very end of the line
+         b.append("^\n");
+       }
+     }
++  }
+     return b.toString();
+   }
+-
+   /**
+    * Formats a region by appending line numbers in front, e.g.
+    * <pre>   9| if (foo) {

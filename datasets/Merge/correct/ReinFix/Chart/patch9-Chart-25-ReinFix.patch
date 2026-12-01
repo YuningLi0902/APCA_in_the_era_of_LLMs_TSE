@@ -1,0 +1,80 @@
+--- source/org/jfree/chart/renderer/category/StatisticalBarRenderer.java	2025-12-21 15:49:33.319000000 +0800
++++ source/org/jfree/chart/renderer/category/StatisticalBarRenderer.java	2026-01-22 14:25:30.456407096 +0800
+@@ -256,7 +256,9 @@
+ 
+         // BAR X
+         Number meanValue = dataset.getMeanValue(row, column);
+-
++    if (meanValue == null) {
++        return;  // Skip processing if mean value is null
++    }
+         double value = meanValue.doubleValue();
+         double base = 0.0;
+         double lclip = getLowerClip();
+@@ -312,7 +314,9 @@
+         }
+ 
+         // standard deviation lines
+-            double valueDelta = dataset.getStdDevValue(row, column).doubleValue();
++    Number stdDev = dataset.getStdDevValue(row, column);
++    if (stdDev != null) {
++        double valueDelta = stdDev.doubleValue();
+             double highVal = rangeAxis.valueToJava2D(meanValue.doubleValue() 
+                     + valueDelta, dataArea, yAxisLocation);
+             double lowVal = rangeAxis.valueToJava2D(meanValue.doubleValue() 
+@@ -341,6 +345,7 @@
+             line = new Line2D.Double(lowVal, rectY + rectHeight * 0.25, 
+                                      lowVal, rectY + rectHeight * 0.75);
+             g2.draw(line);
++    }
+         
+         CategoryItemLabelGenerator generator = getItemLabelGenerator(row, 
+                 column);
+@@ -354,9 +359,7 @@
+         if (entities != null) {
+             addItemEntity(entities, dataset, row, column, bar);
+         }
+-
+     }
+-
+     /**
+      * Draws an item for a plot with a vertical orientation.
+      * 
+@@ -400,7 +403,9 @@
+ 
+         // BAR Y
+         Number meanValue = dataset.getMeanValue(row, column);
+-
++    if (meanValue == null) {
++        return;  // Skip processing if mean value is null
++    }
+         double value = meanValue.doubleValue();
+         double base = 0.0;
+         double lclip = getLowerClip();
+@@ -456,7 +461,9 @@
+         }
+ 
+         // standard deviation lines
+-            double valueDelta = dataset.getStdDevValue(row, column).doubleValue();
++    Number stdDev = dataset.getStdDevValue(row, column);
++    if (stdDev != null) {
++        double valueDelta = stdDev.doubleValue();
+             double highVal = rangeAxis.valueToJava2D(meanValue.doubleValue() 
+                     + valueDelta, dataArea, yAxisLocation);
+             double lowVal = rangeAxis.valueToJava2D(meanValue.doubleValue() 
+@@ -484,6 +491,7 @@
+             line = new Line2D.Double(rectX + rectWidth / 2.0d - 5.0d, lowVal,
+                                      rectX + rectWidth / 2.0d + 5.0d, lowVal);
+             g2.draw(line);
++    }
+         
+         CategoryItemLabelGenerator generator = getItemLabelGenerator(row, 
+                 column);
+@@ -498,7 +506,6 @@
+             addItemEntity(entities, dataset, row, column, bar);
+         }
+     }
+-    
+     /**
+      * Tests this renderer for equality with an arbitrary object.
+      * 

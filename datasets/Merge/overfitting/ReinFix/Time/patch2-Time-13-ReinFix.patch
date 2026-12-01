@@ -1,0 +1,56 @@
+--- src/main/java/org/joda/time/format/PeriodFormatterBuilder.java	2025-12-21 15:54:44.312000000 +0800
++++ src/main/java/org/joda/time/format/PeriodFormatterBuilder.java	2026-01-22 14:25:37.247407226 +0800
+@@ -1095,14 +1095,18 @@
+             if (iFieldType >= SECONDS_MILLIS) {
+                 // valueLong contains the seconds and millis fields
+                 // the minimum output is 0.000, which is 4 or 5 digits with a negative
++        if (valueLong < 0) {
++            sum = Math.max(sum, 5); // ensure negative sign is considered
++        } else {
+                 sum = Math.max(sum, 4);
++        }
+                 // plus one for the decimal point
+                 sum++;
+                 if (iFieldType == SECONDS_OPTIONAL_MILLIS &&
+                         (Math.abs(valueLong) % DateTimeConstants.MILLIS_PER_SECOND) == 0) {
+                     sum -= 4; // remove three digits and decimal point
+                 }
+-                // reset valueLong to refer to the seconds part for the prefic/suffix calculation
++        // reset valueLong to refer to the seconds part for the prefix/suffix calculation
+                 valueLong = valueLong / DateTimeConstants.MILLIS_PER_SECOND;
+             }
+             int value = (int) valueLong;
+@@ -1116,7 +1120,6 @@
+ 
+             return sum;
+         }
+-        
+         public void printTo(StringBuffer buf, ReadablePeriod period, Locale locale) {
+             long valueLong = getFieldValue(period);
+             if (valueLong == Long.MAX_VALUE) {
+@@ -1130,6 +1133,7 @@
+             if (iPrefix != null) {
+                 iPrefix.printTo(buf, value);
+             }
++
+             int minDigits = iMinPrintedDigits;
+             if (minDigits <= 1) {
+                 FormatUtils.appendUnpaddedInteger(buf, value);
+@@ -1139,6 +1143,9 @@
+             if (iFieldType >= SECONDS_MILLIS) {
+                 int dp = (int) (Math.abs(valueLong) % DateTimeConstants.MILLIS_PER_SECOND);
+                 if (iFieldType == SECONDS_MILLIS || dp > 0) {
++            if (valueLong < 0 && value == 0) {
++                buf.insert(buf.length() - 1, '-'); // ensure negative sign is appended correctly
++            }
+                     buf.append('.');
+                     FormatUtils.appendPaddedInteger(buf, dp, 3);
+                 }
+@@ -1147,7 +1154,6 @@
+                 iSuffix.printTo(buf, value);
+             }
+         }
+-
+         public void printTo(Writer out, ReadablePeriod period, Locale locale) throws IOException {
+             long valueLong = getFieldValue(period);
+             if (valueLong == Long.MAX_VALUE) {

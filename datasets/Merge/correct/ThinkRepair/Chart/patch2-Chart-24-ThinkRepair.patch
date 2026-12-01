@@ -1,0 +1,15 @@
+--- source/org/jfree/chart/renderer/GrayPaintScale.java	2025-12-17 18:59:57.644000000 +0800
++++ source/org/jfree/chart/renderer/GrayPaintScale.java	2026-01-22 14:10:09.237389557 +0800
+@@ -123,11 +123,9 @@
+     public Paint getPaint(double value) {
+         double v = Math.max(value, this.lowerBound);
+         v = Math.min(v, this.upperBound);
+-        int g = (int) ((value - this.lowerBound) / (this.upperBound 
+-                - this.lowerBound) * 255.0);
++    int g = (int) ((v - this.lowerBound) / (this.upperBound - this.lowerBound) * 255.0);
+         return new Color(g, g, g);
+     }
+-    
+     /**
+      * Tests this <code>GrayPaintScale</code> instance for equality with an
+      * arbitrary object.  This method returns <code>true</code> if and only

@@ -1,0 +1,20 @@
+--- source/org/jfree/chart/plot/MultiplePiePlot.java	2025-12-17 18:59:32.371000000 +0800
++++ source/org/jfree/chart/plot/MultiplePiePlot.java	2026-01-22 14:00:27.707378485 +0800
+@@ -143,6 +143,9 @@
+     public MultiplePiePlot(CategoryDataset dataset) {
+         super();
+         this.dataset = dataset;
++    if (dataset != null) {
++        dataset.addChangeListener(this);
++    }
+         PiePlot piePlot = new PiePlot(null);
+         this.pieChart = new JFreeChart(piePlot);
+         this.pieChart.removeLegend();
+@@ -156,7 +159,6 @@
+         this.aggregatedItemsPaint = Color.lightGray;
+         this.sectionPaints = new HashMap();
+     }
+-
+     /**
+      * Returns the dataset used by the plot.
+      *

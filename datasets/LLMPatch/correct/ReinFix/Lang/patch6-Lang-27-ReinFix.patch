@@ -1,0 +1,21 @@
+--- src/main/java/org/apache/commons/lang3/math/NumberUtils.java	2025-12-17 19:07:45.667000000 +0800
++++ src/main/java/org/apache/commons/lang3/math/NumberUtils.java	2026-01-22 14:00:32.006378567 +0800
+@@ -471,7 +471,9 @@
+         String dec;
+         String exp;
+         int decPos = str.indexOf('.');
+-        int expPos = str.indexOf('e') + str.indexOf('E') + 1;
++    int ePos = str.indexOf('e');
++    int EPos = str.indexOf('E');
++    int expPos = (ePos > -1) ? ePos : EPos;
+ 
+         if (decPos > -1) {
+ 
+@@ -597,7 +599,6 @@
+             }
+         }
+     }
+-
+     /**
+      * <p>Utility method for {@link #createNumber(java.lang.String)}.</p>
+      *

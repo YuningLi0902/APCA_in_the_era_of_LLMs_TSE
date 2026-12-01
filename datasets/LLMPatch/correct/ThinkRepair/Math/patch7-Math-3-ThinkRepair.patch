@@ -1,0 +1,27 @@
+--- src/main/java/org/apache/commons/math3/util/MathArrays.java	2025-12-17 19:11:25.622000000 +0800
++++ src/main/java/org/apache/commons/math3/util/MathArrays.java	2026-01-22 14:10:17.149389708 +0800
+@@ -818,7 +818,15 @@
+             throw new DimensionMismatchException(len, b.length);
+         }
+ 
+-            // Revert to scalar multiplication.
++    // Revert to scalar multiplication if length is less than 2
++    if (len < 2) {
++        // If length is 0, return 0
++        if (len == 0) {
++            return 0d;
++        }
++        // Length is 1, return direct multiplication
++        return a[0] * b[0];
++    }
+ 
+         final double[] prodHigh = new double[len];
+         double prodLowSum = 0;
+@@ -870,7 +878,6 @@
+ 
+         return result;
+     }
+-
+     /**
+      * Compute a linear combination accurately.
+      * <p>

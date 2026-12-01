@@ -1,0 +1,658 @@
+{
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch3-Closure-38-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch10-Math-32-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch4-Lang-6-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-17-dev.patch",
+      1,
+      0.908110436425072
+    ]
+  ],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch10-Closure-57-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Chart/patch9-Chart-13-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch3-Lang-61-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch14-Closure-38-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch6-Lang-38-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch3-Closure-92-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch10-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9426417605593407
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch8-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9410072108437455
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch1-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9363658787138172
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch5-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9010941937181308
+    ]
+  ],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch7-Closure-52-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch5-Closure-10-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch4-Closure-107-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch16-Math-2-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch17-Math-32-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch13-Math-10-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch5-Lang-16-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch5-Math-82-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch7-Closure-107-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch6-Lang-57-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Chart/patch12-Chart-1-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch10-Lang-24-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-36-dev.patch",
+      1,
+      0.9114987675176486
+    ]
+  ],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch3-Math-96-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch12-Math-82-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Chart/patch7-Chart-1-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch3-Lang-29-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch3-Lang-43-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch2-Math-75-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch5-Math-58-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch4-Math-59-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch10-Closure-10-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Chart/patch8-Chart-1-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch11-Closure-125-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch18-Math-2-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Chart/patch5-Chart-1-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch4-Math-82-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch6-Closure-86-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch5-Closure-38-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch22-Math-2-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch8-Math-32-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch5-Lang-33-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch6-Math-82-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch2-Lang-16-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch5-Math-32-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch7-Lang-57-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch1-Math-105-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch1-Closure-18-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch2-Math-32-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch12-Math-32-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch4-Math-10-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch3-Math-105-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch2-Math-30-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Chart/patch1-Chart-13-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch1-Math-75-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Chart/patch1-Chart-12-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch9-Math-2-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch5-Lang-57-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch2-Closure-77-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-65-dev.patch",
+      1,
+      0.9760256868980282
+    ]
+  ],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch3-Math-59-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch14-Closure-73-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch4-Math-75-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch6-Math-11-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch11-Closure-57-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch9-Closure-57-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch9-Closure-86-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch4-Closure-18-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch10-Closure-38-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch5-Math-10-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch4-Math-2-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch2-Closure-52-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch19-Math-82-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch13-Closure-73-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch7-Math-85-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Chart/patch1-Chart-8-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch3-Closure-31-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch12-Lang-16-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch1-Closure-86-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch4-Math-32-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch1-Closure-57-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch6-Closure-57-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch5-Closure-57-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch11-Closure-52-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch16-Math-32-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch14-Closure-52-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch10-Closure-125-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch1-Lang-6-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch4-Lang-57-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch15-Math-2-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch17-Closure-52-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch2-Closure-31-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch4-Math-80-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch21-Math-2-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch12-Closure-125-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch2-Closure-10-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch16-Closure-52-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch14-Lang-16-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch3-Lang-51-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch10-Math-2-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch14-Math-32-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch6-Math-75-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch12-Closure-38-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch4-Closure-57-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch10-Math-75-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch3-Math-80-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch3-Closure-107-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Chart/patch10-Chart-13-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch3-Math-32-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch15-Math-85-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch1-Lang-57-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch7-Closure-86-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch1-Lang-59-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/TBar/Lang/patch1-Lang-47-TBar.patch",
+      1,
+      0.9369375472076017
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-47-dev.patch",
+      1,
+      0.9150754161351276
+    ]
+  ],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch1-Closure-62-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/overfitting/Jaid/Closure/patch1-Closure-63-Jaid-plausible.patch",
+      0,
+      0.9927465729964423
+    ]
+  ],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch7-Lang-24-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Chart/patch2-Chart-9-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch21-Closure-52-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch4-Closure-73-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch3-Math-75-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch7-Closure-38-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Time/patch1-Time-19-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-25-dev.patch",
+      1,
+      0.9482033639889572
+    ]
+  ],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch5-Lang-6-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-17-dev.patch",
+      1,
+      0.9152486121132114
+    ]
+  ],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch4-Math-96-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch4-Lang-38-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch2-Lang-43-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch9-Closure-10-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch23-Math-2-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Chart/patch3-Chart-10-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch1-Math-30-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch14-Math-2-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch13-Closure-52-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch15-Math-32-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch2-Math-105-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch1-Math-59-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch2-Lang-51-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch10-Closure-18-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch1-Closure-119-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Chart/patch6-Chart-13-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch12-Math-10-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch2-Lang-29-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch2-Lang-6-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Chart/patch15-Chart-1-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch3-Lang-38-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch6-Math-32-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch3-Math-85-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch8-Closure-73-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch2-Closure-107-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch8-Closure-38-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch5-Math-11-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch1-Math-11-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch9-Math-10-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch2-Lang-57-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch7-Closure-18-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch11-Closure-10-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch6-Math-85-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch8-Math-82-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch1-Math-57-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch4-Lang-33-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch1-Math-34-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch5-Closure-92-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch8-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9867733773102719
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch10-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9855503957068995
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch1-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9852342997334974
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch5-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9497710577189248
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch9-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.930064278552481
+    ]
+  ],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch14-Math-10-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch5-Math-96-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch6-Closure-107-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch7-Closure-125-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch9-Math-11-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch8-Closure-57-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch2-Math-33-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch13-Lang-57-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch1-Lang-29-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Chart/patch4-Chart-9-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch3-Closure-125-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch10-Closure-52-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Chart/patch10-Chart-1-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch11-Lang-57-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch9-Math-85-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch13-Closure-57-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch2-Math-85-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch2-Lang-59-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/TBar/Lang/patch1-Lang-47-TBar.patch",
+      1,
+      0.9464015237086052
+    ],
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-47-dev.patch",
+      1,
+      0.9229600121445102
+    ]
+  ],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch9-Closure-38-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch1-Math-2-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch1-Math-96-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch5-Closure-86-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch5-Math-75-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch1-Lang-43-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Chart/patch14-Chart-1-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch22-Math-82-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch16-Math-10-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch16-Math-85-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch14-Math-85-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch4-Closure-31-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch3-Closure-10-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch15-Math-82-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch13-Closure-125-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch12-Closure-57-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch1-Math-32-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch1-Closure-73-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch23-Math-82-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Chart/patch2-Chart-11-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch2-Closure-57-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Chart/patch13-Chart-1-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch1-Math-58-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Chart/patch2-Chart-13-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch1-Closure-125-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch13-Closure-38-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch3-Closure-18-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch5-Lang-38-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch8-Math-2-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Chart/patch3-Chart-1-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch12-Closure-52-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch11-Closure-38-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch10-Lang-57-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch25-Math-2-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch4-Closure-125-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch8-Closure-52-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Chart/patch5-Chart-9-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch4-Closure-38-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch9-Closure-18-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch7-Math-32-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch10-Math-85-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch8-Lang-57-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch3-Closure-57-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch5-Math-30-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch4-Math-85-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch4-Math-30-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch1-Lang-26-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch7-Math-75-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch3-Closure-86-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Chart/patch12-Chart-13-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch3-Lang-6-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-17-dev.patch",
+      1,
+      0.9118420064958137
+    ]
+  ],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch3-Math-30-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch2-Math-10-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch8-Closure-10-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch10-Closure-86-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch1-Closure-107-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch5-Closure-107-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch21-Math-82-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch20-Math-82-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch5-Closure-73-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch9-Math-32-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch8-Closure-125-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Chart/patch14-Chart-13-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch15-Lang-16-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch2-Math-96-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch9-Closure-125-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch1-Math-69-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch3-Closure-52-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Chart/patch7-Chart-13-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Chart/patch11-Chart-13-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch2-Math-82-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch17-Math-2-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch8-Lang-16-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch15-Closure-52-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch2-Math-58-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch1-Math-85-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch20-Math-2-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch3-Math-11-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch1-Closure-92-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch8-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9949382134617386
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch1-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9939093830292526
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch10-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9935062347310717
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch5-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9500769022482026
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch9-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9381760963461512
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch6-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.90475842122146
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch2-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9041116061423946
+    ]
+  ],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch2-Lang-24-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-36-dev.patch",
+      1,
+      0.9072908078318068
+    ]
+  ],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch15-Math-10-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch3-Lang-59-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch7-Math-2-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch3-Math-57-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch5-Closure-18-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Chart/patch11-Chart-1-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch6-Math-59-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch9-Lang-24-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-36-dev.patch",
+      1,
+      0.9046969471236087
+    ]
+  ],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch12-Closure-73-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch1-Closure-52-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch4-Closure-10-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Chart/patch2-Chart-10-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch4-Closure-86-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch8-Math-75-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch5-Closure-31-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch6-Lang-6-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch7-Math-11-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch7-Math-59-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch11-Lang-24-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-36-dev.patch",
+      1,
+      0.9010852795604806
+    ]
+  ],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch18-Closure-52-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch10-Math-82-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch11-Closure-86-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch15-Closure-73-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Chart/patch1-Chart-1-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch6-Closure-73-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch8-Closure-107-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch10-Math-11-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch2-Closure-92-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch8-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9689102745393966
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch10-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.96882031417858
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch1-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9682043686783189
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch5-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9305886970238223
+    ]
+  ],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch1-Lang-16-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch7-Closure-10-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch2-Lang-33-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch3-Closure-73-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch12-Math-2-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Chart/patch13-Chart-13-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch2-Math-11-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch5-Closure-52-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch18-Math-82-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch19-Closure-52-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch12-Lang-57-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch14-Lang-24-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-36-dev.patch",
+      1,
+      0.9071520720399826
+    ]
+  ],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch11-Lang-16-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch5-Math-85-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch1-Math-5-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-37-dev.patch",
+      1,
+      0.9046767740218755
+    ]
+  ],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch2-Math-59-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch4-Closure-52-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Closure/patch1-Closure-128-dev.patch",
+      1,
+      0.927197288064279
+    ]
+  ],
+  "ChatRepairPatch/correct/ChatRepair/Chart/patch1-Chart-24-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch4-Math-11-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch7-Lang-38-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch8-Closure-86-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch2-Math-5-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Math/patch1-Math-47-dev.patch",
+      1,
+      0.9135151297441815
+    ]
+  ],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch1-Closure-10-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch4-Lang-16-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch1-Lang-38-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch3-Lang-24-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-36-dev.patch",
+      1,
+      0.9008343011968802
+    ]
+  ],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch2-Closure-86-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch20-Closure-52-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch6-Closure-125-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch8-Math-11-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch12-Lang-24-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-36-dev.patch",
+      1,
+      0.9111795602644062
+    ]
+  ],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch1-Lang-33-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Chart/patch1-Chart-10-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch7-Closure-57-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch3-Math-58-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Chart/patch3-Chart-13-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch6-Math-10-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch11-Math-32-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch5-Lang-24-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch13-Math-32-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch7-Closure-73-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch10-Lang-16-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch9-Lang-16-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch7-Lang-16-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Chart/patch4-Chart-1-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch1-Closure-38-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch1-Closure-31-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch16-Closure-73-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch13-Math-85-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch9-Closure-52-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch11-Math-10-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Time/patch1-Time-4-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Time/patch2-Time-19-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-25-dev.patch",
+      1,
+      0.954312074140464
+    ]
+  ],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch15-Lang-24-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-36-dev.patch",
+      1,
+      0.9083788239732794
+    ]
+  ],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch5-Closure-125-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch12-Math-85-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch8-Math-10-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch17-Closure-73-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch5-Math-80-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch12-Closure-86-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch6-Closure-92-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch10-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9856723895984547
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch8-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9853182345229463
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch1-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9851275245628898
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch5-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.951013757074424
+    ],
+    [
+      "Lin2022TOSEM/overfitting/SequenceR/Closure/patch9-Closure-93-SequenceR-plausible.patch",
+      0,
+      0.9287867096773907
+    ]
+  ],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch2-Closure-18-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch1-Math-94-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch1-Math-80-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch2-Math-2-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch11-Math-85-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch13-Lang-24-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Time/patch3-Time-19-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Time/patch1-Time-25-dev.patch",
+      1,
+      0.9532841724979203
+    ]
+  ],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch3-Lang-16-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch7-Math-10-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch1-Math-82-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Chart/patch9-Chart-1-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch13-Math-82-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch2-Closure-38-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch9-Math-82-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch1-Lang-61-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch2-Math-34-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch3-Math-94-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-22-dev.patch",
+      1,
+      0.9132997198285087
+    ]
+  ],
+  "ChatRepairPatch/overfitting/ChatRepair/Chart/patch8-Chart-13-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch4-Math-105-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch11-Closure-73-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch13-Lang-16-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Chart/patch2-Chart-12-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch15-Closure-125-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch3-Math-2-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Chart/patch4-Chart-13-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Lang/patch4-Lang-24-ChatRepair.patch": [
+    [
+      "Lin2022TOSEM/correct/defects4j-developer/Lang/patch1-Lang-36-dev.patch",
+      1,
+      0.9033391841653495
+    ]
+  ],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch6-Lang-24-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Closure/patch2-Closure-73-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Math/patch11-Math-11-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Chart/patch3-Chart-9-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Math/patch24-Math-2-ChatRepair.patch": [],
+  "ChatRepairPatch/correct/ChatRepair/Chart/patch6-Chart-9-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Lang/patch9-Lang-57-ChatRepair.patch": [],
+  "ChatRepairPatch/overfitting/ChatRepair/Closure/patch14-Closure-125-ChatRepair.patch": []
+}

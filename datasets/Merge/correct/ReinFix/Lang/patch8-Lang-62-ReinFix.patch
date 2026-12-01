@@ -1,0 +1,70 @@
+--- src/java/org/apache/commons/lang/Entities.java	2025-12-21 15:52:00.211000000 +0800
++++ src/java/org/apache/commons/lang/Entities.java	2026-01-22 14:25:34.600407175 +0800
+@@ -828,7 +828,6 @@
+                 }
+                 int amph = str.indexOf('&', i + 1);
+                 if( amph != -1 && amph < semi ) {
+-                    // Then the text looks like &...&...;
+                     buf.append(ch);
+                     continue;
+                 }
+@@ -847,6 +846,9 @@
+                             } else {
+                                 entityValue = Integer.parseInt(entityName.substring(1));
+                             }
++                        if (entityValue < 0 || entityValue > 0xFFFF) {
++                            entityValue = -1;
++                        }
+                         } catch (NumberFormatException ex) {
+                             entityValue = -1;
+                         }
+@@ -868,7 +870,6 @@
+         }
+         return buf.toString();
+     }
+-
+     /**
+      * <p>Unescapes the escaped entities in the <code>String</code> passed and
+      * writes the result to the <code>Writer</code> passed.</p>
+@@ -901,7 +902,6 @@
+                 }
+                 int amphersandIdx = string.indexOf('&', i + 1);
+                 if( amphersandIdx != -1 && amphersandIdx < semiColonIdx ) {
+-                    // Then the text looks like &...&...;
+                     writer.write(c);
+                     continue;
+                 }
+@@ -909,7 +909,7 @@
+                 int entityValue = -1;
+                 int entityContentLen = entityContent.length();
+                 if (entityContentLen > 0) {
+-                    if (entityContent.charAt(0) == '#') { //escaped value content is an integer (decimal or hexidecimal)
++                if (entityContent.charAt(0) == '#') { //escaped value content is an integer (decimal or hexadecimal)
+                         if (entityContentLen > 1) {  
+                             char isHexChar = entityContent.charAt(1);
+                             try {
+@@ -917,12 +917,18 @@
+                                     case 'X' :
+                                     case 'x' : {
+                                         entityValue = Integer.parseInt(entityContent.substring(2), 16);
++                                    break;
+                                     }
+                                     default : {
+                                         entityValue = Integer.parseInt(entityContent.substring(1), 10);
++                                    break;
+                                     }
+                                 }
++                            if (entityValue < 0 || entityValue > 0xFFFF) {
++                                entityValue = -1;
++                            }
+                             } catch (NumberFormatException e) {
++                            entityValue = -1;
+                             }
+                         }
+                     } else { //escaped value content is an entity name
+@@ -943,5 +949,4 @@
+             }
+         }
+     }
+-    
+ }

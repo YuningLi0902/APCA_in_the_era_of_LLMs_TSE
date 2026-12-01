@@ -1,0 +1,29 @@
+{
+  "tmp_train_prompts": {
+    "file_name": "tmp_train_prompts.json",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output",
+      "history": "history"
+    }
+  },
+  "tmp_valid_prompts": {
+    "file_name": "tmp_valid_prompts.json",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output",
+      "history": "history"
+    }
+  },
+  "tmp_test_prompts": {
+    "file_name": "tmp_test_prompts.json",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output",
+      "history": "history"
+    }
+  }
+}

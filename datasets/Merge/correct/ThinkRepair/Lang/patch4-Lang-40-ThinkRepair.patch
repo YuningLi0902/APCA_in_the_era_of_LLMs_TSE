@@ -1,0 +1,47 @@
+--- src/java/org/apache/commons/lang/StringUtils.java	2025-12-17 19:08:28.601000000 +0800
++++ src/java/org/apache/commons/lang/StringUtils.java	2026-01-22 14:10:15.228389671 +0800
+@@ -1045,9 +1045,43 @@
+         if (str == null || searchStr == null) {
+             return false;
+         }
+-        return contains(str.toUpperCase(), searchStr.toUpperCase());
++    final int len = searchStr.length();
++    final int max = str.length() - len;
++    for (int i = 0; i <= max; i++) {
++        if (regionMatches(str, true, i, searchStr, 0, len)) {
++            return true;
++        }
++    }
++    return false;
+     }
+ 
++// Auxiliary method similar to String.regionMatches but for CharSequence
++private static boolean regionMatches(CharSequence cs, boolean ignoreCase, int thisStart, CharSequence substring, int start, int length) {
++    if (cs instanceof String && substring instanceof String) {
++        return ((String) cs).regionMatches(ignoreCase, thisStart, (String) substring, start, length);
++    }
++    int index1 = thisStart;
++    int index2 = start;
++    int tempLen = length;
++
++    while (tempLen-- > 0) {
++        char c1 = cs.charAt(index1++);
++        char c2 = substring.charAt(index2++);
++        if (c1 == c2) {
++            continue;
++        }
++        if (ignoreCase) {
++            if (Character.toUpperCase(c1) == Character.toUpperCase(c2)) {
++                continue;
++            }
++            if (Character.toLowerCase(c1) == Character.toLowerCase(c2)) {
++                continue;
++            }
++        }
++        return false;
++    }
++    return true;
++}
+     // IndexOfAny chars
+     //-----------------------------------------------------------------------
+     /**

@@ -1,0 +1,29 @@
+--- src/main/java/org/apache/commons/lang3/math/NumberUtils.java	2025-12-17 19:07:37.366000000 +0800
++++ src/main/java/org/apache/commons/lang3/math/NumberUtils.java	2026-01-22 14:10:14.177389651 +0800
+@@ -1329,7 +1329,7 @@
+         // deal with any possible sign up front
+         int start = (chars[0] == '-') ? 1 : 0;
+         if (sz > start + 1) {
+-            if (chars[start] == '0' && chars[start + 1] == 'x') {
++        if (chars[start] == '0' && (chars[start + 1] == 'x' || chars[start + 1] == 'X')) {
+                 int i = start + 2;
+                 if (i == sz) {
+                     return false; // str == "0x"
+@@ -1410,14 +1410,14 @@
+             if (chars[i] == 'l'
+                 || chars[i] == 'L') {
+                 // not allowing L with an exponent or decimal point
+-                return foundDigit && !hasExp;
++            // Fix: ensure no decimal point and no exponent before 'L'
++            return foundDigit && !hasExp && !hasDecPoint;
+             }
+             // last character is illegal
+             return false;
+         }
+         // allowSigns is true iff the val ends in 'E'
+-        // found digit it to make sure weird stuff like '.' and '1E-' doesn't pass
++    // foundDigit to make sure weird stuff like '.' and '1E-' doesn't pass
+         return !allowSigns && foundDigit;
+     }
+-    
+ }

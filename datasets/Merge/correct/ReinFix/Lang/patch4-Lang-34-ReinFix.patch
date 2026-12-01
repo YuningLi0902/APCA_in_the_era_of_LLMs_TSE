@@ -1,0 +1,27 @@
+--- src/main/java/org/apache/commons/lang3/builder/ToStringStyle.java	2025-12-21 15:51:25.782000000 +0800
++++ src/main/java/org/apache/commons/lang3/builder/ToStringStyle.java	2026-01-22 14:25:31.598407118 +0800
+@@ -145,9 +145,8 @@
+      * @return Set the registry of objects being traversed
+      */
+     static Map<Object, Object> getRegistry() {
+-        return REGISTRY.get() != null ? REGISTRY.get() : Collections.<Object, Object>emptyMap();
++    return REGISTRY.get() != null ? REGISTRY.get() : null; // Fix to handle the null case properly
+     }
+-
+     /**
+      * <p>
+      * Returns <code>true</code> if the registry contains the given object.
+@@ -161,9 +160,12 @@
+      */
+     static boolean isRegistered(Object value) {
+         Map<Object, Object> m = getRegistry();
++    if (m == null) {
++        // Handle the registry being truly null
++        return false; // Adjusted behavior for null registry
++    }
+         return m.containsKey(value);
+     }
+-
+     /**
+      * <p>
+      * Registers the given object. Used by the reflection methods to avoid

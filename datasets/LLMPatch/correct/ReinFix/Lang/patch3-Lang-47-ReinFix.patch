@@ -1,0 +1,42 @@
+--- src/java/org/apache/commons/lang/text/StrBuilder.java	2025-12-21 15:51:46.940000000 +0800
++++ src/java/org/apache/commons/lang/text/StrBuilder.java	2026-01-22 14:25:33.045407146 +0800
+@@ -1182,7 +1182,10 @@
+     public StrBuilder appendFixedWidthPadLeft(Object obj, int width, char padChar) {
+         if (width > 0) {
+             ensureCapacity(size + width);
+-            String str = (obj == null ? getNullText() : obj.toString());
++        String str = (obj == null ? getNullText() : obj == null ? "" : obj.toString());
++        if (str == null) {
++            str = "";
++        }
+             int strLen = str.length();
+             if (strLen >= width) {
+                 str.getChars(strLen - width, strLen, buffer, size);
+@@ -1197,7 +1200,6 @@
+         }
+         return this;
+     }
+-
+     /**
+      * Appends an object to the builder padding on the left to a fixed width.
+      * The <code>String.valueOf</code> of the <code>int</code> value is used.
+@@ -1226,7 +1228,10 @@
+     public StrBuilder appendFixedWidthPadRight(Object obj, int width, char padChar) {
+         if (width > 0) {
+             ensureCapacity(size + width);
+-            String str = (obj == null ? getNullText() : obj.toString());
++        String str = (obj == null ? getNullText() : obj == null ? "" : obj.toString());
++        if (str == null) {
++            str = "";
++        }
+             int strLen = str.length();
+             if (strLen >= width) {
+                 str.getChars(0, width, buffer, size);
+@@ -1241,7 +1246,6 @@
+         }
+         return this;
+     }
+-
+     /**
+      * Appends an object to the builder padding on the right to a fixed length.
+      * The <code>String.valueOf</code> of the <code>int</code> value is used.

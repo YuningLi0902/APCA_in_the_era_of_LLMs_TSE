@@ -1,0 +1,32 @@
+--- src/main/java/org/apache/commons/math/optimization/univariate/MultiStartUnivariateRealOptimizer.java	2025-12-21 15:53:13.237000000 +0800
++++ src/main/java/org/apache/commons/math/optimization/univariate/MultiStartUnivariateRealOptimizer.java	2026-01-22 14:25:35.918407200 +0800
+@@ -143,9 +143,8 @@
+                                                  final GoalType goal,
+                                                  final double min, final double max)
+         throws FunctionEvaluationException {
+-        return optimize(f, goal, min, max, 0);
++    return optimize(f, goal, min, max, (min + max) / 2.0);
+     }
+-
+     /** {@inheritDoc} */
+     public UnivariateRealPointValuePair optimize(final FUNC f, final GoalType goal,
+                                                  final double min, final double max,
+@@ -157,8 +156,8 @@
+         // Multi-start loop.
+         for (int i = 0; i < starts; ++i) {
+             try {
+-                final double bound1 = (i == 0) ? min : min + generator.nextDouble() * (max - min);
+-                final double bound2 = (i == 0) ? max : min + generator.nextDouble() * (max - min);
++            final double bound1 = (i == 0) ? min : min + (max - min) * 0.5 * (1 + generator.nextDouble());
++            final double bound2 = (i == 0) ? max : min + (max - min) * 0.5 * generator.nextDouble();
+                 optima[i] = optimizer.optimize(f, goal, FastMath.min(bound1, bound2), FastMath.max(bound1, bound2));
+             } catch (FunctionEvaluationException fee) {
+                 optima[i] = null;
+@@ -181,7 +180,6 @@
+         // Return the point with the best objective function value.
+         return optima[0];
+     }
+-
+     /**
+      * Sort the optima from best to worst, followed by {@code null} elements.
+      *

@@ -1,0 +1,38 @@
+--- src/java/org/apache/commons/math/linear/CholeskyDecompositionImpl.java	2025-12-17 19:14:29.347000000 +0800
++++ src/java/org/apache/commons/math/linear/CholeskyDecompositionImpl.java	2026-01-22 14:00:34.941378623 +0800
+@@ -111,9 +111,6 @@
+ 
+             final double[] lI = lTData[i];
+ 
+-            if (lTData[i][i] < absolutePositivityThreshold) {
+-                throw new NotPositiveDefiniteMatrixException();
+-            }
+             // check off-diagonal elements (and reset them to 0)
+             for (int j = i + 1; j < order; ++j) {
+                 final double[] lJ = lTData[j];
+@@ -134,7 +131,9 @@
+             final double[] ltI = lTData[i];
+ 
+             // check diagonal element
+-
++        if (ltI[i] < absolutePositivityThreshold) {
++            throw new NotPositiveDefiniteMatrixException();
++        }
+             ltI[i] = Math.sqrt(ltI[i]);
+             final double inverse = 1.0 / ltI[i];
+ 
+@@ -146,10 +145,13 @@
+                 }
+             }
+ 
++        // re-check the diagonal element after transformation
++        if (ltI[i] < absolutePositivityThreshold) {
++            throw new NotPositiveDefiniteMatrixException();
+         }
+-
+     }
+ 
++}
+     /** {@inheritDoc} */
+     public RealMatrix getL() {
+         if (cachedL == null) {

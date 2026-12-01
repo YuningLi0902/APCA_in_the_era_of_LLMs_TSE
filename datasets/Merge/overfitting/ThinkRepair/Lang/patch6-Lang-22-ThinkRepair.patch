@@ -1,0 +1,33 @@
+--- src/main/java/org/apache/commons/lang3/math/Fraction.java	2025-12-17 19:07:33.053000000 +0800
++++ src/main/java/org/apache/commons/lang3/math/Fraction.java	2026-01-22 14:10:14.074389649 +0800
+@@ -580,8 +580,11 @@
+      */
+     private static int greatestCommonDivisor(int u, int v) {
+         // From Commons Math:
+-        //if either operand is abs 1, return 1:
+-        if (Math.abs(u) <= 1 || Math.abs(v) <= 1) {
++    // if either operand is abs 0, return the other abs value
++    if (u == 0) return Math.abs(v);
++    if (v == 0) return Math.abs(u);
++    // if either operand is abs 1, return 1
++    if (Math.abs(u) == 1 || Math.abs(v) == 1) {
+             return 1;
+         }
+         // keep u and v negative, as negative integers range down to
+@@ -600,7 +603,7 @@
+         }
+         // B2. Initialize: u and v have been divided by 2^k and at least
+         //     one is odd.
+-        int t = ((u&1)==1) ? v : -(u/2)/*B3*/;
++    int t = ((u & 1) == 1) ? v : -(u / 2);
+         // t negative: u was odd, v may be even (t replaces v)
+         // t positive: u was even, v is odd (t replaces u)
+         do {
+@@ -622,7 +625,6 @@
+         } while (t!=0);
+         return -u*(1<<k); // gcd is u*2^k
+     }
+-
+     // Arithmetic
+     //-------------------------------------------------------------------
+ 

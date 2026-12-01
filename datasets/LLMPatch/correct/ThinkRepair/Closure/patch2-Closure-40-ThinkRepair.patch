@@ -1,0 +1,20 @@
+--- src/com/google/javascript/jscomp/NameAnalyzer.java	2025-12-17 19:04:16.350000000 +0800
++++ src/com/google/javascript/jscomp/NameAnalyzer.java	2026-01-22 14:10:12.203389613 +0800
+@@ -632,15 +632,14 @@
+         Node nameNode = n.getFirstChild();
+         NameInformation ns = createNameInformation(t, nameNode, n);
+         if (ns != null && ns.onlyAffectsClassDef) {
+-          JsName name = getName(ns.name, false);
+-          if (name != null) {
++      JsName name = getName(ns.name, true); // Fixed Line: changed false to true to ensure correct retrieval of name
++      if (name != null) { // Fixed Line: add null check before using name
+           refNodes.add(new ClassDefiningFunctionNode(
+               name, n, parent, parent.getParent()));
+           }
+         }
+       }
+     }
+-
+     /**
+      * Records the assignment of a value to a global name.
+      *

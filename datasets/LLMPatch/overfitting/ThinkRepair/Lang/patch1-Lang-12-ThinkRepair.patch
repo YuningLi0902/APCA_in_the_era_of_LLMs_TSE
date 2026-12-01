@@ -1,0 +1,81 @@
+--- src/main/java/org/apache/commons/lang3/RandomStringUtils.java	2025-12-17 19:07:03.732000000 +0800
++++ src/main/java/org/apache/commons/lang3/RandomStringUtils.java	2026-01-22 14:10:13.285389634 +0800
+@@ -227,10 +227,10 @@
+         } else if (count < 0) {
+             throw new IllegalArgumentException("Requested random string length " + count + " is less than 0.");
+         }
+-
+         if (start == 0 && end == 0) {
+                 if (!letters && !numbers) {
+                     end = Integer.MAX_VALUE;
++            start = 0;  // Ensure start is 0 so that gap is positive
+                 } else {
+                     end = 'z' + 1;
+                     start = ' ';                
+@@ -240,47 +240,44 @@
+         char[] buffer = new char[count];
+         int gap = end - start;
+ 
+-        while (count-- != 0) {
++    int idx = 0;
++    while (idx < count) {
+             char ch;
+             if (chars == null) {
+                 ch = (char) (random.nextInt(gap) + start);
+             } else {
+-                ch = chars[random.nextInt(gap) + start];
++            // fix: correct the indexing inside chars array
++            ch = chars[random.nextInt(chars.length)];
+             }
+             if (letters && Character.isLetter(ch)
+                     || numbers && Character.isDigit(ch)
+                     || !letters && !numbers) {
+                 if(ch >= 56320 && ch <= 57343) {
+-                    if(count == 0) {
+-                        count++;
+-                    } else {
+-                        // low surrogate, insert high surrogate after putting it in
+-                        buffer[count] = ch;
+-                        count--;
+-                        buffer[count] = (char) (55296 + random.nextInt(128));
++                // low surrogate
++                if (idx == count - 1) {
++                    continue; // skip low surrogate if no place for high surrogate
+                     }
++                buffer[idx++] = (char) (55296 + random.nextInt(128)); // high surrogate
++                buffer[idx++] = ch;
+                 } else if(ch >= 55296 && ch <= 56191) {
+-                    if(count == 0) {
+-                        count++;
+-                    } else {
+-                        // high surrogate, insert low surrogate before putting it in
+-                        buffer[count] = (char) (56320 + random.nextInt(128));
+-                        count--;
+-                        buffer[count] = ch;
++                // high surrogate
++                if (idx == count -1) {
++                    continue; // skip high surrogate if no place for low surrogate
+                     }
++                buffer[idx++] = ch;
++                buffer[idx++] = (char) (56320 + random.nextInt(128)); // low surrogate
+                 } else if(ch >= 56192 && ch <= 56319) {
+-                    // private high surrogate, no effing clue, so skip it
+-                    count++;
++                // private high surrogate – skip it
++                continue;
+                 } else {
+-                    buffer[count] = ch;
++                buffer[idx++] = ch;
+                 }
+-            } else {
+-                count++;
+             }
++        // else skip character, don't increment idx
+         }
++
+         return new String(buffer);
+     }
+-
+     /**
+      * <p>Creates a random string whose length is the number of characters
+      * specified.</p>

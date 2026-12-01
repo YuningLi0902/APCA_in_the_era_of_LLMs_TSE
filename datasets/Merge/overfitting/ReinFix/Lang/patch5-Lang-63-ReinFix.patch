@@ -1,0 +1,52 @@
+--- src/java/org/apache/commons/lang/time/DurationFormatUtils.java	2025-12-21 15:52:04.357000000 +0800
++++ src/java/org/apache/commons/lang/time/DurationFormatUtils.java	2026-01-22 14:25:34.719407177 +0800
+@@ -302,13 +302,10 @@
+             hours += 24;
+             days -= 1;
+         }
++    // Adjusting days based on month boundaries
+         while (days < 0) {
+-            days += 31;
+-//days += 31; // TODO: Need tests to show this is bad and the new code is good.
+-// HEN: It's a tricky subject. Jan 15th to March 10th. If I count days-first it is 
+-// 1 month and 26 days, but if I count month-first then it is 1 month and 23 days.
+-// Also it's contextual - if asked for no M in the format then I should probably 
+-// be doing no calculating here.
++        start.add(Calendar.MONTH, 1);
++        days += start.getActualMaximum(Calendar.DAY_OF_MONTH);
+             months -= 1;
+         }
+         while (months < 0) {
+@@ -359,7 +356,6 @@
+ 
+         return format(tokens, years, months, days, hours, minutes, seconds, milliseconds, padWithZeros);
+     }
+-
+     //-----------------------------------------------------------------------
+     /**
+      * <p>The internal method to do the formatting.</p>
+@@ -433,6 +429,9 @@
+         end.add( field, -1 * difference );
+         int endValue = end.get(field);
+         int startValue = start.get(field);
++
++    if (field == Calendar.MONTH) {
++        // Special handling for month-end boundaries to correct periods properly
+         if (endValue < startValue) {
+             int newdiff = startValue - endValue;
+             end.add( field, newdiff );
+@@ -442,6 +441,14 @@
+         }
+     }
+ 
++    if (endValue < startValue) {
++        int newdiff = startValue - endValue;
++        end.add(field, newdiff);
++        return newdiff;
++    } else {
++        return 0;
++    }
++}
+     static final Object y = "y";
+     static final Object M = "M";
+     static final Object d = "d";

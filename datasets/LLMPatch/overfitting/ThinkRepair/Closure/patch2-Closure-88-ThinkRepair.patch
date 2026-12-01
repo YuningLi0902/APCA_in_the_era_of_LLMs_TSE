@@ -1,0 +1,52 @@
+--- src/com/google/javascript/jscomp/DeadAssignmentsElimination.java	2025-12-17 19:06:20.452000000 +0800
++++ src/com/google/javascript/jscomp/DeadAssignmentsElimination.java	2026-01-22 14:10:13.022389629 +0800
+@@ -324,25 +324,42 @@
+       Node n, String variable) {
+     if (NodeUtil.isName(n) && variable.equals(n.getString())) {
+       if (NodeUtil.isLhs(n, n.getParent())) {
+-        // The expression to which the assignment is made is evaluated before
+-        // the RHS is evaluated (normal left to right evaluation) but the KILL
+-        // occurs after the RHS is evaluated.
++      // The LHS expression is evaluated first but the kill occurs after the RHS evaluation.
++      // Therefore, the variable is not read before being killed here.
+         return VariableLiveness.KILL;
+       } else {
++      // If the variable appears elsewhere (not LHS), it is a read.
+         return VariableLiveness.READ;
+       }
+     }
+ 
+-    // Expressions are evaluated left-right, depth first.
++  // Expressions are evaluated left to right, depth first.
+     for (Node child = n.getFirstChild();
+         child != null; child = child.getNext()) {
+       if (!ControlFlowGraph.isEnteringNewCfgNode(child)) { // Not a FUNCTION
+         VariableLiveness state = isVariableReadBeforeKill(child, variable);
+-        if (state != VariableLiveness.MAYBE_LIVE) {
+-          return state;
++      if (state == VariableLiveness.READ) {
++        // If read found anywhere in evaluation order, return READ immediately.
++        return VariableLiveness.READ;
++      } else if (state == VariableLiveness.KILL) {
++        // Continue searching for READ before returning KILL.
++        // Defer returning KILL in case a READ appears later.
++        // Accumulate KILL state but keep searching.
++        VariableLiveness remaining = VariableLiveness.KILL;
++        // Check subsequent siblings after this child for READ.
++        for (Node sibling = child.getNext(); sibling != null; sibling = sibling.getNext()) {
++          if (!ControlFlowGraph.isEnteringNewCfgNode(sibling)) {
++            VariableLiveness siblingState = isVariableReadBeforeKill(sibling, variable);
++            if (siblingState == VariableLiveness.READ) {
++              return VariableLiveness.READ;
++            } else if (siblingState != VariableLiveness.MAYBE_LIVE) {
++              remaining = siblingState;
+         }
+       }
+     }
+-    return VariableLiveness.MAYBE_LIVE;
++        return remaining;
+   }
+ }
++  }
++  return VariableLiveness.MAYBE_LIVE;
++}}

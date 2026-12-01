@@ -1,0 +1,40 @@
+--- src/com/google/javascript/jscomp/FunctionTypeBuilder.java	2025-12-21 15:50:04.430000000 +0800
++++ src/com/google/javascript/jscomp/FunctionTypeBuilder.java	2026-01-22 14:25:30.489407097 +0800
+@@ -289,12 +289,15 @@
+       }
+ 
+       // Clone any remaining params that aren't in the function literal.
++    while (oldParams.hasNext()) {
++      Node oldParam = oldParams.next();
++      paramBuilder.newParameterFromNode(oldParam);
++    }
+ 
+       parametersNode = paramBuilder.build();
+     }
+     return this;
+   }
+-
+   /**
+    * Infer the return type from JSDocInfo.
+    */
+@@ -480,6 +483,12 @@
+     }
+ 
+     // Copy over any old parameters that aren't in the param list.
++  while (oldParameterType != null) {
++    addParameter(
++        builder, oldParameterType.getJSType(), warnedAboutArgList,
++        oldParameterType.isOptionalArg(), oldParameterType.isVarArgs());
++    oldParameterType = oldParameterType.getNext();
++  }
+ 
+     if (templateTypeName != null && !foundTemplateType) {
+       reportError(TEMPLATE_TYPE_EXPECTED, fnName);
+@@ -492,7 +501,6 @@
+     parametersNode = builder.build();
+     return this;
+   }
+-
+   /**
+    * @return Whether the given param is an optional param.
+    */

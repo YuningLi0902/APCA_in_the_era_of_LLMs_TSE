@@ -1,0 +1,21 @@
+--- src/main/java/org/apache/commons/lang3/text/translate/NumericEntityUnescaper.java	2025-12-17 19:07:49.941000000 +0800
++++ src/main/java/org/apache/commons/lang3/text/translate/NumericEntityUnescaper.java	2026-01-22 14:10:14.458389656 +0800
+@@ -60,9 +60,15 @@
+                 return 0;
+             }
+ 
+-                out.write(entityValue);
+-            return 2 + (end - start) + (isHex ? 1 : 0) + 1;
+-        }
++        // Fixed: handle code points outside BMP properly
++        if (Character.isValidCodePoint(entityValue)) {
++            char[] chars = Character.toChars(entityValue);
++            out.write(chars);
++        } else {
++            // invalid code point, don't write anything
+         return 0;
+     }
++        return (end - index) + 1; // length of entire entity including ';'
+ }
++    return 0;
++}}

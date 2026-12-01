@@ -1,0 +1,47 @@
+--- src/main/java/org/apache/commons/lang3/math/NumberUtils.java	2025-12-17 19:07:37.366000000 +0800
++++ src/main/java/org/apache/commons/lang3/math/NumberUtils.java	2026-01-22 14:10:14.151389650 +0800
+@@ -1329,10 +1329,10 @@
+         // deal with any possible sign up front
+         int start = (chars[0] == '-') ? 1 : 0;
+         if (sz > start + 1) {
+-            if (chars[start] == '0' && chars[start + 1] == 'x') {
++        if (chars[start] == '0' && (chars[start + 1] == 'x' || chars[start + 1] == 'X')) {
+                 int i = start + 2;
+                 if (i == sz) {
+-                    return false; // str == "0x"
++                return false; // str == "0x" or "0X"
+                 }
+                 // checking hex (it can't be anything else)
+                 for (; i < chars.length; i++) {
+@@ -1345,7 +1345,7 @@
+                 return true;
+             }
+         }
+-        sz--; // don't want to loop to the last char, check it afterwords
++    sz--; // don't want to loop to the last char, check it afterwards
+               // for type qualifiers
+         int i = start;
+         // loop to the next to last char or to the last char if we need another digit to
+@@ -1354,7 +1354,6 @@
+             if (chars[i] >= '0' && chars[i] <= '9') {
+                 foundDigit = true;
+                 allowSigns = false;
+-
+             } else if (chars[i] == '.') {
+                 if (hasDecPoint || hasExp) {
+                     // two decimal points or dec in exponent   
+@@ -1410,7 +1409,7 @@
+             if (chars[i] == 'l'
+                 || chars[i] == 'L') {
+                 // not allowing L with an exponent or decimal point
+-                return foundDigit && !hasExp;
++            return foundDigit && !hasExp && !hasDecPoint;
+             }
+             // last character is illegal
+             return false;
+@@ -1419,5 +1418,4 @@
+         // found digit it to make sure weird stuff like '.' and '1E-' doesn't pass
+         return !allowSigns && foundDigit;
+     }
+-    
+ }

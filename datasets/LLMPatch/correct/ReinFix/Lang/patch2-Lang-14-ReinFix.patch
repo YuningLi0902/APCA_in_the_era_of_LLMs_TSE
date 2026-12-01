@@ -1,0 +1,14 @@
+--- src/main/java/org/apache/commons/lang3/StringUtils.java	2025-12-17 19:07:07.959000000 +0800
++++ src/main/java/org/apache/commons/lang3/StringUtils.java	2026-01-22 14:00:31.493378557 +0800
+@@ -785,9 +785,9 @@
+         if (cs1 == null || cs2 == null) {
+             return false;
+         }
+-            return cs1.equals(cs2);
++    // Convert both CharSequences to Strings before comparison to ensure consistency
++    return cs1.toString().equals(cs2.toString()); /* bug is fixed here */
+     }
+-
+     /**
+      * <p>Compares two CharSequences, returning {@code true} if they represent
+      * equal sequences of characters, ignoring case.</p>

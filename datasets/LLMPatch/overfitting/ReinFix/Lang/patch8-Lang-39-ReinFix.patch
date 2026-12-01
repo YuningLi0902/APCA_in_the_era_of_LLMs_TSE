@@ -1,0 +1,78 @@
+--- src/java/org/apache/commons/lang3/StringUtils.java	2025-12-17 19:08:19.781000000 +0800
++++ src/java/org/apache/commons/lang3/StringUtils.java	2026-01-22 14:00:32.541378577 +0800
+@@ -3603,19 +3603,17 @@
+      * @since 2.4
+      */
+     private static String replaceEach(String text, String[] searchList, String[] replacementList, 
+-                                      boolean repeat, int timeToLive) 
+-    {
++                                  boolean repeat, int timeToLive) {
+ 
+         // mchyzer Performance note: This creates very few new objects (one major goal)
+         // let me know if there are performance requests, we can create a harness to measure
+ 
+         if (text == null || text.length() == 0 || searchList == null || 
+-            searchList.length == 0 || replacementList == null || replacementList.length == 0) 
+-        {
++        searchList.length == 0 || replacementList == null || replacementList.length == 0) {
+             return text;
+         }
+ 
+-        // if recursing, this shouldnt be less than 0
++    // if recursing, this shouldn't be less than 0
+         if (timeToLive < 0) {
+             throw new IllegalStateException("TimeToLive of " + timeToLive + " is less than 0: " + text);
+         }
+@@ -3623,7 +3621,7 @@
+         int searchLength = searchList.length;
+         int replacementLength = replacementList.length;
+ 
+-        // make sure lengths are ok, these need to be equal
++    // make sure lengths are okay, these need to be equal
+         if (searchLength != replacementLength) {
+             throw new IllegalArgumentException("Search and Replace array lengths don't match: "
+                 + searchLength
+@@ -3643,8 +3641,7 @@
+         // NOTE: logic duplicated below START
+         for (int i = 0; i < searchLength; i++) {
+             if (noMoreMatchesForReplIndex[i] || searchList[i] == null || 
+-                searchList[i].length() == 0 || replacementList[i] == null) 
+-            {
++            searchList[i].length() == 0 || replacementList[i] == null) {
+                 continue;
+             }
+             tempIndex = text.indexOf(searchList[i]);
+@@ -3668,11 +3665,14 @@
+ 
+         int start = 0;
+ 
+-        // get a good guess on the size of the result buffer so it doesnt have to double if it goes over a bit
++    // get a good guess on the size of the result buffer so it doesn't have to double if it goes over a bit
+         int increase = 0;
+ 
+         // count the replacement text elements that are larger than their corresponding text being replaced
+         for (int i = 0; i < searchList.length; i++) {
++        if (replacementList[i] == null) {
++            continue;
++        }
+             int greater = replacementList[i].length() - searchList[i].length();
+             if (greater > 0) {
+                 increase += 3 * greater; // assume 3 matches
+@@ -3699,8 +3699,7 @@
+             // NOTE: logic mostly duplicated above START
+             for (int i = 0; i < searchLength; i++) {
+                 if (noMoreMatchesForReplIndex[i] || searchList[i] == null || 
+-                    searchList[i].length() == 0 || replacementList[i] == null) 
+-                {
++                searchList[i].length() == 0 || replacementList[i] == null) {
+                     continue;
+                 }
+                 tempIndex = text.indexOf(searchList[i], start);
+@@ -3729,7 +3728,6 @@
+ 
+         return replaceEach(result, searchList, replacementList, repeat, timeToLive - 1);
+     }
+-
+     // Replace, character based
+     //-----------------------------------------------------------------------
+     /**

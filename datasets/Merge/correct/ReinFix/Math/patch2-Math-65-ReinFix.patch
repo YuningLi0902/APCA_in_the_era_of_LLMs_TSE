@@ -1,0 +1,28 @@
+--- src/main/java/org/apache/commons/math/optimization/general/AbstractLeastSquaresOptimizer.java	2025-12-21 15:53:16.663000000 +0800
++++ src/main/java/org/apache/commons/math/optimization/general/AbstractLeastSquaresOptimizer.java	2026-01-22 14:25:36.018407202 +0800
+@@ -240,11 +240,10 @@
+         double criterion = 0;
+         for (int i = 0; i < rows; ++i) {
+             final double residual = residuals[i];
+-            criterion += residual * residual * residualsWeights[i];
++        criterion += residual * residualsWeights[i] * residual; // Corrected formula
+         }
+         return Math.sqrt(criterion / rows);
+     }
+-
+     /**
+      * Get a Chi-Square-like value assuming the N residuals follow N
+      * distinct normal distributions centered on 0 and whose variances are
+@@ -255,11 +254,10 @@
+         double chiSquare = 0;
+         for (int i = 0; i < rows; ++i) {
+             final double residual = residuals[i];
+-            chiSquare += residual * residual / residualsWeights[i];
++        chiSquare += residual * residual * residualsWeights[i]; // Corrected weights usage
+         }
+         return chiSquare;
+     }
+-
+     /**
+      * Get the covariance matrix of optimized parameters.
+      * @return covariance matrix

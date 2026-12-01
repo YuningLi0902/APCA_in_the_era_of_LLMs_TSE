@@ -1,0 +1,20 @@
+--- src/java/org/apache/commons/math/fraction/Fraction.java	2025-12-17 19:14:55.973000000 +0800
++++ src/java/org/apache/commons/math/fraction/Fraction.java	2026-01-22 14:00:35.112378626 +0800
+@@ -256,11 +256,13 @@
+      *         than <tt>object</tt>, 0 if they are equal.
+      */
+     public int compareTo(Fraction object) {
+-        double nOd = doubleValue();
+-        double dOn = object.doubleValue();
+-        return (nOd < dOn) ? -1 : ((nOd > dOn) ? +1 : 0);
++    if (object == null) {
++        throw new NullPointerException("The object to compare to is null");
++    }
++    long nOd = (long) this.numerator * object.denominator;
++    long dOn = (long) object.numerator * this.denominator;
++    return Long.compare(nOd, dOn);
+     }
+-    
+     /**
+      * Gets the fraction as a <tt>double</tt>. This calculates the fraction as
+      * the numerator divided by denominator.

@@ -1,0 +1,56 @@
+--- src/main/java/org/apache/commons/math3/util/MathArrays.java	2025-12-17 19:11:25.622000000 +0800
++++ src/main/java/org/apache/commons/math3/util/MathArrays.java	2026-01-22 14:10:17.186389708 +0800
+@@ -818,8 +818,15 @@
+             throw new DimensionMismatchException(len, b.length);
+         }
+ 
+-            // Revert to scalar multiplication.
++    if (len == 0) {
++        return 0.0;
++    }
++
++    if (len == 1) {
++        return a[0] * b[0];
++    }
+ 
++    // Arrays to hold high parts of products, and a variable for sum of low parts
+         final double[] prodHigh = new double[len];
+         double prodLowSum = 0;
+ 
+@@ -833,6 +840,7 @@
+             final double cb = SPLIT_FACTOR * bi;
+             final double bHigh = cb - (cb - bi);
+             final double bLow = bi - bHigh;
++
+             prodHigh[i] = ai * bi;
+             final double prodLow = aLow * bLow - (((prodHigh[i] -
+                                                     aHigh * bHigh) -
+@@ -841,16 +849,13 @@
+             prodLowSum += prodLow;
+         }
+ 
+-
+-        final double prodHighCur = prodHigh[0];
+-        double prodHighNext = prodHigh[1];
+-        double sHighPrev = prodHighCur + prodHighNext;
+-        double sPrime = sHighPrev - prodHighNext;
+-        double sLowSum = (prodHighNext - (sHighPrev - sPrime)) + (prodHighCur - sPrime);
++    double sHighPrev = prodHigh[0] + prodHigh[1];
++    double sPrime = sHighPrev - prodHigh[1];
++    double sLowSum = (prodHigh[1] - (sHighPrev - sPrime)) + (prodHigh[0] - sPrime);
+ 
+         final int lenMinusOne = len - 1;
+         for (int i = 1; i < lenMinusOne; i++) {
+-            prodHighNext = prodHigh[i + 1];
++        final double prodHighNext = prodHigh[i + 1];
+             final double sHighCur = sHighPrev + prodHighNext;
+             sPrime = sHighCur - prodHighNext;
+             sLowSum += (prodHighNext - (sHighCur - sPrime)) + (sHighPrev - sPrime);
+@@ -870,7 +875,6 @@
+ 
+         return result;
+     }
+-
+     /**
+      * Compute a linear combination accurately.
+      * <p>

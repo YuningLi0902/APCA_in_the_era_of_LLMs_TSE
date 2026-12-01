@@ -1,0 +1,81 @@
+--- src/main/java/org/apache/commons/math3/linear/OpenMapRealVector.java	2025-12-21 15:52:34.252000000 +0800
++++ src/main/java/org/apache/commons/math3/linear/OpenMapRealVector.java	2026-01-22 14:25:35.315407189 +0800
+@@ -341,39 +341,62 @@
+     public OpenMapRealVector ebeDivide(RealVector v) {
+         checkVectorDimensions(v.getDimension());
+         OpenMapRealVector res = new OpenMapRealVector(this);
+-        /*
+-         * MATH-803: it is not sufficient to loop through non zero entries of
+-         * this only. Indeed, if this[i] = 0d and v[i] = 0d, then
+-         * this[i] / v[i] = NaN, and not 0d.
+-         */
++
++    // Handle zero/zero case separately
++    for (int i = 0; i < this.getDimension(); i++) {
++        double entry1 = this.getEntry(i);
++        double entry2 = v.getEntry(i);
++        if (entry1 == 0.0 && entry2 == 0.0) {
++            res.setEntry(i, Double.NaN);
++        }
++    }
++
+         Iterator iter = entries.iterator();
+         while (iter.hasNext()) {
+             iter.advance();
+-            res.setEntry(iter.key(), iter.value() / v.getEntry(iter.key()));
++        int key = iter.key();
++        double value = iter.value();
++        double divValue = v.getEntry(key);
++
++        if (!(value == 0.0 && divValue == 0.0)) {
++            res.setEntry(key, value / divValue);
++        }
+         }
+         return res;
+     }
+-
+     /** {@inheritDoc} */
+     @Override
+     public OpenMapRealVector ebeMultiply(RealVector v) {
+         checkVectorDimensions(v.getDimension());
+         OpenMapRealVector res = new OpenMapRealVector(this);
++
+         Iterator iter = entries.iterator();
+         while (iter.hasNext()) {
+             iter.advance();
+-            res.setEntry(iter.key(), iter.value() * v.getEntry(iter.key()));
++        int key = iter.key();
++        double value = iter.value();
++        double mulValue = v.getEntry(key);
++
++        // Handle special cases where result should be NaN or Infinity
++        if (value == 0.0 && (Double.isNaN(mulValue) || Double.isInfinite(mulValue))) {
++            res.setEntry(key, Double.NaN);
++        } else {
++            res.setEntry(key, value * mulValue);
+         }
+-        /*
+-         * MATH-803: the above loop assumes that 0d * x  = 0d for any double x,
+-         * which allows to consider only the non-zero entries of this. However,
+-         * this fails if this[i] == 0d and (v[i] = NaN or v[i] = Infinity).
+-         *
+-         * These special cases are handled below.
+-         */
+-        return res;
+     }
+ 
++    // Additional handling for zero entries in this vector
++    for (int i = 0; i < this.getDimension(); i++) {
++        if (!res.entries.containsKey(i)) {
++            double mulValue = v.getEntry(i);
++            if (Double.isNaN(mulValue) || Double.isInfinite(mulValue)) {
++                res.setEntry(i, Double.NaN);
++            }
++        }
++    }
++
++    return res;
++}
+     /** {@inheritDoc} */
+     @Override
+     public OpenMapRealVector getSubVector(int index, int n) {

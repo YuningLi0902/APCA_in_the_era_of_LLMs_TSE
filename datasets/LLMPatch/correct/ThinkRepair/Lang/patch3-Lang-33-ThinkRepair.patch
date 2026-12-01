@@ -1,0 +1,18 @@
+--- src/main/java/org/apache/commons/lang3/ClassUtils.java	2025-12-17 19:08:06.957000000 +0800
++++ src/main/java/org/apache/commons/lang3/ClassUtils.java	2026-01-22 14:10:14.951389666 +0800
+@@ -907,11 +907,14 @@
+         }
+         Class<?>[] classes = new Class[array.length];
+         for (int i = 0; i < array.length; i++) {
++        if (array[i] == null) {
++            classes[i] = null;
++        } else {
+             classes[i] = array[i].getClass();
+         }
++    }
+         return classes;
+     }
+-
+     // Short canonical name
+     // ----------------------------------------------------------------------
+     /**

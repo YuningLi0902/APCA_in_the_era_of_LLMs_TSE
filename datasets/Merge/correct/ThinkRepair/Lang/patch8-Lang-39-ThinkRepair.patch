@@ -1,0 +1,34 @@
+--- src/java/org/apache/commons/lang3/StringUtils.java	2025-12-17 19:08:19.781000000 +0800
++++ src/java/org/apache/commons/lang3/StringUtils.java	2026-01-22 14:10:15.174389670 +0800
+@@ -3673,11 +3673,13 @@
+ 
+         // count the replacement text elements that are larger than their corresponding text being replaced
+         for (int i = 0; i < searchList.length; i++) {
+-            int greater = replacementList[i].length() - searchList[i].length();
++        if (searchList[i] != null && replacementList[i] != null) {
++            int greater = replacementList[i].length() - searchList[i].length(); // Fixed Line: added null checks
+             if (greater > 0) {
+                 increase += 3 * greater; // assume 3 matches
+             }
+         }
++    }
+         // have upper-bound at 20% increase, then let Java take over
+         increase = Math.min(increase, text.length() / 5);
+ 
+@@ -3690,7 +3692,7 @@
+             }
+             buf.append(replacementList[replaceIndex]);
+ 
+-            start = textIndex + searchList[replaceIndex].length();
++        start = textIndex + (searchList[replaceIndex] == null ? 0 : searchList[replaceIndex].length());
+ 
+             textIndex = -1;
+             replaceIndex = -1;
+@@ -3729,7 +3731,6 @@
+ 
+         return replaceEach(result, searchList, replacementList, repeat, timeToLive - 1);
+     }
+-
+     // Replace, character based
+     //-----------------------------------------------------------------------
+     /**

@@ -1,0 +1,58 @@
+--- src/java/org/apache/commons/lang/Entities.java	2025-12-21 15:52:00.211000000 +0800
++++ src/java/org/apache/commons/lang/Entities.java	2026-01-22 14:25:34.505407173 +0800
+@@ -843,10 +843,13 @@
+                         char charAt1 = entityName.charAt(1);
+                         try {
+                             if (charAt1 == 'x' || charAt1=='X') {
+-                                entityValue = Integer.valueOf(entityName.substring(2), 16).intValue();
++                                entityValue = Integer.parseInt(entityName.substring(2), 16);
+                             } else {
+                                 entityValue = Integer.parseInt(entityName.substring(1));
+                             }
++                            if (entityValue > Character.MAX_CODE_POINT) {
++                                entityValue = -1; // handle overflow case
++                            }
+                         } catch (NumberFormatException ex) {
+                             entityValue = -1;
+                         }
+@@ -859,7 +862,7 @@
+                     buf.append(entityName);
+                     buf.append(';');
+                 } else {
+-                    buf.append((char) (entityValue));
++                    buf.append((char) entityValue);
+                 }
+                 i = semi;
+             } else {
+@@ -868,7 +871,6 @@
+         }
+         return buf.toString();
+     }
+-
+     /**
+      * <p>Unescapes the escaped entities in the <code>String</code> passed and
+      * writes the result to the <code>Writer</code> passed.</p>
+@@ -917,12 +919,17 @@
+                                     case 'X' :
+                                     case 'x' : {
+                                         entityValue = Integer.parseInt(entityContent.substring(2), 16);
++                                        break;
+                                     }
+                                     default : {
+                                         entityValue = Integer.parseInt(entityContent.substring(1), 10);
+                                     }
+                                 }
++                                if (entityValue > Character.MAX_CODE_POINT) {
++                                    entityValue = -1; // handle overflow case
++                                }
+                             } catch (NumberFormatException e) {
++                                entityValue = -1;
+                             }
+                         }
+                     } else { //escaped value content is an entity name
+@@ -943,5 +950,4 @@
+             }
+         }
+     }
+-    
+ }

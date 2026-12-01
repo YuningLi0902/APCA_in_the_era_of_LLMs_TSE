@@ -1,0 +1,20 @@
+--- src/java/org/apache/commons/lang3/time/FastDateFormat.java	2025-12-17 19:08:15.478000000 +0800
++++ src/java/org/apache/commons/lang3/time/FastDateFormat.java	2026-01-22 14:10:14.966389666 +0800
+@@ -869,12 +869,14 @@
+      */
+     public StringBuffer format(Calendar calendar, StringBuffer buf) {
+         if (mTimeZoneForced) {
+-            calendar = (Calendar) calendar.clone();
+-            calendar.setTimeZone(mTimeZone);
++        // Create a new GregorianCalendar with mTimeZone to avoid mutating the original calendar
++        Calendar newCal = new GregorianCalendar(mTimeZone);
++        newCal.setLenient(calendar.isLenient());
++        newCal.setTimeInMillis(calendar.getTimeInMillis());
++        calendar = newCal;
+         }
+         return applyRules(calendar, buf);
+     }
+-
+     /**
+      * <p>Performs the formatting by applying the rules to the
+      * specified calendar.</p>

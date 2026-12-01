@@ -1,0 +1,29 @@
+--- src/java/org/apache/commons/lang/Entities.java	2025-12-17 19:08:32.719000000 +0800
++++ src/java/org/apache/commons/lang/Entities.java	2026-01-22 14:10:15.406389674 +0800
+@@ -825,8 +825,16 @@
+     public void escape(Writer writer, String str) throws IOException {
+         int len = str.length();
+         for (int i = 0; i < len; i++) {
+-            char c = str.charAt(i);
+-            String entityName = this.entityName(c);
++        int c = str.codePointAt(i);
++        String entityName;
++        if (Character.isSupplementaryCodePoint(c)) {
++            char[] chars = Character.toChars(c);
++            entityName = this.entityName(chars[0]);
++            // advance index by 1 extra since codePointAt reads surrogate pair
++            i++;
++        } else {
++            entityName = this.entityName((char) c);
++        }
+             if (entityName == null) {
+                 if (c > 0x7F) {
+                     writer.write("&#");
+@@ -842,7 +850,6 @@
+             }
+         }
+     }
+-
+     /**
+      * <p>
+      * Unescapes the entities in a <code>String</code>.

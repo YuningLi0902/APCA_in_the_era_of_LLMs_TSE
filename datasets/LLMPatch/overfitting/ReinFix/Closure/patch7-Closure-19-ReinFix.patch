@@ -1,0 +1,28 @@
+--- src/com/google/javascript/jscomp/type/ChainableReverseAbstractInterpreter.java	2025-12-17 19:03:08.445000000 +0800
++++ src/com/google/javascript/jscomp/type/ChainableReverseAbstractInterpreter.java	2026-01-22 14:00:30.411378536 +0800
+@@ -169,14 +169,21 @@
+         scope.inferQualifiedSlot(node, qualifiedName, origType, type);
+         break;
+ 
+-        // "this" references aren't currently modeled in the CFG.
++    case Token.THIS:
++      // Handle 'this' reference properly
++      JSType thisType = node.getJSType();
++      thisType = thisType == null ? getNativeType(UNKNOWN_TYPE) : thisType;
++      scope.inferSlotType("this", thisType);
++      break;
+ 
++    // "this" references aren't currently modeled in the CFG.
+       default:
+-        throw new IllegalArgumentException("Node cannot be refined. \n" +
+-            node.toStringTree());
++      String message = "Node cannot be refined. \n" + node.toStringTree();
++      // Log or print the message for debugging without stopping execution abruptly.
++      System.err.println(message);
++      break;
+     }
+   }
+-
+   /**
+    * @see #getRestrictedWithoutUndefined(JSType)
+    */

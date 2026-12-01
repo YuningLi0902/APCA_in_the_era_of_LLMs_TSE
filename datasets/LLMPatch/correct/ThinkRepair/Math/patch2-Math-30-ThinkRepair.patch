@@ -1,0 +1,22 @@
+--- src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java	2025-12-17 19:11:30.193000000 +0800
++++ src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java	2026-01-22 14:10:17.445389713 +0800
+@@ -170,7 +170,7 @@
+                                              final int n2)
+         throws ConvergenceException, MaxCountExceededException {
+ 
+-        final int n1n2prod = n1 * n2;
++    final double n1n2prod = (double) n1 * n2; // Fixed Line: cast to double for correct floating-point calculation
+ 
+         // http://en.wikipedia.org/wiki/Mann%E2%80%93Whitney_U#Normal_approximation
+         final double EU = n1n2prod / 2.0;
+@@ -180,9 +180,8 @@
+ 
+         final NormalDistribution standardNormal = new NormalDistribution(0, 1);
+ 
+-        return 2 * standardNormal.cumulativeProbability(z);
++    return 2 * standardNormal.cumulativeProbability(-Math.abs(z)); // Fixed to two-tailed p-value by using -|z|
+     }
+-
+     /**
+      * Returns the asymptotic <i>observed significance level</i>, or <a href=
+      * "http://www.cas.lancs.ac.uk/glossary_v1.1/hyptest.html#pvalue">

@@ -1,0 +1,30 @@
+--- src/main/java/org/apache/commons/math/stat/correlation/PearsonsCorrelation.java	2025-12-17 19:13:31.414000000 +0800
++++ src/main/java/org/apache/commons/math/stat/correlation/PearsonsCorrelation.java	2026-01-22 14:10:18.530389734 +0800
+@@ -167,15 +167,24 @@
+                     out[i][j] = 0d;
+                 } else {
+                     double r = correlationMatrix.getEntry(i, j);
+-                    double t = Math.abs(r * Math.sqrt((nObs - 2)/(1 - r * r)));
+-                    out[i][j] = 2 * (1 - tDistribution.cumulativeProbability(t));
++                double denom = 1.0 - r * r;
++                if (denom <= 0) {
++                    out[i][j] = 0d;
++                    continue;
++                }
++                double t = r * Math.sqrt((nObs - 2) / denom);
++                // Calculate two-tailed p-value correctly:
++                double pValue = 2.0 * tDistribution.cumulativeProbability(-Math.abs(t));
++                if (pValue > 1.0) {
++                    pValue = 1.0;
++                }
++                out[i][j] = pValue;
+                 }
+             }
+         }
+         return new BlockRealMatrix(out);
+     }
+ 
+-
+     /**
+      * Computes the correlation matrix for the columns of the
+      * input matrix.

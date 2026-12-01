@@ -1,0 +1,28 @@
+--- src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java	2025-12-17 19:10:49.305000000 +0800
++++ src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java	2026-01-22 14:10:16.906389703 +0800
+@@ -918,10 +918,22 @@
+          * @return the original objective variables, possibly repaired.
+          */
+         public double[] repairAndDecode(final double[] x) {
+-            return
+-                decode(x);
++    // Defensive copy of input array
++    final double[] repaired = new double[x.length];
++    for (int i = 0; i < x.length; i++) {
++        double value = x[i];
++        if (Double.isNaN(value)) {
++            repaired[i] = 0.0;  // Replace NaN with 0
++        } else if (value > 1.0) {
++            repaired[i] = 1.0;  // Clamp values > 1.0 to 1.0
++        } else if (value < 0.0) {
++            repaired[i] = 0.0;  // Clamp values < 0.0 to 0.0
++        } else {
++            repaired[i] = value;
++        }
++    }
++    return decode(repaired);
+         }
+-
+         /**
+          * @param x Normalized objective variables.
+          * @return the original objective variables.

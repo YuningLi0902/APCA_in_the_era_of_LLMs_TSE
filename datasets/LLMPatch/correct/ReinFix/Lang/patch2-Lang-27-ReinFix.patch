@@ -1,0 +1,55 @@
+--- src/main/java/org/apache/commons/lang3/math/NumberUtils.java	2025-12-17 19:07:45.667000000 +0800
++++ src/main/java/org/apache/commons/lang3/math/NumberUtils.java	2026-01-22 14:00:32.040378567 +0800
+@@ -471,10 +471,12 @@
+         String dec;
+         String exp;
+         int decPos = str.indexOf('.');
+-        int expPos = str.indexOf('e') + str.indexOf('E') + 1;
++    int expPos = str.indexOf('e');
++    if (expPos == -1) {
++        expPos = str.indexOf('E');
++    }
+ 
+         if (decPos > -1) {
+-
+             if (expPos > -1) {
+                 if (expPos < decPos) {
+                     throw new NumberFormatException(str + " is not a valid number.");
+@@ -513,7 +515,6 @@
+                             //Too big for a long
+                         }
+                         return createBigInteger(numeric);
+-
+                     }
+                     throw new NumberFormatException(str + " is not a valid number.");
+                 case 'f' :
+@@ -525,7 +526,6 @@
+                             //has non-zeros in it, then float does not have the precision we want
+                             return f;
+                         }
+-
+                     } catch (NumberFormatException nfe) {
+                         // ignore the bad number
+                     }
+@@ -548,7 +548,6 @@
+                     //$FALL-THROUGH$
+                 default :
+                     throw new NumberFormatException(str + " is not a valid number.");
+-
+             }
+         } else {
+             //User doesn't have a preference on the return type, so let's start
+@@ -591,13 +590,10 @@
+                 } catch (NumberFormatException nfe) {
+                     // ignore the bad number
+                 }
+-
+                 return createBigDecimal(str);
+-
+             }
+         }
+     }
+-
+     /**
+      * <p>Utility method for {@link #createNumber(java.lang.String)}.</p>
+      *

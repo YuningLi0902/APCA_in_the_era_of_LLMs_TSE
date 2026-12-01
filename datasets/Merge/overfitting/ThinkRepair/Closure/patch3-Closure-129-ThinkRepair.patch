@@ -1,0 +1,20 @@
+--- src/com/google/javascript/jscomp/PrepareAst.java	2025-12-17 19:02:30.430000000 +0800
++++ src/com/google/javascript/jscomp/PrepareAst.java	2026-01-22 14:10:11.611389602 +0800
+@@ -163,8 +163,7 @@
+       Node first = n.getFirstChild();
+ 
+       // ignore cast nodes.
+-
+-      if (!NodeUtil.isGet(first)) {
++  if (!NodeUtil.isGet(first) && !first.isCast()) {
+         n.putBooleanProp(Node.FREE_CALL, true);
+       }
+ 
+@@ -175,7 +174,6 @@
+         first.putBooleanProp(Node.DIRECT_EVAL, true);
+       }
+     }
+-
+     /**
+      * Translate dispatcher info into the property expected node.
+      */

@@ -1,0 +1,79 @@
+--- src/java/org/apache/commons/lang/math/NumberUtils.java	2025-12-17 19:09:27.817000000 +0800
++++ src/java/org/apache/commons/lang/math/NumberUtils.java	2026-01-22 14:00:33.077378587 +0800
+@@ -419,7 +419,6 @@
+         int expPos = str.indexOf('e') + str.indexOf('E') + 1;
+ 
+         if (decPos > -1) {
+-
+             if (expPos > -1) {
+                 if (expPos < decPos) {
+                     throw new NumberFormatException(str + " is not a valid number.");
+@@ -449,17 +448,13 @@
+             switch (lastChar) {
+                 case 'l' :
+                 case 'L' :
+-                    if (dec == null
+-                        && exp == null
+-                        && isDigits(numeric.substring(1))
+-                        && (numeric.charAt(0) == '-' || Character.isDigit(numeric.charAt(0)))) {
++                if (dec == null && exp == null && isValidLongLiteral(numeric)) {
+                         try {
+                             return createLong(numeric);
+                         } catch (NumberFormatException nfe) {
+                             //Too big for a long
+                         }
+                         return createBigInteger(numeric);
+-
+                     }
+                     throw new NumberFormatException(str + " is not a valid number.");
+                 case 'f' :
+@@ -471,7 +466,6 @@
+                             //has non-zeros in it, then float does not have the precision we want
+                             return f;
+                         }
+-
+                     } catch (NumberFormatException nfe) {
+                         // ignore the bad number
+                     }
+@@ -494,7 +488,6 @@
+                     //Fall through
+                 default :
+                     throw new NumberFormatException(str + " is not a valid number.");
+-
+             }
+         } else {
+             //User doesn't have a preference on the return type, so let's start
+@@ -517,7 +510,6 @@
+                     // ignore the bad number
+                 }
+                 return createBigInteger(str);
+-
+             } else {
+                 //Must be a float,double,BigDec
+                 boolean allZeros = isAllZeros(mant) && isAllZeros(exp);
+@@ -537,13 +529,23 @@
+                 } catch (NumberFormatException nfe) {
+                     // ignore the bad number
+                 }
+-
+                 return createBigDecimal(str);
+-
+             }
+         }
+     }
+ 
++private static boolean isValidLongLiteral(String str) {
++    if (str == null || str.isEmpty()) {
++        return false;
++    }
++    int start = (str.charAt(0) == '-') ? 1 : 0;
++    for (int i = start; i < str.length(); i++) {
++        if (!Character.isDigit(str.charAt(i))) {
++            return false;
++        }
++    }
++    return true;
++}
+     /**
+      * <p>Utility method for {@link #createNumber(java.lang.String)}.</p>
+      *

@@ -1,0 +1,24 @@
+--- src/java/org/apache/commons/lang/text/StrBuilder.java	2025-12-17 19:09:32.008000000 +0800
++++ src/java/org/apache/commons/lang/text/StrBuilder.java	2026-01-22 14:00:33.215378590 +0800
+@@ -877,11 +877,11 @@
+      */
+     public StrBuilder appendFixedWidthPadRight(Object obj, int width, char padChar) {
+         if (width > 0) {
+-            ensureCapacity(size + width);
+             String str = (obj == null ? getNullText() : obj.toString());
+             int strLen = str.length();
++        ensureCapacity(size + width); // Ensure sufficient capacity before copying characters
+             if (strLen >= width) {
+-                str.getChars(0, strLen, buffer, size);
++            str.getChars(0, width, buffer, size); // Only copy up to 'width' characters
+             } else {
+                 int padLen = width - strLen;
+                 str.getChars(0, strLen, buffer, size);
+@@ -893,7 +893,6 @@
+         }
+         return this;
+     }
+-
+     /**
+      * Appends an object to the builder padding on the right to a fixed length.
+      * The <code>String.valueOf</code> of the <code>int</code> value is used.

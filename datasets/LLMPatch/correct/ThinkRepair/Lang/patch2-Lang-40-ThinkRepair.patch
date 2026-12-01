@@ -1,0 +1,20 @@
+--- src/java/org/apache/commons/lang/StringUtils.java	2025-12-17 19:08:28.601000000 +0800
++++ src/java/org/apache/commons/lang/StringUtils.java	2026-01-22 14:10:15.194389670 +0800
+@@ -1045,9 +1045,15 @@
+         if (str == null || searchStr == null) {
+             return false;
+         }
+-        return contains(str.toUpperCase(), searchStr.toUpperCase());
++    final int len = searchStr.length();
++    final int max = str.length() - len;
++    for (int i = 0; i <= max; i++) {
++        if (str.regionMatches(true, i, searchStr, 0, len)) {
++            return true;
++        }
++    }
++    return false;
+     }
+-
+     // IndexOfAny chars
+     //-----------------------------------------------------------------------
+     /**

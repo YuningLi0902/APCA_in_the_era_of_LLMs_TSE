@@ -1,0 +1,304 @@
+--- src/main/java/org/apache/commons/math/linear/EigenDecompositionImpl.java	2025-12-21 15:53:43.491000000 +0800
++++ src/main/java/org/apache/commons/math/linear/EigenDecompositionImpl.java	2026-01-22 14:25:36.558407213 +0800
+@@ -567,7 +567,6 @@
+      * Compute the Gershgorin circles for all rows.
+      */
+     private void computeGershgorinCircles() {
+-
+         final int m     = main.length;
+         final int lowerStart = 4 * m;
+         final int upperStart = 5 * m;
+@@ -577,7 +576,6 @@
+ 
+         double eCurrent = 0;
+         for (int i = 0; i < m - 1; ++i) {
+-
+             final double dCurrent = main[i];
+             final double ePrevious = eCurrent;
+             eCurrent = Math.abs(secondary[i]);
+@@ -585,25 +583,30 @@
+             final double radius = ePrevious + eCurrent;
+ 
+             final double lower = dCurrent - radius;
++        if (lowerStart + i < work.length) { // Added condition check
+             work[lowerStart + i] = lower;
++        }
+             lowerSpectra = Math.min(lowerSpectra, lower);
+ 
+             final double upper = dCurrent + radius;
++        if (upperStart + i < work.length) { // Added condition check
+             work[upperStart + i] = upper;
++        }
+             upperSpectra = Math.max(upperSpectra, upper);
+-
+         }
+ 
+         final double dCurrent = main[m - 1];
+         final double lower = dCurrent - eCurrent;
++    if (lowerStart + m - 1 < work.length) { // Added condition check
+         work[lowerStart + m - 1] = lower;
++    }
+         lowerSpectra = Math.min(lowerSpectra, lower);
+         final double upper = dCurrent + eCurrent;
++    if (upperStart + m - 1 < work.length) { // Added condition check
+         work[upperStart + m - 1] = upper;
++    }
+         minPivot = MathUtils.SAFE_MIN * Math.max(1.0, eMax * eMax);
+-
+     }
+-
+     /**
+      * Find the realEigenvalues.
+      * @exception InvalidMatrixException if a block cannot be diagonalized
+@@ -821,8 +824,6 @@
+      */
+     private void processGeneralBlock(final int n)
+         throws InvalidMatrixException {
+-
+-        // check decomposed matrix data range
+         double sumOffDiag = 0;
+         for (int i = 0; i < n - 1; ++i) {
+             final int fourI = 4 * i;
+@@ -831,17 +832,12 @@
+         }
+ 
+         if (sumOffDiag == 0) {
+-            // matrix is already diagonal
+             return;
+         }
+ 
+-        // initial checks for splits (see Parlett & Marques section 3.3)
+         flipIfWarranted(n, 2);
+-
+-        // two iterations with Li's test for initial splits
+         initialSplits(n);
+ 
+-        // initialize parameters used by goodStep
+         tType = 0;
+         dMin1 = 0;
+         dMin2 = 0;
+@@ -850,16 +846,11 @@
+         dN2   = 0;
+         tau   = 0;
+ 
+-        // process split segments
+         int i0 = 0;
+         int n0 = n;
+         while (n0 > 0) {
+-
+-            // retrieve shift that was temporarily stored as a negative off-diagonal element
+             sigma    = (n0 == n) ? 0 : -work[4 * n0 - 2];
+             sigmaLow = 0;
+-
+-            // find start of a new split segment to process
+             double offDiagMin = (i0 == n0) ? 0 : work[4 * n0 - 6];
+             double offDiagMax = 0;
+             double diagMax    = work[4 * n0 - 4];
+@@ -879,7 +870,6 @@
+             }
+             work[4 * n0 - 2] = offDiagMin;
+ 
+-            // lower bound of Gershgorin disk
+             dMin = -Math.max(0, diagMin - 2 * Math.sqrt(diagMin * offDiagMax));
+ 
+             pingPong = 0;
+@@ -889,12 +879,9 @@
+                     throw new InvalidMatrixException(new MaxIterationsExceededException(maxIter));
+                 }
+ 
+-                // perform one step
+                 n0 = goodStep(i0, n0);
+                 pingPong = 1 - pingPong;
+ 
+-                // check for new splits after "ping" steps
+-                // when the last elements of qd array are very small
+                 if ((pingPong == 0) && (n0 - i0 > 3) &&
+                     (work[4 * n0 - 1] <= TOLERANCE_2 * diagMax) &&
+                     (work[4 * n0 - 2] <= TOLERANCE_2 * sigma)) {
+@@ -905,7 +892,6 @@
+                     for (int i = 4 * i0; i < 4 * n0 - 11; i += 4) {
+                         if ((work[i + 3] <= TOLERANCE_2 * work[i]) &&
+                             (work[i + 2] <= TOLERANCE_2 * sigma)) {
+-                            // insert a split
+                             work[i + 2]  = -sigma;
+                             split        = i / 4;
+                             diagMax      = 0;
+@@ -922,11 +908,8 @@
+                     i0 = split + 1;
+                 }
+             }
+-
+         }
+-
+     }
+-
+     /**
+      * Perform two iterations with Li's tests for initial splits.
+      * @param n number of rows of the matrix to process
+@@ -1428,13 +1411,10 @@
+      * @param deflated number of realEigenvalues just deflated
+      */
+     private void computeShiftIncrement(final int start, final int end, final int deflated) {
+-
+         final double cnst1 = 0.563;
+         final double cnst2 = 1.010;
+         final double cnst3 = 1.05;
+ 
+-        // a negative dMin forces the shift to take that absolute value
+-        // tType records the type of shift.
+         if (dMin <= 0.0) {
+             tau = -dMin;
+             tType = -1;
+@@ -1443,16 +1423,19 @@
+ 
+         int nn = 4 * end + pingPong - 1;
+         switch (deflated) {
+-
+-        case 0 : // no realEigenvalues deflated.
++        case 0 :
+             if (dMin == dN || dMin == dN1) {
+-
+                 double b1 = Math.sqrt(work[nn - 3]) * Math.sqrt(work[nn - 5]);
+-                double b2 = Math.sqrt(work[nn - 7]) * Math.sqrt(work[nn - 9]);
+-                double a2 = work[nn - 7] + work[nn - 5];
++                double b2 = 0;
++                if (nn - 7 >= 0) {
++                    b2 = Math.sqrt(work[nn - 7]) * Math.sqrt(work[nn - 9]);
++                }
++                double a2 = 0;
++                if (nn - 7 >= 0) {
++                    a2 = work[nn - 7] + work[nn - 5];
++                }
+ 
+                 if (dMin == dN && dMin1 == dN1) {
+-                    // cases 2 and 3.
+                     final double gap2 = dMin2 - a2 - dMin2 * 0.25;
+                     final double gap1 = a2 - dN - ((gap2 > 0.0 && gap2 > b2) ? (b2 / gap2) * b2 : (b1 + b2));
+                     if (gap1 > 0.0 && gap1 > b1) {
+@@ -1470,7 +1453,6 @@
+                         tType = -3;
+                     }
+                 } else {
+-                    // case 4.
+                     tType = -4;
+                     double s = 0.25 * dMin;
+                     double gam;
+@@ -1491,14 +1473,12 @@
+                             return;
+                         }
+                         a2 = work[np - 4] / work[np - 2];
+-                        if (work[nn - 9]  >  work[nn - 11]) {
++                        if (nn - 9 >= 0 && nn - 11 >= 0 && work[nn - 9] > work[nn - 11]) {
+                             return;
+                         }
+                         b2 = work[nn - 9] / work[nn - 11];
+                         np = nn - 13;
+                     }
+-
+-                    // approximate contribution to norm squared from i < nn-1.
+                     a2 = a2 + b2;
+                     for (int i4 = np; i4 >= 4 * start + 2 + pingPong; i4 -= 4) {
+                         if(b2 == 0.0) {
+@@ -1516,31 +1496,27 @@
+                     }
+                     a2 = cnst3 * a2;
+ 
+-                    // rayleigh quotient residual bound.
+                     if (a2 < cnst1) {
+                         s = gam * (1 - Math.sqrt(a2)) / (1 + a2);
+                     }
+                     tau = s;
+-
+                 }
+             } else if (dMin == dN2) {
+-
+-                // case 5.
+                 tType = -5;
+                 double s = 0.25 * dMin;
+-
+-                // compute contribution to norm squared from i > nn-2.
+                 final int np = nn - 2 * pingPong;
+-                double b1 = work[np - 2];
+-                double b2 = work[np - 6];
++                double b1 = (np - 2 >= 0) ? work[np - 2] : 0.0;
++                double b2 = (np - 6 >= 0) ? work[np - 6] : 0.0;
+                 final double gam = dN2;
+-                if (work[np - 8] > b2 || work[np - 4] > b1) {
++                if (np - 8 >= 0 && (work[np - 8] > b2 || work[np - 4] > b1)) {
+                     return;
+                 }
+-                double a2 = (work[np - 8] / b2) * (1 + work[np - 4] / b1);
++                double a2 = (np - 8 >= 0) ? (work[np - 8] / b2) * (1 + work[np - 4] / b1) : 0.0;
+ 
+-                // approximate contribution to norm squared from i < nn-2.
+                 if (end - start > 2) {
++                    if (nn - 13 < 0) {
++                        return;
++                    }
+                     b2 = work[nn - 13] / work[nn - 15];
+                     a2 = a2 + b2;
+                     for (int i4 = nn - 17; i4 >= 4 * start + 2 + pingPong; i4 -= 4) {
+@@ -1565,10 +1541,7 @@
+                 } else {
+                     tau = s;
+                 }
+-
+             } else {
+-
+-                // case 6, no information to guide us.
+                 if (tType == -6) {
+                     g += 0.333 * (1 - g);
+                 } else if (tType == -18) {
+@@ -1578,14 +1551,10 @@
+                 }
+                 tau   = g * dMin;
+                 tType = -6;
+-
+             }
+             break;
+-
+-        case 1 : // one eigenvalue just deflated. use dMin1, dN1 for dMin and dN.
++        case 1 :
+             if (dMin1 == dN1 && dMin2 == dN2) {
+-
+-                // cases 7 and 8.
+                 tType = -7;
+                 double s = 0.333 * dMin1;
+                 if (work[nn - 5] > work[nn - 7]) {
+@@ -1616,8 +1585,6 @@
+                     tType = -8;
+                 }
+             } else {
+-
+-                // case 9.
+                 tau = 0.25 * dMin1;
+                 if (dMin1 == dN1) {
+                     tau = 0.5 * dMin1;
+@@ -1625,10 +1592,7 @@
+                 tType = -9;
+             }
+             break;
+-
+-        case 2 : // two realEigenvalues deflated. use dMin2, dN2 for dMin and dN.
+-
+-            // cases 10 and 11.
++        case 2 :
+             if (dMin2 == dN2 && 2 * work[nn - 5] < work[nn - 7]) {
+                 tType = -10;
+                 final double s = 0.333 * dMin2;
+@@ -1663,14 +1627,11 @@
+                 tType = -11;
+             }
+             break;
+-
+-        default : // case 12, more than two realEigenvalues deflated. no information.
++        default :
+             tau   = 0.0;
+             tType = -12;
+         }
+-
+     }
+-
+     /**
+      * Update sigma.
+      * @param shift shift to apply to sigma

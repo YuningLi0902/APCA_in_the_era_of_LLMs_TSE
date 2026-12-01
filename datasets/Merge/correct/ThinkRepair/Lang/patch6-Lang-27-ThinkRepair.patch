@@ -1,0 +1,42 @@
+--- src/main/java/org/apache/commons/lang3/math/NumberUtils.java	2025-12-17 19:07:45.667000000 +0800
++++ src/main/java/org/apache/commons/lang3/math/NumberUtils.java	2026-01-22 14:10:14.394389655 +0800
+@@ -471,12 +471,20 @@
+         String dec;
+         String exp;
+         int decPos = str.indexOf('.');
+-        int expPos = str.indexOf('e') + str.indexOf('E') + 1;
++    // Fix calculation of expPos:
++    int ePos = str.indexOf('e');
++    int EPos = str.indexOf('E');
++    int expPos = -1;
++    if (ePos >= 0 && EPos >= 0) {
++        expPos = Math.min(ePos, EPos);
++    } else {
++        expPos = Math.max(ePos, EPos);
++    }
+ 
+         if (decPos > -1) {
+ 
+             if (expPos > -1) {
+-                if (expPos < decPos) {
++            if (expPos < decPos) { // fixed: exp should never appear before decimal point
+                     throw new NumberFormatException(str + " is not a valid number.");
+                 }
+                 dec = str.substring(decPos + 1, expPos);
+@@ -534,7 +542,7 @@
+                 case 'D' :
+                     try {
+                         Double d = NumberUtils.createDouble(numeric);
+-                        if (!(d.isInfinite() || (d.floatValue() == 0.0D && !allZeros))) {
++                    if (!(d.isInfinite() || (d.doubleValue() == 0.0D && !allZeros))) {
+                             return d;
+                         }
+                     } catch (NumberFormatException nfe) {
+@@ -597,7 +605,6 @@
+             }
+         }
+     }
+-
+     /**
+      * <p>Utility method for {@link #createNumber(java.lang.String)}.</p>
+      *

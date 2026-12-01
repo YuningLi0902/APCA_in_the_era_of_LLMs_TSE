@@ -1,0 +1,27 @@
+--- src/com/google/javascript/jscomp/NodeUtil.java	2025-12-17 19:06:31.804000000 +0800
++++ src/com/google/javascript/jscomp/NodeUtil.java	2026-01-22 14:00:31.244378552 +0800
+@@ -327,11 +327,14 @@
+ 
+       // Binary operators are only valid if both children are valid.
+       case Token.BITAND:
+-      case Token.BITNOT:
+       case Token.BITOR:
+       case Token.BITXOR:
++    case Token.ADD:   // Added support for addition
++    case Token.SUB:   // Added support for subtraction
++      return isValidDefineValue(val.getFirstChild(), defines) &&
++             isValidDefineValue(val.getLastChild(), defines);
+ 
+-      // Uniary operators are valid if the child is valid.
++    // Unary operators are valid if the child is valid.
+       case Token.NOT:
+       case Token.NEG:
+         return isValidDefineValue(val.getFirstChild(), defines);
+@@ -345,7 +348,6 @@
+     }
+     return false;
+   }
+-
+   /**
+    * Returns whether this a BLOCK node with no children.
+    *

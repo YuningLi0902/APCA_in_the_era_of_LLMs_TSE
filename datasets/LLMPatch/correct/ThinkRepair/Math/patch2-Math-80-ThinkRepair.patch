@@ -1,0 +1,29 @@
+--- src/main/java/org/apache/commons/math/linear/EigenDecompositionImpl.java	2025-12-17 19:14:11.415000000 +0800
++++ src/main/java/org/apache/commons/math/linear/EigenDecompositionImpl.java	2026-01-22 14:10:19.170389746 +0800
+@@ -1132,20 +1132,21 @@
+     private boolean flipIfWarranted(final int n, final int step) {
+         if (1.5 * work[pingPong] < work[4 * (n - 1) + pingPong]) {
+             // flip array
+-            int j = 4 * n - 1;
+-            for (int i = 0; i < j; i += 4) {
++        int i = 0;
++        int j = 4 * n - 4;
++        while (i < j) {
+                 for (int k = 0; k < 4; k += step) {
+                     final double tmp = work[i + k];
+-                    work[i + k] = work[j - k];
+-                    work[j - k] = tmp;
++                work[i + k] = work[j - (k)];
++                work[j - (k)] = tmp;
+                 }
++            i += 4;
+                 j -= 4;
+             }
+             return true;
+         }
+         return false;
+     }
+-
+     /**
+      * Compute an interval containing all realEigenvalues of a block.
+      * @param index index of the first row of the block

@@ -1,0 +1,36 @@
+--- src/main/java/org/apache/commons/lang3/math/NumberUtils.java	2025-12-17 19:07:45.667000000 +0800
++++ src/main/java/org/apache/commons/lang3/math/NumberUtils.java	2026-01-22 14:00:32.080378568 +0800
+@@ -471,12 +471,13 @@
+         String dec;
+         String exp;
+         int decPos = str.indexOf('.');
+-        int expPos = str.indexOf('e') + str.indexOf('E') + 1;
++    int ePos = str.indexOf('e');
++    int EPos = str.indexOf('E');
++    int expPos = (ePos > -1 ? ePos : EPos);
+ 
+         if (decPos > -1) {
+-
+             if (expPos > -1) {
+-                if (expPos < decPos) {
++            if (expPos < decPos) { /* bug is here */
+                     throw new NumberFormatException(str + " is not a valid number.");
+                 }
+                 dec = str.substring(decPos + 1, expPos);
+@@ -486,7 +487,7 @@
+             mant = str.substring(0, decPos);
+         } else {
+             if (expPos > -1) {
+-                mant = str.substring(0, expPos);
++            mant = str.substring(0, expPos); /* bug is here */
+             } else {
+                 mant = str;
+             }
+@@ -597,7 +598,6 @@
+             }
+         }
+     }
+-
+     /**
+      * <p>Utility method for {@link #createNumber(java.lang.String)}.</p>
+      *

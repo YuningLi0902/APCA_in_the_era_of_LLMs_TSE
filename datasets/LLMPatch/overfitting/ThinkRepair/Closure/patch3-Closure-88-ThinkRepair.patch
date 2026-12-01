@@ -1,0 +1,41 @@
+--- src/com/google/javascript/jscomp/DeadAssignmentsElimination.java	2025-12-17 19:06:20.452000000 +0800
++++ src/com/google/javascript/jscomp/DeadAssignmentsElimination.java	2026-01-22 14:10:13.034389629 +0800
+@@ -325,24 +325,29 @@
+     if (NodeUtil.isName(n) && variable.equals(n.getString())) {
+       if (NodeUtil.isLhs(n, n.getParent())) {
+         // The expression to which the assignment is made is evaluated before
+-        // the RHS is evaluated (normal left to right evaluation) but the KILL
+-        // occurs after the RHS is evaluated.
+-        return VariableLiveness.KILL;
++      // the RHS is evaluated (normal left to right evaluation).
++      // Since evaluation order results in the RHS being evaluated before the variable is killed,
++      // the variable is read before it is killed if it appears in the RHS.
++      // Therefore, this lhs name node indicates a kill, but we must continue traversal to check
++      // for any reads before the kill.
++      return VariableLiveness.KILL; // Deliberately return KILL here to indicate a kill point.
+       } else {
+         return VariableLiveness.READ;
+       }
+     }
+ 
+-    // Expressions are evaluated left-right, depth first.
++  VariableLiveness result = VariableLiveness.MAYBE_LIVE;
+     for (Node child = n.getFirstChild();
+         child != null; child = child.getNext()) {
+       if (!ControlFlowGraph.isEnteringNewCfgNode(child)) { // Not a FUNCTION
+         VariableLiveness state = isVariableReadBeforeKill(child, variable);
+-        if (state != VariableLiveness.MAYBE_LIVE) {
+-          return state;
++      if (state == VariableLiveness.READ) {
++        return VariableLiveness.READ; // Read takes precedence
++      } else if (state == VariableLiveness.KILL) {
++        result = VariableLiveness.KILL; // Keep KILL if no READ found
+         }
++      // else MAYBE_LIVE do nothing here
+       }
+     }
+-    return VariableLiveness.MAYBE_LIVE;
+-  }
+-}
++  return result;
++}}

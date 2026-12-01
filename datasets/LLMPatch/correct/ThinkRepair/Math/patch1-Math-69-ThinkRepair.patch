@@ -1,0 +1,19 @@
+--- src/main/java/org/apache/commons/math/stat/correlation/PearsonsCorrelation.java	2025-12-17 19:13:31.414000000 +0800
++++ src/main/java/org/apache/commons/math/stat/correlation/PearsonsCorrelation.java	2026-01-22 14:10:18.488389733 +0800
+@@ -168,14 +168,14 @@
+                 } else {
+                     double r = correlationMatrix.getEntry(i, j);
+                     double t = Math.abs(r * Math.sqrt((nObs - 2)/(1 - r * r)));
+-                    out[i][j] = 2 * (1 - tDistribution.cumulativeProbability(t));
++                // Corrected cumulative probability calculation to compute p-value properly
++                out[i][j] = 2 * tDistribution.cumulativeProbability(-t);
+                 }
+             }
+         }
+         return new BlockRealMatrix(out);
+     }
+ 
+-
+     /**
+      * Computes the correlation matrix for the columns of the
+      * input matrix.

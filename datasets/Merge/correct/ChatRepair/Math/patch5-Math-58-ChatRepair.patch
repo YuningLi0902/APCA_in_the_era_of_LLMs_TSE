@@ -1,0 +1,14 @@
+--- a/src/main/java/org/apache/commons/math/optimization/fitting/GaussianFitter.java
++++ b/src/main/java/org/apache/commons/math/optimization/fitting/GaussianFitter.java
+@@ -116,9 +116,9 @@
+      * @return the parameters of the Gaussian function that best fits the
+      * observed points (in the same order as above).
+      */
++
+     public double[] fit() {
+-        final double[] guess = (new ParameterGuesser(getObservations())).guess();
+-        return fit(new Gaussian.Parametric(), guess);
++    return fit((new ParameterGuesser(getObservations())).guess());
+     }
+ 
+     /**

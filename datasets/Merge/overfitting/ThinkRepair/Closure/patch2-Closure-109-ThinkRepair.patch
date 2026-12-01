@@ -1,0 +1,24 @@
+--- src/com/google/javascript/jscomp/parsing/JsDocInfoParser.java	2025-12-17 19:01:14.331000000 +0800
++++ src/com/google/javascript/jscomp/parsing/JsDocInfoParser.java	2026-01-22 14:10:10.981389590 +0800
+@@ -1904,10 +1904,19 @@
+    * ContextTypeExpression := BasicTypeExpression | '?'
+    * For expressions on the right hand side of a this: or new:
+    */
++// The buggy function calls parseTypeName(token) directly, but it likely needs to consume or handle the token properly and then parse a context type expression, not just a type name.
++
++// Without full code context, a typical fix is to call the appropriate parsing method for context type expressions, possibly consuming the token or using a different method.
++
++// Fixed Function
+   private Node parseContextTypeExpression(JsDocToken token) {
+-          return parseTypeName(token);
+-  }
++    // Assuming parseTypeName is incorrect here,
++    // replace with the correct method to parse context type expressions
++    // or parse using current token context
+ 
++    // Example fix: if parseTypeExpression is the correct method
++    return parseTypeExpression(token);
++}
+   /**
+    * BasicTypeExpression := '*' | 'null' | 'undefined' | TypeName
+    *     | FunctionType | UnionType | RecordType | ArrayType

@@ -1,0 +1,54 @@
+--- src/main/java/org/apache/commons/lang3/ArrayUtils.java	2025-12-21 15:51:29.960000000 +0800
++++ src/main/java/org/apache/commons/lang3/ArrayUtils.java	2026-01-22 14:25:31.969407125 +0800
+@@ -3286,20 +3286,20 @@
+      * @throws IllegalArgumentException if both arguments are null
+      */
+     public static <T> T[] add(T[] array, T element) {
++    if (array == null && element == null) {
++        throw new IllegalArgumentException("Both array and element cannot be null");
++    }
+         Class<?> type;
+         if (array != null){
+             type = array.getClass();
+-        } else if (element != null) {
+-            type = element.getClass();
+         } else {
+-            type = Object.class;
++        type = element.getClass();
+         }
+-        @SuppressWarnings("unchecked") // type must be T
++    @SuppressWarnings("unchecked")
+         T[] newArray = (T[]) copyArrayGrow1(array, type);
+         newArray[newArray.length - 1] = element;
+         return newArray;
+     }
+-
+     /**
+      * <p>Copies the given array and adds the given element at the end of the new array.</p>
+      *
+@@ -3565,19 +3565,19 @@
+      * @throws IllegalArgumentException if both array and element are null
+      */
+     public static <T> T[] add(T[] array, int index, T element) {
+-        Class<?> clss = null;
++    if (array == null && element == null) {
++        throw new IllegalArgumentException("Both array and element cannot be null");
++    }
++    Class<?> clss;
+         if (array != null) {
+             clss = array.getClass().getComponentType();
+-        } else if (element != null) {
+-            clss = element.getClass();
+         } else {
+-            return (T[]) new Object[] { null };
++        clss = element.getClass();
+         }
+-        @SuppressWarnings("unchecked") // the add method creates an array of type clss, which is type T
++    @SuppressWarnings("unchecked")
+         final T[] newArray = (T[]) add(array, index, element, clss);
+         return newArray;
+     }
+-
+     /**
+      * <p>Inserts the specified element at the specified position in the array.
+      * Shifts the element currently at that position (if any) and any subsequent

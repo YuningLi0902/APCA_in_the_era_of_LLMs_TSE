@@ -1,0 +1,15 @@
+--- a/src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java
++++ b/src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java
+@@ -1416,6 +1416,12 @@
+         }
+ 
+         // fix value to take special cases (+0/+0, +0/-0, -0/+0, -0/-0, +/-infinity) correctly
++if(Double.isNaN(tmp1[0]) || Double.isNaN(tmp2[0])) {
++    result[resultOffset] = Math.atan2(y[yOffset], x[xOffset]);
++} else {
++    
++    
++}
+ 
+     }
+ 

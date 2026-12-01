@@ -1,0 +1,27 @@
+--- src/java/org/apache/commons/math/optimization/linear/SimplexTableau.java	2025-12-17 19:14:33.751000000 +0800
++++ src/java/org/apache/commons/math/optimization/linear/SimplexTableau.java	2026-01-22 14:10:19.577389754 +0800
+@@ -276,13 +276,23 @@
+                 if (row == null) {
+                 row = i;
+                 } else {
++                // Second non-zero element found, no unique basic row for this column
+                 return null;
+                 }
+             }
+         }
++    // Check if found a unique basic row and that value is close to 1.0
++    if (row != null && MathUtils.equals(getEntry(row, col), 1.0, epsilon)) {
++        // Ensure all other entries in this column are zero
++        for (int i = getNumObjectiveFunctions(); i < getHeight(); i++) {
++            if (i != row && !MathUtils.equals(getEntry(i, col), 0.0, epsilon)) {
++                return null; // Not a basic variable since other entries are non-zero
++            }
++        }
+         return row;
+     }
+-
++    return null;
++}
+     /**
+      * Removes the phase 1 objective function and artificial variables from this tableau.
+      */

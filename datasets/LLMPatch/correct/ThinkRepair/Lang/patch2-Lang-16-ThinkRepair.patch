@@ -1,0 +1,38 @@
+--- src/main/java/org/apache/commons/lang3/math/NumberUtils.java	2025-12-17 19:07:12.140000000 +0800
++++ src/main/java/org/apache/commons/lang3/math/NumberUtils.java	2026-01-22 14:10:13.604389640 +0800
+@@ -455,7 +455,8 @@
+             // a wrong value.
+             return null;
+         }
+-        if (str.startsWith("0x") || str.startsWith("-0x")) {
++    String lowerStr = str.toLowerCase();
++    if (lowerStr.startsWith("0x") || lowerStr.startsWith("-0x")) {
+             return createInteger(str);
+         }   
+         char lastChar = str.charAt(str.length() - 1);
+@@ -463,7 +464,16 @@
+         String dec;
+         String exp;
+         int decPos = str.indexOf('.');
+-        int expPos = str.indexOf('e') + str.indexOf('E') + 1;
++    int expPosE = str.indexOf('e');
++    int expPosEUpper = str.indexOf('E');
++    int expPos = -1;
++    if (expPosE == -1) {
++        expPos = expPosEUpper;
++    } else if (expPosEUpper == -1) {
++        expPos = expPosE;
++    } else {
++        expPos = Math.min(expPosE, expPosEUpper);
++    }
+ 
+         if (decPos > -1) {
+ 
+@@ -592,7 +602,6 @@
+             }
+         }
+     }
+-
+     /**
+      * <p>Utility method for {@link #createNumber(java.lang.String)}.</p>
+      *

@@ -1,0 +1,20 @@
+--- src/com/google/javascript/jscomp/type/ChainableReverseAbstractInterpreter.java	2025-12-17 19:03:08.445000000 +0800
++++ src/com/google/javascript/jscomp/type/ChainableReverseAbstractInterpreter.java	2026-01-22 14:10:11.831389606 +0800
+@@ -170,13 +170,16 @@
+         break;
+ 
+         // "this" references aren't currently modeled in the CFG.
++    case Token.THIS:
++      // Typically, 'this' references are handled differently or ignored here.
++      // So, do nothing or add any specific logic if necessary.
++      break;
+ 
+       default:
+         throw new IllegalArgumentException("Node cannot be refined. \n" +
+             node.toStringTree());
+     }
+   }
+-
+   /**
+    * @see #getRestrictedWithoutUndefined(JSType)
+    */

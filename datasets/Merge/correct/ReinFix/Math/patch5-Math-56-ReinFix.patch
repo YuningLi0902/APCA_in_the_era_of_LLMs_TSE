@@ -1,0 +1,28 @@
+--- src/main/java/org/apache/commons/math/util/MultidimensionalCounter.java	2025-12-17 19:13:00.411000000 +0800
++++ src/main/java/org/apache/commons/math/util/MultidimensionalCounter.java	2026-01-22 14:00:34.363378612 +0800
+@@ -234,17 +234,19 @@
+             indices[i] = idx;
+         }
+ 
+-        int idx = 1;
+-        while (count < index) {
+-            count += idx;
+-            ++idx;
++    int idx = 0; // Initialize idx to 0
++    while (count < index && idx < totalSize) {
++        count++;
++        idx++;
++    }
++    if (count > index) {
++        count--; // Adjust count to ensure it does not exceed index
++        --idx; // Adjust idx correspondingly
+         }
+-        --idx;
+         indices[last] = idx;
+ 
+         return indices;
+     }
+-
+     /**
+      * Convert to unidimensional counter.
+      *

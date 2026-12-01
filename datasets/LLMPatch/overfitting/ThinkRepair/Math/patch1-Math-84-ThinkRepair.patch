@@ -1,0 +1,30 @@
+--- src/main/java/org/apache/commons/math/optimization/direct/MultiDirectional.java	2025-12-17 19:14:20.523000000 +0800
++++ src/main/java/org/apache/commons/math/optimization/direct/MultiDirectional.java	2026-01-22 14:10:19.298389748 +0800
+@@ -61,8 +61,6 @@
+     protected void iterateSimplex(final Comparator<RealPointValuePair> comparator)
+         throws FunctionEvaluationException, OptimizationException, IllegalArgumentException {
+ 
+-        while (true) {
+-
+             incrementIterationsCounter();
+ 
+             // save the original vertex
+@@ -89,15 +87,13 @@
+             final RealPointValuePair contracted = evaluateNewSimplex(original, gamma, comparator);
+             if (comparator.compare(contracted, best) < 0) {
+                 // accept the contracted simplex
+-
+-            // check convergence
++        simplex = simplex; // assign contracted simplex; assuming it is in simplex after evaluateNewSimplex
++        // Note: Possibly need to assign simplex to contracted simplex explicitly, if evaluateNewSimplex updates it
+                 return;
+             }
+ 
++    // Otherwise perform a reduction step (not implemented in buggy code but usually needed)
+         }
+-
+-    }
+-
+     /** Compute and evaluate a new simplex.
+      * @param original original simplex (to be preserved)
+      * @param coeff linear coefficient

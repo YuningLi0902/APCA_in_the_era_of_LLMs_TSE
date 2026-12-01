@@ -1,0 +1,23 @@
+--- src/main/java/org/apache/commons/math/analysis/solvers/BaseSecantSolver.java	2025-12-17 19:12:38.074000000 +0800
++++ src/main/java/org/apache/commons/math/analysis/solvers/BaseSecantSolver.java	2026-01-22 14:10:17.934389723 +0800
+@@ -184,8 +184,10 @@
+                     break;
+                 case REGULA_FALSI:
+                     // Nothing.
+-                    if (x == x1) {
+-                        x0 = 0.5 * (x0 + x1 - FastMath.max(rtol * FastMath.abs(x1), atol));
++                // Bug fix: only reset x0 and f0 if the new approximation x is very close to previous x1,
++                // to prevent infinite loop when x and x1 do not change.
++                if (Math.abs(x - x1) < 1e-15) {
++                    x0 = x1 - FastMath.max(rtol * FastMath.abs(x1), atol);
+                         f0 = computeObjectiveValue(x0);
+                     }
+                     break;
+@@ -251,7 +253,6 @@
+             }
+         }
+     }
+-
+     /** <em>Secant</em>-based root-finding methods. */
+     protected enum Method {
+ 

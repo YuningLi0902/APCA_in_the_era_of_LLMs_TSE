@@ -1,0 +1,40 @@
+--- src/com/google/javascript/jscomp/CodeGenerator.java	2025-12-17 19:04:44.291000000 +0800
++++ src/com/google/javascript/jscomp/CodeGenerator.java	2026-01-22 14:00:30.880378545 +0800
+@@ -735,16 +735,35 @@
+   }
+ 
+   static boolean isSimpleNumber(String s) {
++  if (s == null || s.isEmpty()) {
++    return false;
++  }
++  
+     int len = s.length();
++  boolean isFloatingPoint = false;
++  
+     for (int index = 0; index < len; index++) {
+       char c = s.charAt(index);
+-      if (c < '0' || c > '9') {
++    
++    // Check for floating point numbers
++    if (c == '.' && !isFloatingPoint) {
++      isFloatingPoint = true;
++      continue;
++    }
++
++    // Check for valid characters
++    if ((c < '0' || c > '9') && c != '.') {
+         return false;
+       }
++
++    // Check for leading zero in an integer number
++    if (index == 0 && c == '0' && len > 1 && s.charAt(1) != '.') {
++      return false;
+     }
+-    return len > 0;
+   }
+ 
++  return len > 0 && !(isFloatingPoint && len == 1); // Ensure it's not just a single '.'
++}
+   static double getSimpleNumber(String s) {
+     if (isSimpleNumber(s)) {
+       try {

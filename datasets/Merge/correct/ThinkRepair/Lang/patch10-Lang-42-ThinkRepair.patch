@@ -1,0 +1,34 @@
+--- src/java/org/apache/commons/lang/Entities.java	2025-12-17 19:08:32.719000000 +0800
++++ src/java/org/apache/commons/lang/Entities.java	2026-01-22 14:10:15.384389674 +0800
+@@ -824,9 +824,17 @@
+      */
+     public void escape(Writer writer, String str) throws IOException {
+         int len = str.length();
+-        for (int i = 0; i < len; i++) {
+-            char c = str.charAt(i);
+-            String entityName = this.entityName(c);
++    for (int i = 0; i < len; ) {
++        int c = str.codePointAt(i);  // Use codePointAt to correctly handle supplementary chars
++        String entityName;
++
++        if (c <= 0xFFFF) {
++            entityName = this.entityName((char)c);
++        } else {
++            // no entity names for supplementary chars
++            entityName = null;
++        }
++
+             if (entityName == null) {
+                 if (c > 0x7F) {
+                     writer.write("&#");
+@@ -840,9 +848,9 @@
+                 writer.write(entityName);
+                 writer.write(';');
+             }
++        i += Character.charCount(c);  // increment by number of chars consumed
+         }
+     }
+-
+     /**
+      * <p>
+      * Unescapes the entities in a <code>String</code>.

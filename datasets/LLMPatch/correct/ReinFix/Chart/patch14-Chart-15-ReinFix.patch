@@ -1,0 +1,47 @@
+--- source/org/jfree/chart/plot/PiePlot.java	2025-12-21 15:48:57.765000000 +0800
++++ source/org/jfree/chart/plot/PiePlot.java	2026-01-22 14:25:26.409407019 +0800
+@@ -1375,10 +1375,15 @@
+      * @return The percent.
+      */
+     public double getMaximumExplodePercent() {
++    // Add null checks for dataset and explodePercentages
++    if (this.dataset == null || this.explodePercentages == null) {
++        return 0.0;  // Return a default value if dataset or explodePercentages is null
++    }
+         double result = 0.0;
+         Iterator iterator = this.dataset.getKeys().iterator();
+         while (iterator.hasNext()) {
+             Comparable key = (Comparable) iterator.next();
++        // Add a check to ensure explodePercentages contains the key
+             Number explode = (Number) this.explodePercentages.get(key);
+             if (explode != null) {
+                 result = Math.max(result, explode.doubleValue());   
+@@ -1386,7 +1391,6 @@
+         }
+         return result;
+     }
+-    
+     /**
+      * Returns the section label generator. 
+      * 
+@@ -2048,13 +2052,18 @@
+      
+         PiePlotState state = new PiePlotState(info);
+         state.setPassesRequired(2);
++    
++    // Check if plot.getDataset() is null before using it
++    if (plot.getDataset() != null) {
+             state.setTotal(DatasetUtilities.calculatePieDatasetTotal(
+                     plot.getDataset()));
++    } else {
++        state.setTotal(0.0);  // Set total to 0 if plot.getDataset() is null
++    }
++    
+         state.setLatestAngle(plot.getStartAngle());
+         return state;
+-        
+     }
+-    
+     /**
+      * Draws the plot on a Java 2D graphics device (such as the screen or a 
+      * printer).

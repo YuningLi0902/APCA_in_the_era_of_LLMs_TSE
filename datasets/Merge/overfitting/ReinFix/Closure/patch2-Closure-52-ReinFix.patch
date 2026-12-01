@@ -1,0 +1,39 @@
+--- src/com/google/javascript/jscomp/CodeGenerator.java	2025-12-17 19:04:44.291000000 +0800
++++ src/com/google/javascript/jscomp/CodeGenerator.java	2026-01-22 14:00:30.866378545 +0800
+@@ -735,16 +735,34 @@
+   }
+ 
+   static boolean isSimpleNumber(String s) {
++  if (s == null || s.isEmpty()) {
++    return false;
++  }
++  
+     int len = s.length();
++  boolean hasDecimalPoint = false;
++  
+     for (int index = 0; index < len; index++) {
+       char c = s.charAt(index);
+-      if (c < '0' || c > '9') {
++    
++    // Check for leading zero in octal numbers
++    if (index == 0 && c == '0' && len > 1 && s.charAt(1) != '.') {
+         return false;
+       }
++    
++    // Check for valid decimal numbers
++    if (c == '.') {
++      if (hasDecimalPoint) {
++        return false; // more than one decimal point
++      }
++      hasDecimalPoint = true;
++    } else if (c < '0' || c > '9') {
++      return false;
+     }
+-    return len > 0;
+   }
+ 
++  return true;
++}
+   static double getSimpleNumber(String s) {
+     if (isSimpleNumber(s)) {
+       try {

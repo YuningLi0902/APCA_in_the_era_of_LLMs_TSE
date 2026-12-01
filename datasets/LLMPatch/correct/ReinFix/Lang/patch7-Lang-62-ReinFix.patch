@@ -1,0 +1,82 @@
+--- src/java/org/apache/commons/lang/Entities.java	2025-12-21 15:52:00.211000000 +0800
++++ src/java/org/apache/commons/lang/Entities.java	2026-01-22 14:25:34.438407172 +0800
+@@ -828,7 +828,6 @@
+                 }
+                 int amph = str.indexOf('&', i + 1);
+                 if( amph != -1 && amph < semi ) {
+-                    // Then the text looks like &...&...;
+                     buf.append(ch);
+                     continue;
+                 }
+@@ -847,6 +846,10 @@
+                             } else {
+                                 entityValue = Integer.parseInt(entityName.substring(1));
+                             }
++                            // Ensure the entity value is within valid Unicode range
++                            if (entityValue > 0xFFFF) {
++                                entityValue = -1;
++                            }
+                         } catch (NumberFormatException ex) {
+                             entityValue = -1;
+                         }
+@@ -868,7 +871,6 @@
+         }
+         return buf.toString();
+     }
+-
+     /**
+      * <p>Unescapes the escaped entities in the <code>String</code> passed and
+      * writes the result to the <code>Writer</code> passed.</p>
+@@ -901,7 +903,6 @@
+                 }
+                 int amphersandIdx = string.indexOf('&', i + 1);
+                 if( amphersandIdx != -1 && amphersandIdx < semiColonIdx ) {
+-                    // Then the text looks like &...&...;
+                     writer.write(c);
+                     continue;
+                 }
+@@ -909,7 +910,7 @@
+                 int entityValue = -1;
+                 int entityContentLen = entityContent.length();
+                 if (entityContentLen > 0) {
+-                    if (entityContent.charAt(0) == '#') { //escaped value content is an integer (decimal or hexidecimal)
++                    if (entityContent.charAt(0) == '#') {
+                         if (entityContentLen > 1) {  
+                             char isHexChar = entityContent.charAt(1);
+                             try {
+@@ -917,15 +918,21 @@
+                                     case 'X' :
+                                     case 'x' : {
+                                         entityValue = Integer.parseInt(entityContent.substring(2), 16);
++                                        break;
+                                     }
+                                     default : {
+                                         entityValue = Integer.parseInt(entityContent.substring(1), 10);
+                                     }
+                                 }
++                                // Ensure the entity value is within valid Unicode range
++                                if (entityValue > 0xFFFF) {
++                                    entityValue = -1;
++                                }
+                             } catch (NumberFormatException e) {
++                                entityValue = -1;
+                             }
+                         }
+-                    } else { //escaped value content is an entity name
++                    } else {
+                         entityValue = this.entityValue(entityContent);
+                     }
+                 }
+@@ -937,11 +944,10 @@
+                 } else {
+                     writer.write(entityValue);
+                 }
+-                i = semiColonIdx; //move index up to the semi-colon                
++                i = semiColonIdx;
+             } else {
+                 writer.write(c);
+             }
+         }
+     }
+-    
+ }

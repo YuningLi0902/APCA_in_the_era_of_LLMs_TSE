@@ -1,0 +1,15 @@
+--- source/org/jfree/data/time/TimeSeries.java	2025-12-17 18:59:42.194000000 +0800
++++ source/org/jfree/data/time/TimeSeries.java	2026-01-22 14:00:28.135378493 +0800
+@@ -854,10 +854,10 @@
+      *         subclasses may differ.
+      */
+     public Object clone() throws CloneNotSupportedException {
+-        Object clone = createCopy(0, getItemCount() - 1);
++    int endIndex = getItemCount() > 0 ? getItemCount() - 1 : 0;
++    Object clone = createCopy(0, endIndex); /* bug is fixed here */
+         return clone;
+     }
+-
+     /**
+      * Creates a new timeseries by copying a subset of the data in this time
+      * series.

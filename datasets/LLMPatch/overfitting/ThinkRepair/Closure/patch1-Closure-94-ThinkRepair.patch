@@ -1,0 +1,54 @@
+--- src/com/google/javascript/jscomp/NodeUtil.java	2025-12-17 19:06:31.804000000 +0800
++++ src/com/google/javascript/jscomp/NodeUtil.java	2026-01-22 14:10:13.143389631 +0800
+@@ -327,14 +327,33 @@
+ 
+       // Binary operators are only valid if both children are valid.
+       case Token.BITAND:
+-      case Token.BITNOT:
+       case Token.BITOR:
+       case Token.BITXOR:
++    case Token.LSH:
++    case Token.RSH:
++    case Token.URSH:
++    case Token.ADD:
++    case Token.SUB:
++    case Token.MUL:
++    case Token.DIV:
++    case Token.MOD:
++      // For binary operators, check both children
++      Node left = val.getFirstChild();
++      Node right = left != null ? left.getNext() : null;
++      if (left == null || right == null) {
++          return false;
++      }
++      return isValidDefineValue(left, defines) && isValidDefineValue(right, defines);
+ 
+-      // Uniary operators are valid if the child is valid.
++    // Unary operators are valid if the child is valid.
++    case Token.BITNOT:
+       case Token.NOT:
+       case Token.NEG:
+-        return isValidDefineValue(val.getFirstChild(), defines);
++      Node child = val.getFirstChild();
++      if (child == null) {
++          return false;
++      }
++      return isValidDefineValue(child, defines);
+ 
+       // Names are valid if and only if they are defines themselves.
+       case Token.NAME:
+@@ -342,10 +361,12 @@
+         if (val.isQualifiedName()) {
+           return defines.contains(val.getQualifiedName());
+         }
+-    }
+     return false;
+-  }
+ 
++    default:
++      return false;
++  }
++}
+   /**
+    * Returns whether this a BLOCK node with no children.
+    *

@@ -1,0 +1,23 @@
+--- src/java/org/apache/commons/math/stat/regression/SimpleRegression.java	2025-12-17 19:10:10.163000000 +0800
++++ src/java/org/apache/commons/math/stat/regression/SimpleRegression.java	2026-01-22 14:10:16.487389695 +0800
+@@ -261,9 +261,18 @@
+      * @return sum of squared errors associated with the regression model
+      */
+     public double getSumSquaredErrors() {
+-        return sumYY - sumXY * sumXY / sumXX;
++    // If there are no data points or insufficient variation in x, SSE is NaN
++    if (Double.isNaN(sumXX) || Double.isNaN(sumXY) || Double.isNaN(sumYY)) {
++        return Double.NaN;
++    }
++    if (sumXX == 0) {
++        // No variation in x means regression slope is undefined, SSE is NaN
++        return Double.NaN;
++    }
++    double sse = sumYY - (sumXY * sumXY) / sumXX;
++    // SSE should be non-negative, but might be negative due to floating point precision
++    return (sse < 0) ? 0.0 : sse;
+     }
+-
+     /**
+      * Returns the sum of squared deviations of the y values about their mean.
+      * <p>

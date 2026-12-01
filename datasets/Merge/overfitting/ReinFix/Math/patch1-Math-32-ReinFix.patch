@@ -1,0 +1,49 @@
+--- src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java	2025-12-17 19:11:39.379000000 +0800
++++ src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java	2026-01-22 14:00:34.121378607 +0800
+@@ -128,12 +128,13 @@
+     /** {@inheritDoc} */
+     @Override
+     protected void computeGeometricalProperties() {
+-
+         final Vector2D[][] v = getVertices();
+ 
+         if (v.length == 0) {
+             final BSPTree<Euclidean2D> tree = getTree(false);
+-            if ((Boolean) tree.getAttribute()) {
++        if (tree.getAttribute() instanceof BoundaryAttribute) {
++            BoundaryAttribute attribute = (BoundaryAttribute) tree.getAttribute();
++            if (attribute.getPlusOutside() == null) {
+                 // the instance covers the whole space
+                 setSize(Double.POSITIVE_INFINITY);
+                 setBarycenter(Vector2D.NaN);
+@@ -141,6 +142,10 @@
+                 setSize(0);
+                 setBarycenter(new Vector2D(0, 0));
+             }
++        } else {
++            setSize(0);
++            setBarycenter(new Vector2D(0, 0));
++        }
+         } else if (v[0][0] == null) {
+             // there is at least one open-loop: the polygon is infinite
+             setSize(Double.POSITIVE_INFINITY);
+@@ -168,18 +173,15 @@
+             }
+ 
+             if (sum < 0) {
+-                // the polygon as a finite outside surrounded by an infinite inside
++            // the polygon has a finite outside surrounded by an infinite inside
+                 setSize(Double.POSITIVE_INFINITY);
+                 setBarycenter(Vector2D.NaN);
+             } else {
+                 setSize(sum / 2);
+                 setBarycenter(new Vector2D(sumX / (3 * sum), sumY / (3 * sum)));
+             }
+-
+         }
+-
+     }
+-
+     /** Get the vertices of the polygon.
+      * <p>The polygon boundary can be represented as an array of loops,
+      * each loop being itself an array of vertices.</p>

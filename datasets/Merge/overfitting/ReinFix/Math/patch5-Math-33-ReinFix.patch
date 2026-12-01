@@ -1,0 +1,22 @@
+--- src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java	2025-12-17 19:11:43.780000000 +0800
++++ src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java	2026-01-22 14:00:34.141378607 +0800
+@@ -333,9 +333,10 @@
+         columnsToDrop.add(0);
+ 
+         // positive cost non-artificial variables
++    double threshold = 1e-10;  // A small threshold to avoid dropping columns with very small positive values
+         for (int i = getNumObjectiveFunctions(); i < getArtificialVariableOffset(); i++) {
+             final double entry = tableau.getEntry(0, i);
+-            if (Precision.compareTo(entry, 0d, maxUlps) > 0) {
++        if (entry > threshold) { // Adjusted comparison to use a small threshold
+                 columnsToDrop.add(i);
+             }
+         }
+@@ -365,7 +366,6 @@
+         this.tableau = new Array2DRowRealMatrix(matrix);
+         this.numArtificialVariables = 0;
+     }
+-
+     /**
+      * @param src the source array
+      * @param dest the destination array

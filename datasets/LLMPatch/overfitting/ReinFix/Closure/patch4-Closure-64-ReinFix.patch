@@ -1,0 +1,52 @@
+--- src/com/google/javascript/jscomp/Compiler.java	2025-12-21 15:50:32.140000000 +0800
++++ src/com/google/javascript/jscomp/Compiler.java	2026-01-22 14:25:30.676407101 +0800
+@@ -1429,7 +1429,8 @@
+ 
+         // if LanguageMode is ECMASCRIPT5_STRICT, only print 'use strict'
+         // for the first input file
+-        String code = toSource(root, sourceMap);
++      boolean isFirstInput = (inputSeqNum == 0);
++      String code = toSource(root, sourceMap, isFirstInput);
+         if (!code.isEmpty()) {
+           cb.append(code);
+ 
+@@ -1450,7 +1451,6 @@
+       }
+     });
+   }
+-
+   /**
+    * Generates JavaScript source code for an AST, doesn't generate source
+    * map info.
+@@ -1458,20 +1458,18 @@
+   @Override
+   String toSource(Node n) {
+     initCompilerOptionsIfTesting();
+-    return toSource(n, null);
++  return toSource(n, null, false); // Pass false for non-first inputs
+   }
+-
+   /**
+    * Generates JavaScript source code for an AST.
+    */
+-  private String toSource(Node n, SourceMap sourceMap) {
++private String toSource(Node n, SourceMap sourceMap, boolean isFirstInput) {
+     CodePrinter.Builder builder = new CodePrinter.Builder(n);
+     builder.setPrettyPrint(options.prettyPrint);
+     builder.setLineBreak(options.lineBreak);
+     builder.setSourceMap(sourceMap);
+     builder.setSourceMapDetailLevel(options.sourceMapDetailLevel);
+-    builder.setTagAsStrict(
+-        options.getLanguageOut() == LanguageMode.ECMASCRIPT5_STRICT);
++  builder.setTagAsStrict(isFirstInput && options.getLanguageOut() == LanguageMode.ECMASCRIPT5_STRICT);
+     builder.setLineLengthThreshold(options.lineLengthThreshold);
+ 
+     Charset charset = options.outputCharset != null ?
+@@ -1480,7 +1478,6 @@
+ 
+     return builder.build();
+   }
+-
+   /**
+    * Stores a buffer of text to which more can be appended.  This is just like a
+    * StringBuilder except that we also track the number of lines.

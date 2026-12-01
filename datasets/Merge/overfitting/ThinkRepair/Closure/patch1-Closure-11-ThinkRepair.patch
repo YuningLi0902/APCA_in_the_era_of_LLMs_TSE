@@ -1,0 +1,19 @@
+--- src/com/google/javascript/jscomp/TypeCheck.java	2025-12-17 19:01:18.253000000 +0800
++++ src/com/google/javascript/jscomp/TypeCheck.java	2026-01-22 14:10:11.094389592 +0800
+@@ -1311,7 +1311,7 @@
+ 
+     if (childType.isDict()) {
+       report(t, property, TypeValidator.ILLEGAL_PROPERTY_ACCESS, "'.'", "dict");
+-    } else if (n.getJSType() != null && parent.isAssign()) {
++  } else if (n.getJSType() == null && parent.isAssign()) {
+       return;
+     } else if (validator.expectNotNullOrUndefined(t, n, childType,
+         "No properties on this expression", getNativeType(OBJECT_TYPE))) {
+@@ -1319,7 +1319,6 @@
+     }
+     ensureTyped(t, n);
+   }
+-
+   /**
+    * Emit a warning if we can prove that a property cannot possibly be
+    * defined on an object. Note the difference between JS and a strictly

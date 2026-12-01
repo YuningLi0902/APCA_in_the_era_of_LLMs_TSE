@@ -1,0 +1,21 @@
+--- src/java/org/apache/commons/lang3/time/FastDateFormat.java	2025-12-17 19:08:15.478000000 +0800
++++ src/java/org/apache/commons/lang3/time/FastDateFormat.java	2026-01-22 14:10:15.018389667 +0800
+@@ -869,12 +869,15 @@
+      */
+     public StringBuffer format(Calendar calendar, StringBuffer buf) {
+         if (mTimeZoneForced) {
+-            calendar = (Calendar) calendar.clone();
+-            calendar.setTimeZone(mTimeZone);
++        // Clone calendar to avoid mutating original; also adjust time to keep the same absolute point in time after changing time zone
++        Calendar cal = (Calendar) calendar.clone();
++        cal.setTimeZone(mTimeZone);
++        // Adjust the time fields so the time values reflect the same absolute time but in the new time zone
++        cal.setTimeInMillis(calendar.getTimeInMillis());
++        calendar = cal;
+         }
+         return applyRules(calendar, buf);
+     }
+-
+     /**
+      * <p>Performs the formatting by applying the rules to the
+      * specified calendar.</p>

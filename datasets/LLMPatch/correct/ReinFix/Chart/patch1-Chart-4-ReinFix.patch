@@ -1,0 +1,26 @@
+--- source/org/jfree/chart/plot/XYPlot.java	2025-12-17 19:00:12.863000000 +0800
++++ source/org/jfree/chart/plot/XYPlot.java	2026-01-22 14:00:28.750378505 +0800
+@@ -4490,6 +4490,7 @@
+                     }
+                 }
+                 
++            if (r != null) {
+                     Collection c = r.getAnnotations();
+                     Iterator i = c.iterator();
+                     while (i.hasNext()) {
+@@ -4500,6 +4501,7 @@
+                     }
+             }
+         }
++    }
+ 
+         Iterator it = includedAnnotations.iterator();
+         while (it.hasNext()) {
+@@ -4517,7 +4519,6 @@
+         return result;
+ 
+     }
+-
+     /**
+      * Receives notification of a change to the plot's dataset.
+      * <P>

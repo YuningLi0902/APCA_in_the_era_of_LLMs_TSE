@@ -1,0 +1,30 @@
+--- src/java/org/apache/commons/lang/text/ExtendedMessageFormat.java	2025-12-17 19:08:36.980000000 +0800
++++ src/java/org/apache/commons/lang/text/ExtendedMessageFormat.java	2026-01-22 14:10:15.526389677 +0800
+@@ -419,14 +419,17 @@
+         int start = pos.getIndex();
+         char[] c = pattern.toCharArray();
+         if (escapingOn && c[start] == QUOTE) {
++        // If escapingOn and first char is a quote, append one quote and advance pos by 1
++        pos.setIndex(start + 1);
+             return appendTo == null ? null : appendTo.append(QUOTE);
+         }
+         int lastHold = start;
+         for (int i = pos.getIndex(); i < pattern.length(); i++) {
+-            if (escapingOn && pattern.substring(i).startsWith(ESCAPED_QUOTE)) {
++        // Use pos.getIndex() instead of i in substring start for consistency
++        if (escapingOn && pattern.startsWith(ESCAPED_QUOTE, pos.getIndex())) {
+                 appendTo.append(c, lastHold, pos.getIndex() - lastHold).append(
+                         QUOTE);
+-                pos.setIndex(i + ESCAPED_QUOTE.length());
++            pos.setIndex(pos.getIndex() + ESCAPED_QUOTE.length());
+                 lastHold = pos.getIndex();
+                 continue;
+             }
+@@ -442,7 +445,6 @@
+         throw new IllegalArgumentException(
+                 "Unterminated quoted string at position " + start);
+     }
+-
+     /**
+      * Consume quoted string only
+      * 

@@ -1,0 +1,35 @@
+--- src/main/java/org/apache/commons/math3/ode/AbstractIntegrator.java	2025-12-17 19:13:36.025000000 +0800
++++ src/main/java/org/apache/commons/math3/ode/AbstractIntegrator.java	2026-01-22 14:10:18.597389735 +0800
+@@ -314,7 +314,12 @@
+ 
+                 /** {@inheritDoc} */
+                 public int compare(EventState es0, EventState es1) {
+-                    return orderingSign * Double.compare(es0.getEventTime(), es1.getEventTime());
++                int cmp = orderingSign * Double.compare(es0.getEventTime(), es1.getEventTime());
++                if (cmp == 0) {
++                    // ensure consistency in set ordering for equal event times
++                    return System.identityHashCode(es0) - System.identityHashCode(es1);
++                }
++                return cmp;
+                 }
+ 
+             });
+@@ -343,7 +348,9 @@
+                 final double[] eventY = interpolator.getInterpolatedState().clone();
+ 
+                 // advance all event states to current time
+-                currentEvent.stepAccepted(eventT, eventY);
++            for (final EventState state : eventsStates) {
++                state.stepAccepted(eventT, eventY);
++            }
+                 isLastStep = currentEvent.stop();
+ 
+                 // handle the first part of the step, up to the event
+@@ -403,7 +410,6 @@
+             return currentT;
+ 
+     }
+-
+     /** Check the integration span.
+      * @param equations set of differential equations
+      * @param t target time for the integration

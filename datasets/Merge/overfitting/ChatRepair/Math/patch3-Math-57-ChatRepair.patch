@@ -1,0 +1,54 @@
+--- a/src/main/java/org/apache/commons/math/stat/clustering/KMeansPlusPlusClusterer.java
++++ b/src/main/java/org/apache/commons/math/stat/clustering/KMeansPlusPlusClusterer.java
+@@ -158,6 +158,7 @@
+      * @param random random generator to use
+      * @return the initial centers
+      */
++
+     private static <T extends Clusterable<T>> List<Cluster<T>>
+         chooseInitialCenters(final Collection<T> points, final int k, final Random random) {
+ 
+@@ -172,20 +173,30 @@
+         while (resultSet.size() < k) {
+             // For each data point x, compute D(x), the distance between x and
+             // the nearest center that has already been chosen.
+-            int sum = 0;
+             for (int i = 0; i < pointSet.size(); i++) {
+                 final T p = pointSet.get(i);
+                 final Cluster<T> nearest = getNearestCluster(resultSet, p);
+                 final double d = p.distanceFrom(nearest.getCenter());
+-                sum += d * d;
+-                dx2[i] = sum;
++            dx2[i] = d * d;
++        }
++
++        // Normalize dx2
++        double total = 0;
++        for (double dist : dx2) {
++            total += dist;
++        }
++
++        for (int i = 0; i < dx2.length; i++) {
++            dx2[i] /= total;
+             }
+ 
+             // Add one new data point as a center. Each point x is chosen with
+             // probability proportional to D(x)2
+-            final double r = random.nextDouble() * sum;
++        double r = random.nextDouble();
++        double sum = 0;
+             for (int i = 0 ; i < dx2.length; i++) {
+-                if (dx2[i] >= r) {
++            sum += dx2[i];
++            if (r <= sum) {
+                     final T p = pointSet.remove(i);
+                     resultSet.add(new Cluster<T>(p));
+                     break;
+@@ -194,7 +205,6 @@
+         }
+ 
+         return resultSet;
+-
+     }
+ 
+     /**

@@ -1,0 +1,35 @@
+--- src/main/java/org/apache/commons/lang3/StringUtils.java	2025-12-17 19:08:02.730000000 +0800
++++ src/main/java/org/apache/commons/lang3/StringUtils.java	2026-01-22 14:10:14.771389662 +0800
+@@ -1443,19 +1443,27 @@
+ 		}
+ 		int csLength = cs.length();
+ 		int searchLength = searchChars.length;
+-		for (int i = 0; i < csLength; i++) {
+-			char ch = cs.charAt(i);
++    int i = 0;
++    while (i < csLength) {
++        int ch = Character.codePointAt(cs, i);
++        int charCount = Character.charCount(ch);
++        // For each character in searchChars, check if matches either single char or surrogate pair
+ 			for (int j = 0; j < searchLength; j++) {
+ 				if (searchChars[j] == ch) {
+-						// ch is a supplementary character
+-						// ch is in the Basic Multilingual Plane
+ 						return true;
+ 				}
++            // Check for supplementary chars: if ch is supplementary, check pairs in searchChars
++            if (charCount == 2 && j < searchLength - 1) {
++                int searchCp = Character.toCodePoint(searchChars[j], searchChars[j + 1]);
++                if (searchCp == ch) {
++                    return true;
++                }
++            }
+ 			}
++        i += charCount;
+ 		}
+ 		return false;
+ 	}
+-
+     /**
+      * <p>
+      * Checks if the CharSequence contains any character in the given set of characters.

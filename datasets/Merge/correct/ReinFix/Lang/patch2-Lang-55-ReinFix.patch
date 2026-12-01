@@ -1,0 +1,15 @@
+--- src/java/org/apache/commons/lang/time/StopWatch.java	2025-12-17 19:09:19.281000000 +0800
++++ src/java/org/apache/commons/lang/time/StopWatch.java	2026-01-22 14:00:33.040378587 +0800
+@@ -115,10 +115,11 @@
+         if(this.runningState != STATE_RUNNING && this.runningState != STATE_SUSPENDED) {
+             throw new IllegalStateException("Stopwatch is not running. ");
+         }
++    if (this.runningState == STATE_RUNNING) {
+             stopTime = System.currentTimeMillis();
++    }
+         this.runningState = STATE_STOPPED;
+     }
+-
+     /**
+      * <p>Resets the stopwatch. Stops it if need be. </p>
+      * 

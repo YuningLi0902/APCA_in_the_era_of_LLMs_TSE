@@ -1,0 +1,21 @@
+--- src/main/java/org/apache/commons/math/complex/Complex.java	2025-12-17 19:12:51.478000000 +0800
++++ src/main/java/org/apache/commons/math/complex/Complex.java	2026-01-22 14:00:34.287378610 +0800
+@@ -147,13 +147,13 @@
+      * @return the complex number sum
+      * @throws NullArgumentException if <code>rhs</code> is null
+      */
+-    public Complex add(Complex rhs)
+-        throws NullArgumentException {
++public Complex add(Complex rhs) throws NullArgumentException {
+         MathUtils.checkNotNull(rhs);
+-        return createComplex(real + rhs.getReal(),
+-            imaginary + rhs.getImaginary());
++    if (this.isNaN() || rhs.isNaN()) {
++        return Complex.NaN;
++    }
++    return createComplex(real + rhs.getReal(), imaginary + rhs.getImaginary());
+     }
+-
+     /**
+      * Return the conjugate of this complex number. The conjugate of
+      * "A + Bi" is "A - Bi".

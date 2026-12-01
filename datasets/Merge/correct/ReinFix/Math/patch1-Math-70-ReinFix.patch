@@ -1,0 +1,13 @@
+--- src/main/java/org/apache/commons/math/analysis/solvers/BisectionSolver.java	2025-12-17 19:13:40.392000000 +0800
++++ src/main/java/org/apache/commons/math/analysis/solvers/BisectionSolver.java	2026-01-22 14:00:34.671378618 +0800
+@@ -69,9 +69,8 @@
+     /** {@inheritDoc} */
+     public double solve(final UnivariateRealFunction f, double min, double max, double initial)
+         throws MaxIterationsExceededException, FunctionEvaluationException {
+-        return solve(min, max);
++    return solve(f, min, max); // Pass the function 'f' correctly
+     }
+-
+     /** {@inheritDoc} */
+     public double solve(final UnivariateRealFunction f, double min, double max)
+         throws MaxIterationsExceededException, FunctionEvaluationException {

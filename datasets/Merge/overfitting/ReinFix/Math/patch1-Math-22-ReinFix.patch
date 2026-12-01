@@ -1,0 +1,30 @@
+--- src/main/java/org/apache/commons/math3/distribution/FDistribution.java	2025-12-21 15:52:29.633000000 +0800
++++ src/main/java/org/apache/commons/math3/distribution/FDistribution.java	2026-01-22 14:25:35.280407188 +0800
+@@ -272,9 +272,10 @@
+ 
+     /** {@inheritDoc} */
+     public boolean isSupportLowerBoundInclusive() {
+-        return true;
++    final double lowerBound = getSupportLowerBound();
++    double result = density(lowerBound);
++    return !Double.isInfinite(lowerBound) && !Double.isNaN(result) && !Double.isInfinite(result);
+     }
+-
+     /** {@inheritDoc} */
+     public boolean isSupportUpperBoundInclusive() {
+         return false;
+--- src/main/java/org/apache/commons/math3/distribution/UniformRealDistribution.java	2025-12-21 15:52:29.633000000 +0800
++++ src/main/java/org/apache/commons/math3/distribution/UniformRealDistribution.java	2026-01-22 14:25:35.281407188 +0800
+@@ -181,9 +181,10 @@
+ 
+     /** {@inheritDoc} */
+     public boolean isSupportUpperBoundInclusive() {
+-        return false;
++    final double upperBound = getSupportUpperBound();
++    double result = density(upperBound);
++    return !Double.isInfinite(upperBound) && !Double.isNaN(result) && !Double.isInfinite(result);
+     }
+-
+     /**
+      * {@inheritDoc}
+      *

@@ -1,0 +1,31 @@
+--- src/main/java/org/apache/commons/math/linear/ArrayRealVector.java	2025-12-21 15:53:39.169000000 +0800
++++ src/main/java/org/apache/commons/math/linear/ArrayRealVector.java	2026-01-22 14:25:36.135407204 +0800
+@@ -718,11 +718,10 @@
+     public double getLInfNorm() {
+         double max = 0;
+         for (double a : data) {
+-            max += Math.max(max, Math.abs(a));
++        max = Math.max(max, Math.abs(a)); // Fixed here
+         }
+         return max;
+     }
+-
+     /** {@inheritDoc} */
+     public double getDistance(RealVector v)
+         throws IllegalArgumentException {
+--- src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java	2025-12-21 15:53:39.170000000 +0800
++++ src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java	2026-01-22 14:25:36.137407204 +0800
+@@ -500,11 +500,10 @@
+         Iterator iter = entries.iterator();
+         while (iter.hasNext()) {
+             iter.advance();
+-            max += iter.value();
++        max = Math.max(max, Math.abs(iter.value())); // Fixed here
+         }
+         return max;
+-    }
+-    /**
++}    /**
+      * Optimized method to compute LInfDistance.
+      * @param v The vector to compute from
+      * @return the LInfDistance

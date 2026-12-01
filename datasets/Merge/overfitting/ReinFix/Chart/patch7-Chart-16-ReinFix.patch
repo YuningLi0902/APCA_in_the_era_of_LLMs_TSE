@@ -1,0 +1,59 @@
+--- source/org/jfree/data/category/DefaultIntervalCategoryDataset.java	2025-12-21 15:49:02.758000000 +0800
++++ source/org/jfree/data/category/DefaultIntervalCategoryDataset.java	2026-01-22 14:25:28.181407053 +0800
+@@ -170,10 +170,8 @@
+                                 "The number of series keys does not "
+                                 + "match the number of series in the data.");
+                     }
+-
+                     this.seriesKeys = seriesKeys;
+-                }
+-                else {
++            } else {
+                     String prefix = resources.getString(
+                             "series.default-prefix") + " ";
+                     this.seriesKeys = generateKeys(seriesCount, prefix);
+@@ -195,22 +193,19 @@
+                                 + "the number of categories in the data.");
+                     }
+                     this.categoryKeys = categoryKeys;
+-                }
+-                else {
++            } else {
+                     String prefix = resources.getString(
+                             "categories.default-prefix") + " ";
+                     this.categoryKeys = generateKeys(categoryCount, prefix);
+                 }
+ 
+-            }
+-            else {
+-                this.seriesKeys = null;
+-                this.categoryKeys = null;
++        } else {
++            this.seriesKeys = new Comparable[0]; // initialize to an empty array
++            this.categoryKeys = new Comparable[0]; // initialize to an empty array
+             }
+         }
+ 
+     }
+-
+     /**
+      * Returns the number of series in the dataset (possibly zero).
+      *
+@@ -335,7 +330,8 @@
+         if (categoryKeys == null) {
+             throw new IllegalArgumentException("Null 'categoryKeys' argument.");
+         }
+-        if (categoryKeys.length != this.startData[0].length) {
++    if (this.startData != null && this.startData.length > 0 
++        && this.startData[0] != null && categoryKeys.length != this.startData[0].length) {
+             throw new IllegalArgumentException(
+                     "The number of categories does not match the data.");
+         }
+@@ -349,7 +345,6 @@
+         this.categoryKeys = categoryKeys;
+         fireDatasetChanged();
+     }
+-
+     /**
+      * Returns the data value for one category in a series.
+      * <P>

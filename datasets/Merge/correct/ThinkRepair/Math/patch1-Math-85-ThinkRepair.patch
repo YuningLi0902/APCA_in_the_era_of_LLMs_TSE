@@ -1,0 +1,25 @@
+--- src/java/org/apache/commons/math/analysis/solvers/UnivariateRealSolverUtils.java	2025-12-17 19:14:24.941000000 +0800
++++ src/java/org/apache/commons/math/analysis/solvers/UnivariateRealSolverUtils.java	2026-01-22 14:10:19.334389749 +0800
+@@ -189,13 +189,12 @@
+             a = Math.max(a - 1.0, lowerBound);
+             b = Math.min(b + 1.0, upperBound);
+             fa = function.value(a);
+-            
+             fb = function.value(b);
+             numIterations++ ;
+         } while ((fa * fb > 0.0) && (numIterations < maximumIterations) && 
+                 ((a > lowerBound) || (b < upperBound)));
+    
+-        if (fa * fb >= 0.0 ) {
++    if (fa * fb > 0.0 ) {
+             throw new ConvergenceException(
+                       "number of iterations={0}, maximum iterations={1}, " +
+                       "initial={2}, lower bound={3}, upper bound={4}, final a value={5}, " +
+@@ -206,7 +205,6 @@
+         
+         return new double[]{a, b};
+     }
+-
+     /**
+      * Compute the midpoint of two values.
+      * 

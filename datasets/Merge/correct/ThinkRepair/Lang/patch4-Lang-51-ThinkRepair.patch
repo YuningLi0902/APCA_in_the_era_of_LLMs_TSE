@@ -1,0 +1,54 @@
+--- src/java/org/apache/commons/lang/BooleanUtils.java	2025-12-17 19:09:02.520000000 +0800
++++ src/java/org/apache/commons/lang/BooleanUtils.java	2026-01-22 14:10:15.679389680 +0800
+@@ -668,37 +668,28 @@
+                     (ch1 == 'n' || ch1 == 'N');
+             }
+             case 3: {
+-                char ch = str.charAt(0);
+-                if (ch == 'y') {
+-                    return 
+-                        (str.charAt(1) == 'e' || str.charAt(1) == 'E') &&
+-                        (str.charAt(2) == 's' || str.charAt(2) == 'S');
+-                }
+-                if (ch == 'Y') {
++            char ch0 = str.charAt(0);
++            char ch1 = str.charAt(1);
++            char ch2 = str.charAt(2);
+                     return 
+-                        (str.charAt(1) == 'E' || str.charAt(1) == 'e') &&
+-                        (str.charAt(2) == 'S' || str.charAt(2) == 's');
+-                }
++                (ch0 == 'y' || ch0 == 'Y') &&
++                (ch1 == 'e' || ch1 == 'E') &&
++                (ch2 == 's' || ch2 == 'S');
+             }
+             case 4: {
+-                char ch = str.charAt(0);
+-                if (ch == 't') {
+-                    return 
+-                        (str.charAt(1) == 'r' || str.charAt(1) == 'R') &&
+-                        (str.charAt(2) == 'u' || str.charAt(2) == 'U') &&
+-                        (str.charAt(3) == 'e' || str.charAt(3) == 'E');
+-                }
+-                if (ch == 'T') {
++            char ch0 = str.charAt(0);
++            char ch1 = str.charAt(1);
++            char ch2 = str.charAt(2);
++            char ch3 = str.charAt(3);
+                     return 
+-                        (str.charAt(1) == 'R' || str.charAt(1) == 'r') &&
+-                        (str.charAt(2) == 'U' || str.charAt(2) == 'u') &&
+-                        (str.charAt(3) == 'E' || str.charAt(3) == 'e');
+-                }
++                (ch0 == 't' || ch0 == 'T') &&
++                (ch1 == 'r' || ch1 == 'R') &&
++                (ch2 == 'u' || ch2 == 'U') &&
++                (ch3 == 'e' || ch3 == 'E');
+             }
+         }
+         return false;
+     }
+-    
+ //    public static void main(String[] args) {
+ //        long start = System.currentTimeMillis();
+ //        boolean flag = true;

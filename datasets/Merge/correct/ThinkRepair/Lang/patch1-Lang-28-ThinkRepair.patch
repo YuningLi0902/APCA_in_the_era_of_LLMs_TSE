@@ -1,0 +1,39 @@
+--- src/main/java/org/apache/commons/lang3/text/translate/NumericEntityUnescaper.java	2025-12-17 19:07:49.941000000 +0800
++++ src/main/java/org/apache/commons/lang3/text/translate/NumericEntityUnescaper.java	2026-01-22 14:10:14.542389658 +0800
+@@ -45,9 +45,12 @@
+             }
+ 
+             int end = start;
+-            while(input.charAt(end) != ';') {
++        while (end < input.length() && input.charAt(end) != ';') { // prevent infinite loop
+                 end++;
+             }
++        if (end >= input.length()) { // no ';' found, invalid entity
++            return 0;
++        }
+ 
+             int entityValue;
+             try {
+@@ -60,9 +63,20 @@
+                 return 0;
+             }
+ 
++        // Write the character(s) represented by the codepoint entityValue properly:
++        if (Character.isValidCodePoint(entityValue)) {
++            if (entityValue <= 0xFFFF) {
+                 out.write(entityValue);
+-            return 2 + (end - start) + (isHex ? 1 : 0) + 1;
++            } else {
++                // Write a surrogate pair for codepoints beyond BMP
++                out.write(Character.toChars(entityValue));
+         }
+-        return 0;
++        } else {
++            return 0; // invalid code point; do not consume any chars
+     }
++
++        // length consumed = from index (&) to ';' inclusive
++        return (end - index) + 1;
+ }
++    return 0;
++}}

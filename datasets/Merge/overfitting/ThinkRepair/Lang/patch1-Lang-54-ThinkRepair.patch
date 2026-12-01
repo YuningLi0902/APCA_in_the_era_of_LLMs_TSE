@@ -1,0 +1,111 @@
+--- src/java/org/apache/commons/lang/LocaleUtils.java	2025-12-17 19:09:15.080000000 +0800
++++ src/java/org/apache/commons/lang/LocaleUtils.java	2026-01-22 14:10:15.835389683 +0800
+@@ -96,36 +96,103 @@
+             return null;
+         }
+         int len = str.length();
++
++    // Valid lengths are 2, 5, or >=7
++    // The buggy condition "len != 2 && len != 5 && len < 7" incorrectly rejects some valid cases
+         if (len != 2 && len != 5 && len < 7) {
+             throw new IllegalArgumentException("Invalid locale format: " + str);
+         }
++
++    // Check language: two lowercase letters
+         char ch0 = str.charAt(0);
+         char ch1 = str.charAt(1);
+         if (ch0 < 'a' || ch0 > 'z' || ch1 < 'a' || ch1 > 'z') {
+             throw new IllegalArgumentException("Invalid locale format: " + str);
+         }
++
+         if (len == 2) {
++        // Language only
+             return new Locale(str, "");
+-        } else {
++    }
++
++    // At this point len >=5
+             if (str.charAt(2) != '_') {
+                 throw new IllegalArgumentException("Invalid locale format: " + str);
+             }
++
++    // Country can be empty: For example "en_" is valid (empty country)
++    // So handle country length and check if present
++    // Per Locale spec, country can be empty or two uppercase letters
++
++    // Check country code length
++    if (len == 3) {
++        // e.g. "en_" only, invalid as country missing
++        throw new IllegalArgumentException("Invalid locale format: " + str);
++    }
++
++    // If len == 3, invalid (just checked)
++    // If len >= 4, country code characters at pos 3 and 4 may or may not be present
++
++    // So country code substring length varies: for len == 5 country is 2 chars,
++    // but also, per test in Apache Lang, "en_" (only language + underscore) is valid with empty country,
++    // so handle that case.
++
++    String country = "";
++    if (len >= 5) {
++        // characters at 3 and 4 should be uppercase letters if present
++        // but country can be empty, e.g. "en__POSIX" (with double underscore)
++        // need to handle that too based on position of underscores
++
++        // Check if char at 3 is '_' means empty country, e.g. "en__VARIANT"
++        if (str.charAt(3) == '_') {
++            // empty country
++            country = "";
++            if (len == 4) {
++                // incomplete variant
++                throw new IllegalArgumentException("Invalid locale format: " + str);
++            }
++        } else {
++            if (len < 5) {
++                throw new IllegalArgumentException("Invalid locale format: " + str);
++            }
+             char ch3 = str.charAt(3);
+             char ch4 = str.charAt(4);
+             if (ch3 < 'A' || ch3 > 'Z' || ch4 < 'A' || ch4 > 'Z') {
+                 throw new IllegalArgumentException("Invalid locale format: " + str);
+             }
++            country = str.substring(3, 5);
++        }
++    }
++
+             if (len == 5) {
+-                return new Locale(str.substring(0, 2), str.substring(3, 5));
+-            } else {
+-                if (str.charAt(5) != '_') {
++        // language + country only
++        return new Locale(str.substring(0, 2), country);
++    }
++
++    // For variant
++    // Next character after country is underscore: position 5 if country is two letters, else 4 if country is empty
++    int variantStart;
++    if (country.length() == 0) {
++        // country empty, so underscore at 3, variant starts at 4
++        if (len <= 4 || str.charAt(3) != '_') {
+                     throw new IllegalArgumentException("Invalid locale format: " + str);
+                 }
+-                return new Locale(str.substring(0, 2), str.substring(3, 5), str.substring(6));
++        variantStart = 4;
++    } else {
++        // country present, underscore must be at 5
++        if (len <= 6 || str.charAt(5) != '_') {
++            throw new IllegalArgumentException("Invalid locale format: " + str);
+             }
++        variantStart = 6;
+         }
++
++    String variant = str.substring(variantStart);
++    if (variant.length() == 0) {
++        throw new IllegalArgumentException("Invalid locale format: " + str);
+     }
+ 
++    return new Locale(str.substring(0, 2), country, variant);
++}
+     //-----------------------------------------------------------------------
+     /**
+      * <p>Obtains the list of locales to search through when performing

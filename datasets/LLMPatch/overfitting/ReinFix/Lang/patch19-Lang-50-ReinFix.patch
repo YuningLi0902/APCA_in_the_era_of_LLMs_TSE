@@ -1,0 +1,66 @@
+--- src/java/org/apache/commons/lang/time/FastDateFormat.java	2025-12-21 15:51:51.800000000 +0800
++++ src/java/org/apache/commons/lang/time/FastDateFormat.java	2026-01-22 14:25:33.616407156 +0800
+@@ -282,18 +282,13 @@
+             key = new Pair(key, timeZone);
+         }
+ 
+-        if (locale != null) {
+-            key = new Pair(key, locale);
+-        }
+-
++    Locale effectiveLocale = (locale != null) ? locale : Locale.getDefault();
++    key = new Pair(key, effectiveLocale);
+ 
+         FastDateFormat format = (FastDateFormat) cDateInstanceCache.get(key);
+         if (format == null) {
+-            if (locale == null) {
+-                locale = Locale.getDefault();
+-            }
+             try {
+-                SimpleDateFormat formatter = (SimpleDateFormat) DateFormat.getDateInstance(style, locale);
++            SimpleDateFormat formatter = (SimpleDateFormat) DateFormat.getDateInstance(style, effectiveLocale);
+                 String pattern = formatter.toPattern();
+                 format = getInstance(pattern, timeZone, locale);
+                 cDateInstanceCache.put(key, format);
+@@ -304,7 +299,6 @@
+         }
+         return format;
+     }
+-
+     //-----------------------------------------------------------------------
+     /**
+      * <p>Gets a time formatter instance using the specified style in the
+@@ -462,20 +456,17 @@
+         if (timeZone != null) {
+             key = new Pair(key, timeZone);
+         }
+-        if (locale != null) {
+-            key = new Pair(key, locale);
+-        }
++    
++    Locale effectiveLocale = (locale != null) ? locale : Locale.getDefault();
++    key = new Pair(key, effectiveLocale);
+ 
+         FastDateFormat format = (FastDateFormat) cDateTimeInstanceCache.get(key);
+         if (format == null) {
+-            if (locale == null) {
+-                locale = Locale.getDefault();
+-            }
+             try {
+                 SimpleDateFormat formatter = (SimpleDateFormat) DateFormat.getDateTimeInstance(dateStyle, timeStyle,
+-                        locale);
++                    effectiveLocale);
+                 String pattern = formatter.toPattern();
+-                format = getInstance(pattern, timeZone, locale);
++            format = getInstance(pattern, timeZone, effectiveLocale);
+                 cDateTimeInstanceCache.put(key, format);
+ 
+             } catch (ClassCastException ex) {
+@@ -484,7 +475,6 @@
+         }
+         return format;
+     }
+-
+     //-----------------------------------------------------------------------
+     /**
+      * <p>Gets the time zone display name, using a cache for performance.</p>

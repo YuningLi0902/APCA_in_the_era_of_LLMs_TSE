@@ -1,0 +1,36 @@
+--- source/org/jfree/data/category/DefaultIntervalCategoryDataset.java	2025-12-21 15:49:02.758000000 +0800
++++ source/org/jfree/data/category/DefaultIntervalCategoryDataset.java	2026-01-22 14:25:28.046407050 +0800
+@@ -204,13 +204,12 @@
+ 
+             }
+             else {
+-                this.seriesKeys = null;
+-                this.categoryKeys = null;
++            this.seriesKeys = new Comparable[0]; /* fix here */
++            this.categoryKeys = new Comparable[0]; /* fix here */
+             }
+         }
+ 
+     }
+-
+     /**
+      * Returns the number of series in the dataset (possibly zero).
+      *
+@@ -335,7 +334,8 @@
+         if (categoryKeys == null) {
+             throw new IllegalArgumentException("Null 'categoryKeys' argument.");
+         }
+-        if (categoryKeys.length != this.startData[0].length) {
++    if (this.startData != null && this.startData.length > 0 && 
++        categoryKeys.length != this.startData[0].length) { /* fix here */
+             throw new IllegalArgumentException(
+                     "The number of categories does not match the data.");
+         }
+@@ -349,7 +349,6 @@
+         this.categoryKeys = categoryKeys;
+         fireDatasetChanged();
+     }
+-
+     /**
+      * Returns the data value for one category in a series.
+      * <P>

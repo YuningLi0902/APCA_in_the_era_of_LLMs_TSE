@@ -1,0 +1,41 @@
+--- src/main/java/org/apache/commons/math3/util/MathArrays.java	2025-12-17 19:11:25.622000000 +0800
++++ src/main/java/org/apache/commons/math3/util/MathArrays.java	2026-01-22 14:00:33.877378602 +0800
+@@ -818,8 +818,6 @@
+             throw new DimensionMismatchException(len, b.length);
+         }
+ 
+-            // Revert to scalar multiplication.
+-
+         final double[] prodHigh = new double[len];
+         double prodLowSum = 0;
+ 
+@@ -841,7 +839,11 @@
+             prodLowSum += prodLow;
+         }
+ 
++    double result;
+ 
++    if (len == 1) {
++        result = prodHigh[0] + prodLowSum;
++    } else {
+         final double prodHighCur = prodHigh[0];
+         double prodHighNext = prodHigh[1];
+         double sHighPrev = prodHighCur + prodHighNext;
+@@ -857,7 +859,8 @@
+             sHighPrev = sHighCur;
+         }
+ 
+-        double result = sHighPrev + (prodLowSum + sLowSum);
++        result = sHighPrev + (prodLowSum + sLowSum);
++    }
+ 
+         if (Double.isNaN(result)) {
+             // either we have split infinite numbers or some coefficients were NaNs,
+@@ -870,7 +873,6 @@
+ 
+         return result;
+     }
+-
+     /**
+      * Compute a linear combination accurately.
+      * <p>

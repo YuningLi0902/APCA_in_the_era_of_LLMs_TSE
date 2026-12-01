@@ -1,0 +1,70 @@
+--- src/main/java/org/apache/commons/lang3/math/NumberUtils.java	2025-12-17 19:07:45.667000000 +0800
++++ src/main/java/org/apache/commons/lang3/math/NumberUtils.java	2026-01-22 14:10:14.420389656 +0800
+@@ -471,12 +471,14 @@
+         String dec;
+         String exp;
+         int decPos = str.indexOf('.');
+-        int expPos = str.indexOf('e') + str.indexOf('E') + 1;
++    int expPosE = str.indexOf('e');
++    int expPosEUpper = str.indexOf('E');
++    int expPos = (expPosE > -1) ? expPosE : expPosEUpper;
+ 
+         if (decPos > -1) {
+ 
+             if (expPos > -1) {
+-                if (expPos < decPos) {
++            if (expPos < decPos) { // Fixed Line: corrected expPos calculation and logic
+                     throw new NumberFormatException(str + " is not a valid number.");
+                 }
+                 dec = str.substring(decPos + 1, expPos);
+@@ -486,7 +488,7 @@
+             mant = str.substring(0, decPos);
+         } else {
+             if (expPos > -1) {
+-                mant = str.substring(0, expPos);
++            mant = str.substring(0, expPos); // Fixed Line: corrected expPos calculation
+             } else {
+                 mant = str;
+             }
+@@ -500,13 +502,13 @@
+             }
+             //Requesting a specific type..
+             String numeric = str.substring(0, str.length() - 1);
+-            boolean allZeros = isAllZeros(mant) && isAllZeros(exp);
++        boolean allZeros = isAllZeros(mant) && (exp == null || isAllZeros(exp));
+             switch (lastChar) {
+                 case 'l' :
+                 case 'L' :
+                     if (dec == null
+                         && exp == null
+-                        && (numeric.charAt(0) == '-' && isDigits(numeric.substring(1)) || isDigits(numeric))) {
++                    && ((numeric.charAt(0) == '-' && isDigits(numeric.substring(1))) || isDigits(numeric))) {
+                         try {
+                             return createLong(numeric);
+                         } catch (NumberFormatException nfe) {
+@@ -534,7 +536,7 @@
+                 case 'D' :
+                     try {
+                         Double d = NumberUtils.createDouble(numeric);
+-                        if (!(d.isInfinite() || (d.floatValue() == 0.0D && !allZeros))) {
++                    if (!(d.isInfinite() || (d.doubleValue() == 0.0D && !allZeros))) {
+                             return d;
+                         }
+                     } catch (NumberFormatException nfe) {
+@@ -574,7 +576,7 @@
+ 
+             } else {
+                 //Must be a float,double,BigDec
+-                boolean allZeros = isAllZeros(mant) && isAllZeros(exp);
++            boolean allZeros = isAllZeros(mant) && (exp == null || isAllZeros(exp));
+                 try {
+                     Float f = createFloat(str);
+                     if (!(f.isInfinite() || (f.floatValue() == 0.0F && !allZeros))) {
+@@ -597,7 +599,6 @@
+             }
+         }
+     }
+-
+     /**
+      * <p>Utility method for {@link #createNumber(java.lang.String)}.</p>
+      *

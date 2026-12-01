@@ -1,0 +1,35 @@
+--- src/com/google/javascript/rhino/TokenStream.java	2025-12-17 19:02:41.572000000 +0800
++++ src/com/google/javascript/rhino/TokenStream.java	2026-01-22 14:10:11.772389605 +0800
+@@ -191,17 +191,30 @@
+       int length = s.length();
+ 
+       if (length == 0 ||
+-          !Character.isJavaIdentifierStart(s.charAt(0))) {
++      !isJSIdentifierStart(s.charAt(0))) { // Fixed Line: Use custom method to verify valid JS identifier start
+         return false;
+       }
+ 
+       for (int i = 1; i < length; i++) {
+         if (
+-            !Character.isJavaIdentifierPart(s.charAt(i))) {
++        !isJSIdentifierPart(s.charAt(i))) { // Fixed Line: Use custom method to verify valid JS identifier part
+           return false;
+         }
+       }
+ 
+       return true;
+     }
++
++// Helper methods to correctly handle JavaScript identifier rules:
++private static boolean isJSIdentifierStart(char ch) {
++    // According to ECMAScript rules, identifier start can be Unicode letter, $, or _
++    return Character.isLetter(ch) || ch == '$' || ch == '_';
+ }
++
++private static boolean isJSIdentifierPart(char ch) {
++    // Identifier parts can be letters, digits, $, _, and combining marks
++    return Character.isLetterOrDigit(ch) || ch == '$' || ch == '_' ||
++           Character.getType(ch) == Character.NON_SPACING_MARK ||
++           Character.getType(ch) == Character.COMBINING_SPACING_MARK ||
++           Character.getType(ch) == Character.CONNECTOR_PUNCTUATION;
++}}

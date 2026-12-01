@@ -1,0 +1,36 @@
+--- src/java/org/apache/commons/lang/Entities.java	2025-12-17 19:08:32.719000000 +0800
++++ src/java/org/apache/commons/lang/Entities.java	2026-01-22 14:10:15.450389675 +0800
+@@ -824,25 +824,28 @@
+      */
+     public void escape(Writer writer, String str) throws IOException {
+         int len = str.length();
+-        for (int i = 0; i < len; i++) {
+-            char c = str.charAt(i);
+-            String entityName = this.entityName(c);
++    for (int i = 0; i < len; ) {
++        int c = str.codePointAt(i); // get full Unicode code point, including surrogate pairs
++        String entityName = null;
++        if (c <= 0xFFFF) {
++            entityName = this.entityName((char)c);
++        }
+             if (entityName == null) {
+                 if (c > 0x7F) {
+                     writer.write("&#");
+                     writer.write(Integer.toString(c, 10));
+                     writer.write(';');
+                 } else {
+-                    writer.write(c);
++                writer.write((char)c);
+                 }
+             } else {
+                 writer.write('&');
+                 writer.write(entityName);
+                 writer.write(';');
+             }
++        i += Character.charCount(c); // advance by 1 or 2 based on code point length
+         }
+     }
+-
+     /**
+      * <p>
+      * Unescapes the entities in a <code>String</code>.

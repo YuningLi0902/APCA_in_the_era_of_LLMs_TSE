@@ -1,0 +1,26 @@
+--- src/com/google/javascript/jscomp/TypeCheck.java	2025-12-17 19:03:12.366000000 +0800
++++ src/com/google/javascript/jscomp/TypeCheck.java	2026-01-22 14:10:12.031389610 +0800
+@@ -1569,9 +1569,15 @@
+       ObjectType interfaceType) {
+     ObjectType implicitProto = interfaceType.getImplicitPrototype();
+     Set<String> currentPropertyNames;
++
+       // This can be the case if interfaceType is proxy to a non-existent
+       // object (which is a bad type annotation, but shouldn't crash).
++  if (implicitProto == null) {
++    // If implicitProto is null, no properties to compare; just return.
++    return;
++  }
+       currentPropertyNames = implicitProto.getOwnPropertyNames();
++
+     for (String name : currentPropertyNames) {
+       ObjectType oType = properties.get(name);
+       if (oType != null) {
+@@ -1590,7 +1596,6 @@
+           currentProperties, iType);
+     }
+   }
+-
+   /**
+    * Visits a {@link Token#FUNCTION} node.
+    *

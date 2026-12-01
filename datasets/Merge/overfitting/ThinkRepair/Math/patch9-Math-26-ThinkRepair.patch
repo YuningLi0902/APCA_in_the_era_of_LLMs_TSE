@@ -1,0 +1,39 @@
+--- src/main/java/org/apache/commons/math3/fraction/Fraction.java	2025-12-17 19:11:11.880000000 +0800
++++ src/main/java/org/apache/commons/math3/fraction/Fraction.java	2026-01-22 14:10:16.966389704 +0800
+@@ -178,8 +178,8 @@
+         long overflow = Integer.MAX_VALUE;
+         double r0 = value;
+         long a0 = (long)FastMath.floor(r0);
+-        if (a0 > overflow) {
+-            throw new FractionConversionException(value, a0, 1l);
++    if (a0 > overflow || a0 < Integer.MIN_VALUE) { // fixed: also check lower bound for overflow
++        throw new FractionConversionException(value, a0, 1L);
+         }
+ 
+         // check for (almost) integer arguments, which should not go
+@@ -206,7 +206,7 @@
+             long a1 = (long)FastMath.floor(r1);
+             p2 = (a1 * p1) + p0;
+             q2 = (a1 * q1) + q0;
+-            if ((p2 > overflow) || (q2 > overflow)) {
++        if (p2 > overflow || p2 < Integer.MIN_VALUE || q2 > overflow || q2 < Integer.MIN_VALUE) { // fixed: check both upper and lower bounds
+                 throw new FractionConversionException(value, p2, q2);
+             }
+ 
+@@ -227,7 +227,7 @@
+             throw new FractionConversionException(value, maxIterations);
+         }
+ 
+-        if (q2 < maxDenominator) {
++    if (q2 <= maxDenominator) { // fixed: use <= to ensure maxDenominator is allowed
+             this.numerator = (int) p2;
+             this.denominator = (int) q2;
+         } else {
+@@ -236,7 +236,6 @@
+         }
+ 
+     }
+-
+     /**
+      * Create a fraction from an int.
+      * The fraction is num / 1.

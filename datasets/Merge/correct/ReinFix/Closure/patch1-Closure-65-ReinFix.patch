@@ -1,0 +1,40 @@
+--- src/com/google/javascript/jscomp/CodeGenerator.java	2025-12-17 19:05:20.091000000 +0800
++++ src/com/google/javascript/jscomp/CodeGenerator.java	2026-01-22 14:00:31.110378550 +0800
+@@ -1012,14 +1012,14 @@
+     for (int i = 0; i < s.length(); i++) {
+       char c = s.charAt(i);
+       switch (c) {
+-        case '\0': sb.append("\\0"); break;
++      case '\0': sb.append("\\000"); break; // Fixed bug
+         case '\n': sb.append("\\n"); break;
+         case '\r': sb.append("\\r"); break;
+         case '\t': sb.append("\\t"); break;
+         case '\\': sb.append(backslashEscape); break;
+         case '\"': sb.append(doublequoteEscape); break;
+         case '\'': sb.append(singlequoteEscape); break;
+-        case '>':                       // Break --> into --\> or ]]> into ]]\>
++      case '>':                       // Break --> into --\\> or ]]> into ]]\\>
+           if (i >= 2 &&
+               ((s.charAt(i - 1) == '-' && s.charAt(i - 2) == '-') ||
+                (s.charAt(i - 1) == ']' && s.charAt(i - 2) == ']'))) {
+@@ -1029,10 +1029,10 @@
+           }
+           break;
+         case '<':
+-          // Break </script into <\/script
++        // Break </script into <\\/script
+           final String END_SCRIPT = "/script";
+ 
+-          // Break <!-- into <\!--
++        // Break <!-- into <\\!--
+           final String START_COMMENT = "!--";
+ 
+           if (s.regionMatches(true, i + 1, END_SCRIPT, 0,
+@@ -1073,7 +1073,6 @@
+     sb.append(quote);
+     return sb.toString();
+   }
+-
+   static String identifierEscape(String s) {
+     // First check if escaping is needed at all -- in most cases it isn't.
+     if (NodeUtil.isLatin(s)) {

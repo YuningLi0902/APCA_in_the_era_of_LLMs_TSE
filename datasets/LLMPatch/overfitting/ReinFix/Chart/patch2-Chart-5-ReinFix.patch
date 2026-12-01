@@ -1,0 +1,36 @@
+--- source/org/jfree/data/xy/XYSeries.java	2025-12-17 19:00:23.290000000 +0800
++++ source/org/jfree/data/xy/XYSeries.java	2026-01-22 14:00:28.911378508 +0800
+@@ -541,12 +541,12 @@
+         if (x == null) {
+             throw new IllegalArgumentException("Null 'x' argument.");
+         }
+-
+         // if we get to here, we know that duplicate X values are not permitted
+         XYDataItem overwritten = null;
+         int index = indexOf(x);
+-        if (index >= 0 && !this.allowDuplicateXValues) {
++    if (index >= 0) {
+             XYDataItem existing = (XYDataItem) this.data.get(index);
++        if (!this.allowDuplicateXValues) { // Fix: Moved this check inside the block
+             try {
+                 overwritten = (XYDataItem) existing.clone();
+             }
+@@ -554,6 +554,10 @@
+                 throw new SeriesException("Couldn't clone XYDataItem!");
+             }
+             existing.setY(y);
++        } else {
++            // If duplicate X values are allowed, add the new item
++            this.data.add(new XYDataItem(x, y));
++        }
+         }
+         else {
+             // if the series is sorted, the negative index is a result from
+@@ -574,7 +578,6 @@
+         fireSeriesChanged();
+         return overwritten;
+     }
+-
+     /**
+      * Returns the index of the item with the specified x-value, or a negative
+      * index if the series does not contain an item with that x-value.  Be

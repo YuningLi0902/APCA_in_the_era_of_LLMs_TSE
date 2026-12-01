@@ -1,0 +1,50 @@
+--- src/java/org/apache/commons/lang/BooleanUtils.java	2025-12-17 19:09:02.520000000 +0800
++++ src/java/org/apache/commons/lang/BooleanUtils.java	2026-01-22 14:00:32.890378584 +0800
+@@ -668,37 +668,33 @@
+                     (ch1 == 'n' || ch1 == 'N');
+             }
+             case 3: {
++            if (str.length() < 3) {
++                return false;
++            }
+                 char ch = str.charAt(0);
+-                if (ch == 'y') {
++            if (ch == 'y' || ch == 'Y') {
+                     return 
+                         (str.charAt(1) == 'e' || str.charAt(1) == 'E') &&
+                         (str.charAt(2) == 's' || str.charAt(2) == 'S');
+                 }
+-                if (ch == 'Y') {
+-                    return 
+-                        (str.charAt(1) == 'E' || str.charAt(1) == 'e') &&
+-                        (str.charAt(2) == 'S' || str.charAt(2) == 's');
+-                }
++            return false;
+             }
+             case 4: {
++            if (str.length() < 4) {
++                return false;
++            }
+                 char ch = str.charAt(0);
+-                if (ch == 't') {
++            if (ch == 't' || ch == 'T') {
+                     return 
+                         (str.charAt(1) == 'r' || str.charAt(1) == 'R') &&
+                         (str.charAt(2) == 'u' || str.charAt(2) == 'U') &&
+                         (str.charAt(3) == 'e' || str.charAt(3) == 'E');
+                 }
+-                if (ch == 'T') {
+-                    return 
+-                        (str.charAt(1) == 'R' || str.charAt(1) == 'r') &&
+-                        (str.charAt(2) == 'U' || str.charAt(2) == 'u') &&
+-                        (str.charAt(3) == 'E' || str.charAt(3) == 'e');
+-                }
++            return false;
+             }
+         }
+         return false;
+     }
+-    
+ //    public static void main(String[] args) {
+ //        long start = System.currentTimeMillis();
+ //        boolean flag = true;

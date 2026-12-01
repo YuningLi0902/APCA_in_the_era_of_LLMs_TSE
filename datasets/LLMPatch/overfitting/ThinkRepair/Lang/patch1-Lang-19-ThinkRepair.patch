@@ -1,0 +1,82 @@
+--- src/main/java/org/apache/commons/lang3/text/translate/NumericEntityUnescaper.java	2025-12-17 19:07:24.637000000 +0800
++++ src/main/java/org/apache/commons/lang3/text/translate/NumericEntityUnescaper.java	2026-01-22 14:10:13.844389645 +0800
+@@ -36,32 +36,52 @@
+     @Override
+     public int translate(CharSequence input, int index, Writer out) throws IOException {
+         int seqEnd = input.length();
+-        // Uses -2 to ensure there is something after the &#
+-        if(input.charAt(index) == '&' && index < seqEnd - 1 && input.charAt(index + 1) == '#') {
++    // Ensure there is enough length for '&#'
++    if(index < seqEnd - 2 && input.charAt(index) == '&' && input.charAt(index + 1) == '#') {
+             int start = index + 2;
+             boolean isHex = false;
+ 
++        if(start < seqEnd) {
+             char firstChar = input.charAt(start);
+             if(firstChar == 'x' || firstChar == 'X') {
+                 start++;
+                 isHex = true;
+-
+-                // Check there's more than just an x after the &#
++                // If after 'x', no characters left, return 0, unfinished entity
++                if(start >= seqEnd) {
++                    return 0;
++                }
++            }
++        } else {
++            return 0; // Not enough characters for a valid entity
+             }
+ 
+             int end = start;
+-            // Note that this supports character codes without a ; on the end
+-            while(input.charAt(end) != ';') 
+-            {
++        // Move forward until we find ';' or end of string
++        while(end < seqEnd && Character.isDigit(input.charAt(end)) || (isHex && isHexDigit(input.charAt(end)))) {
++            end++;
++        }
++
++        // If not ended with ';' and end is not past start, try to consume the ';'
++        if (end == start) {
++            // No digits found after '&#' or '&#x'
++            return 0;
++        }
++
++        // Accept ';' if present
++        boolean hasSemicolon = (end < seqEnd && input.charAt(end) == ';');
++        if (!hasSemicolon) {
++            // Sometimes entities may be missing ';', allow but don't include ';' in consumed length
++        } else {
+                 end++;
+             }
+ 
+             int entityValue;
+             try {
++            String numberStr = input.subSequence(start, hasSemicolon ? end - 1 : end).toString();
+                 if(isHex) {
+-                    entityValue = Integer.parseInt(input.subSequence(start, end).toString(), 16);
++                entityValue = Integer.parseInt(numberStr, 16);
+                 } else {
+-                    entityValue = Integer.parseInt(input.subSequence(start, end).toString(), 10);
++                entityValue = Integer.parseInt(numberStr, 10);
+                 }
+             } catch(NumberFormatException nfe) {
+             System.err.println("FAIL: " + input.subSequence(start, end) + "[" + start +"]["+ end +"]");
+@@ -76,9 +96,14 @@
+                 out.write(entityValue);
+             }
+ 
+-
+-            return 2 + (end - start) + (isHex ? 1 : 0) + 1;
++        return end - index; // number of characters processed from input starting at index
+         }
+         return 0;
+     }
+-}
++
++// Helper method to check if a character is a hex digit
++private boolean isHexDigit(char ch) {
++    return (ch >= '0' && ch <= '9') ||
++           (ch >= 'a' && ch <= 'f') ||
++           (ch >= 'A' && ch <= 'F');
++}}

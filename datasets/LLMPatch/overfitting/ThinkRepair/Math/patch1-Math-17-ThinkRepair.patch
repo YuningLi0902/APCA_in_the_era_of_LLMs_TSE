@@ -1,0 +1,16 @@
+--- src/main/java/org/apache/commons/math3/dfp/Dfp.java	2025-12-17 19:10:35.726000000 +0800
++++ src/main/java/org/apache/commons/math3/dfp/Dfp.java	2026-01-22 14:10:16.646389698 +0800
+@@ -1600,9 +1600,11 @@
+      * @return product of this and x
+      */
+     public Dfp multiply(final int x) {
+-            return multiplyFast(x);
++    // Assuming there is a method to create a Dfp instance from int via factory or context
++    // Often, Dfp instances are created via a constructor that accepts int and a MathContext or DfpField context.
++    // If Dfp has a constructor accepting int, use it; otherwise, use newInstance with x.
++    return multiply(new Dfp(this.getField(), x));
+     }
+-
+     /** Multiply this by a single digit 0&lt;=x&lt;radix.
+      * There are speed advantages in this special case.
+      * @param x multiplicand

@@ -1,0 +1,44 @@
+--- src/main/java/org/apache/commons/lang3/math/NumberUtils.java	2025-12-17 19:07:45.667000000 +0800
++++ src/main/java/org/apache/commons/lang3/math/NumberUtils.java	2026-01-22 14:10:14.352389654 +0800
+@@ -471,12 +471,22 @@
+         String dec;
+         String exp;
+         int decPos = str.indexOf('.');
+-        int expPos = str.indexOf('e') + str.indexOf('E') + 1;
++    // Fix: determine exponent position correctly, the buggy code added both indexes which is wrong
++    int ePosLower = str.indexOf('e');
++    int ePosUpper = str.indexOf('E');
++    int expPos = -1;
++    if(ePosLower >= 0 && ePosUpper >= 0) {
++        expPos = Math.min(ePosLower, ePosUpper);
++    } else if (ePosLower >= 0) {
++        expPos = ePosLower;
++    } else if (ePosUpper >= 0) {
++        expPos = ePosUpper;
++    }
+ 
+         if (decPos > -1) {
+ 
+             if (expPos > -1) {
+-                if (expPos < decPos) {
++            if (expPos < decPos) { // fixed logic: exponent must not be before decimal
+                     throw new NumberFormatException(str + " is not a valid number.");
+                 }
+                 dec = str.substring(decPos + 1, expPos);
+@@ -486,7 +496,7 @@
+             mant = str.substring(0, decPos);
+         } else {
+             if (expPos > -1) {
+-                mant = str.substring(0, expPos);
++            mant = str.substring(0, expPos); // fixed logic: mantissa is before exponent
+             } else {
+                 mant = str;
+             }
+@@ -597,7 +607,6 @@
+             }
+         }
+     }
+-
+     /**
+      * <p>Utility method for {@link #createNumber(java.lang.String)}.</p>
+      *

@@ -1,0 +1,62 @@
+--- src/com/google/javascript/jscomp/NodeUtil.java	2025-12-21 15:50:54.004000000 +0800
++++ src/com/google/javascript/jscomp/NodeUtil.java	2026-01-22 14:25:30.851407104 +0800
+@@ -1253,18 +1253,18 @@
+       case Token.GT:
+       case Token.LE:
+       case Token.GE:
+-      // Queryies
++      // Queries
+       case Token.IN:
+       case Token.INSTANCEOF:
+       // Inversion
+       case Token.NOT:
+       // delete operator returns a boolean.
++      case Token.DELPROP:
+         return true;
+       default:
+         return false;
+     }
+   }
+-
+   static boolean isUndefined(Node n) {
+     switch (n.getType()) {
+       case Token.VOID:
+@@ -2864,7 +2864,7 @@
+   static boolean evaluatesToLocalValue(Node value, Predicate<Node> locals) {
+     switch (value.getType()) {
+       case Token.ASSIGN:
+-        // A result that is aliased by a non-local name, is the effectively the
++        // A result that is aliased by a non-local name, is effectively the
+         // same as returning a non-local name, but this doesn't matter if the
+         // value is immutable.
+         return NodeUtil.isImmutableValue(value.getLastChild())
+@@ -2905,15 +2905,17 @@
+       case Token.REGEXP:
+       case Token.ARRAYLIT:
+       case Token.OBJECTLIT:
+-        // Literals objects with non-literal children are allowed.
++        // Literal objects with non-literal children are allowed.
++        return true;
++      case Token.DELPROP:
+         return true;
+       case Token.IN:
+         // TODO(johnlenz): should IN operator be included in #isSimpleOperator?
+         return true;
+       default:
+-        // Other op force a local value:
+-        //  x = '' + g (x is now an local string)
+-        //  x -= g (x is now an local number)
++        // Other operations force a local value:
++        //  x = '' + g (x is now a local string)
++        //  x -= g (x is now a local number)
+         if (isAssignmentOp(value)
+             || isSimpleOperator(value)
+             || isImmutableValue(value)) {
+@@ -2925,7 +2927,6 @@
+             "\n parent:" + value.getParent());
+     }
+   }
+-
+   /**
+    * Given the first sibling, this returns the nth
+    * sibling or null if no such sibling exists.

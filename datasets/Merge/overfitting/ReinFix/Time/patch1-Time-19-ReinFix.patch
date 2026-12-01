@@ -1,0 +1,25 @@
+--- src/main/java/org/joda/time/DateTimeZone.java	2025-12-17 19:17:37.828000000 +0800
++++ src/main/java/org/joda/time/DateTimeZone.java	2026-01-22 14:00:36.153378646 +0800
+@@ -897,19 +897,19 @@
+                     return offsetLocal;
+                 }
+             }
+-        } else if (offsetLocal > 0) {
++    } else {
+             long prev = previousTransition(instantAdjusted);
+             if (prev < instantAdjusted) {
+                 int offsetPrev = getOffset(prev);
+                 int diff = offsetPrev - offsetLocal;
+-                if (instantAdjusted - prev <= diff) {
++            // Additional condition to handle both positive and negative offsets
++            if (instantAdjusted - prev <= diff || offsetLocal > offsetAdjusted) {
+                     return offsetPrev;
+                 }
+             }
+         }
+         return offsetAdjusted;
+     }
+-
+     /**
+      * Converts a standard UTC instant to a local instant with the same
+      * local time. This conversion is used before performing a calculation

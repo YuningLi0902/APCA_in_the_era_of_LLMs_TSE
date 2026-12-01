@@ -1,0 +1,25 @@
+--- src/java/org/apache/commons/math/util/MathUtils.java	2025-12-17 19:15:00.228000000 +0800
++++ src/java/org/apache/commons/math/util/MathUtils.java	2026-01-22 14:00:35.324378630 +0800
+@@ -409,8 +409,12 @@
+      * @since 1.1
+      */
+     public static int gcd(int u, int v) {
+-        if (u * v == 0) {
+-            return (Math.abs(u) + Math.abs(v));
++    // Handle cases where either of the numbers is zero
++    if (u == 0) { 
++        return Math.abs(v); 
++    } 
++    if (v == 0) { 
++        return Math.abs(u); 
+         }
+         // keep u and v negative, as negative integers range down to
+         // -2^31, while positive numbers can only be as large as 2^31-1
+@@ -458,7 +462,6 @@
+         } while (t != 0);
+         return -u * (1 << k); // gcd is u*2^k
+     }
+-
+     /**
+      * Returns an integer hash code representing the given double value.
+      * 

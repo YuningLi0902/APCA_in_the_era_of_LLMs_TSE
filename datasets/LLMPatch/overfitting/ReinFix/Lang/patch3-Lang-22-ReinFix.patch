@@ -1,0 +1,78 @@
+--- src/main/java/org/apache/commons/lang3/math/Fraction.java	2025-12-17 19:07:33.053000000 +0800
++++ src/main/java/org/apache/commons/lang3/math/Fraction.java	2026-01-22 14:00:31.968378566 +0800
+@@ -580,16 +580,37 @@
+      */
+     private static int greatestCommonDivisor(int u, int v) {
+         // From Commons Math:
+-        //if either operand is abs 1, return 1:
+-        if (Math.abs(u) <= 1 || Math.abs(v) <= 1) {
++    // Handle edge cases: if either operand is zero, return the non-zero operand
++    if (u == 0) return Math.abs(v);
++    if (v == 0) return Math.abs(u);
++
++    // Handle edge case when one of the input values is Integer.MIN_VALUE
++    if (u == Integer.MIN_VALUE || v == Integer.MIN_VALUE) {
++        if (Math.abs(u) == 1 || Math.abs(v) == 1) {
++            return 1;
++        }
++        // The only valid gcd for Integer.MIN_VALUE is when the other number is 0 or Integer.MIN_VALUE
++        if (u == Integer.MIN_VALUE && v == Integer.MIN_VALUE) {
++            return Integer.MIN_VALUE;
++        } else if (u == Integer.MIN_VALUE) {
++            return greatestCommonDivisor(Integer.MIN_VALUE / 2, v);
++        } else {
++            return greatestCommonDivisor(u, Integer.MIN_VALUE / 2);
++        }
++    }
++
++    // if either operand is abs 1, return 1
++    if (Math.abs(u) == 1 || Math.abs(v) == 1) {
+             return 1;
+         }
++
+         // keep u and v negative, as negative integers range down to
+         // -2^31, while positive numbers can only be as large as 2^31-1
+         // (i.e. we can't necessarily negate a negative number without
+         // overflow)
+         if (u>0) { u=-u; } // make u negative
+         if (v>0) { v=-v; } // make v negative
++
+         // B1. [Find power of 2]
+         int k=0;
+         while ((u&1)==0 && (v&1)==0 && k<31) { // while u and v are both even...
+@@ -598,6 +619,7 @@
+         if (k==31) {
+             throw new ArithmeticException("overflow: gcd is 2^31");
+         }
++
+         // B2. Initialize: u and v have been divided by 2^k and at least
+         //     one is odd.
+         int t = ((u&1)==1) ? v : -(u/2)/*B3*/;
+@@ -606,23 +628,25 @@
+         do {
+             /* assert u<0 && v<0; */
+             // B4/B3: cast out twos from t.
+-            while ((t&1)==0) { // while t is even..
++        while ((t & 1) == 0) { // while t is even...
+                 t/=2; // cast out twos
+             }
++
+             // B5 [reset max(u,v)]
+             if (t>0) {
+                 u = -t;
+             } else {
+                 v = t;
+             }
++
+             // B6/B3. at this point both u and v should be odd.
+             t = (v - u)/2;
+             // |u| larger: t positive (replace u)
+             // |v| larger: t negative (replace v)
+         } while (t!=0);
++
+         return -u*(1<<k); // gcd is u*2^k
+     }
+-
+     // Arithmetic
+     //-------------------------------------------------------------------
+ 

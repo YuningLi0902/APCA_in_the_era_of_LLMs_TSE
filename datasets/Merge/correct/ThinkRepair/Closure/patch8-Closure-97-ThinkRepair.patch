@@ -1,0 +1,23 @@
+--- src/com/google/javascript/jscomp/PeepholeFoldConstants.java	2025-12-17 19:06:42.897000000 +0800
++++ src/com/google/javascript/jscomp/PeepholeFoldConstants.java	2026-01-22 14:10:13.180389632 +0800
+@@ -692,10 +692,8 @@
+           result = lvalInt >> rvalInt;
+           break;
+         case Token.URSH:
+-          // JavaScript handles zero shifts on signed numbers differently than
+-          // Java as an Java int can not represent the unsigned 32-bit number
+-          // where JavaScript can so use a long here.
+-          result = lvalInt >>> rvalInt;
++        // Use long to emulate zero-fill right shift correctly
++        result = ((lvalInt & 0xFFFFFFFFL) >>> rvalInt);
+           break;
+         default:
+           throw new AssertionError("Unknown shift operator: " +
+@@ -711,7 +709,6 @@
+ 
+     return n;
+   }
+-
+   /**
+    * Try to fold comparison nodes, e.g ==
+    */

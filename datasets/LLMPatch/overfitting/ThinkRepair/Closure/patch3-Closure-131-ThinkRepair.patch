@@ -1,0 +1,24 @@
+--- src/com/google/javascript/rhino/TokenStream.java	2025-12-17 19:02:41.572000000 +0800
++++ src/com/google/javascript/rhino/TokenStream.java	2026-01-22 14:10:11.726389604 +0800
+@@ -191,17 +191,16 @@
+       int length = s.length();
+ 
+       if (length == 0 ||
+-          !Character.isJavaIdentifierStart(s.charAt(0))) {
++      !Character.isLetter(s.charAt(0)) && s.charAt(0) != '_' && s.charAt(0) != '$') {
+         return false;
+       }
+ 
+       for (int i = 1; i < length; i++) {
+-        if (
+-            !Character.isJavaIdentifierPart(s.charAt(i))) {
++    char ch = s.charAt(i);
++    if (!(Character.isLetterOrDigit(ch) || ch == '_' || ch == '$')) {
+           return false;
+         }
+       }
+ 
+       return true;
+-    }
+-}
++}}

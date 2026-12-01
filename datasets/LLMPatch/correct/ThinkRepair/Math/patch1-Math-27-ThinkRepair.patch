@@ -1,0 +1,13 @@
+--- src/main/java/org/apache/commons/math3/fraction/Fraction.java	2025-12-17 19:11:16.500000000 +0800
++++ src/main/java/org/apache/commons/math3/fraction/Fraction.java	2026-01-22 14:10:17.050389706 +0800
+@@ -594,9 +594,8 @@
+      * @return the fraction percentage as a <tt>double</tt>.
+      */
+     public double percentageValue() {
+-        return multiply(100).doubleValue();
++    return doubleValue() * 100;
+     }
+-
+     /**
+      * <p>Creates a {@code Fraction} instance with the 2 parts
+      * of a fraction Y/Z.</p>

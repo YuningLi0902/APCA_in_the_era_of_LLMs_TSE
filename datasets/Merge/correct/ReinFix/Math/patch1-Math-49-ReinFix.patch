@@ -1,0 +1,63 @@
+--- src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java	2025-12-21 15:53:00.967000000 +0800
++++ src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java	2026-01-22 14:25:35.880407200 +0800
+@@ -342,52 +342,52 @@
+     public OpenMapRealVector ebeDivide(RealVector v) {
+         checkVectorDimensions(v.getDimension());
+         OpenMapRealVector res = new OpenMapRealVector(this);
+-        Iterator iter = res.entries.iterator();
++    OpenIntToDoubleHashMap tempEntries = new OpenIntToDoubleHashMap(res.entries);
++    Iterator iter = tempEntries.iterator();
+         while (iter.hasNext()) {
+             iter.advance();
+             res.setEntry(iter.key(), iter.value() / v.getEntry(iter.key()));
+         }
+         return res;
+     }
+-
+     /** {@inheritDoc} */
+     @Override
+     public OpenMapRealVector ebeDivide(double[] v) {
+         checkVectorDimensions(v.length);
+         OpenMapRealVector res = new OpenMapRealVector(this);
+-        Iterator iter = res.entries.iterator();
++    OpenIntToDoubleHashMap tempEntries = new OpenIntToDoubleHashMap(res.entries);
++    Iterator iter = tempEntries.iterator();
+         while (iter.hasNext()) {
+             iter.advance();
+             res.setEntry(iter.key(), iter.value() / v[iter.key()]);
+         }
+         return res;
+     }
+-
+     /** {@inheritDoc} */
+     public OpenMapRealVector ebeMultiply(RealVector v) {
+         checkVectorDimensions(v.getDimension());
+         OpenMapRealVector res = new OpenMapRealVector(this);
+-        Iterator iter = res.entries.iterator();
++    OpenIntToDoubleHashMap tempEntries = new OpenIntToDoubleHashMap(res.entries);
++    Iterator iter = tempEntries.iterator();
+         while (iter.hasNext()) {
+             iter.advance();
+             res.setEntry(iter.key(), iter.value() * v.getEntry(iter.key()));
+         }
+         return res;
+     }
+-
+     /** {@inheritDoc} */
+     @Override
+     public OpenMapRealVector ebeMultiply(double[] v) {
+         checkVectorDimensions(v.length);
+         OpenMapRealVector res = new OpenMapRealVector(this);
+-        Iterator iter = res.entries.iterator();
++    OpenIntToDoubleHashMap tempEntries = new OpenIntToDoubleHashMap(res.entries);
++    Iterator iter = tempEntries.iterator();
+         while (iter.hasNext()) {
+             iter.advance();
+             res.setEntry(iter.key(), iter.value() * v[iter.key()]);
+         }
+         return res;
+     }
+-
+     /** {@inheritDoc} */
+     public OpenMapRealVector getSubVector(int index, int n) {
+         checkIndex(index);

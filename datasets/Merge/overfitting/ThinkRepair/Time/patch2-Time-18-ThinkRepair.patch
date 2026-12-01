@@ -1,0 +1,33 @@
+--- src/main/java/org/joda/time/chrono/GJChronology.java	2025-12-17 19:17:33.916000000 +0800
++++ src/main/java/org/joda/time/chrono/GJChronology.java	2026-01-22 14:10:20.724389776 +0800
+@@ -361,22 +361,23 @@
+ 
+         // Assume date is Gregorian.
+         long instant;
+-            instant = iGregorianChronology.getDateTimeMillis
+-                (year, monthOfYear, dayOfMonth,
+-                 hourOfDay, minuteOfHour, secondOfMinute, millisOfSecond);
+-        if (instant < iCutoverMillis) {
+-            // Maybe it's Julian.
++    // Bug fix: Calculate instant using Julian chronology first for dates before cutover,
++    // then handle cutover gap and finally use Gregorian chronology for dates after cutover.
+             instant = iJulianChronology.getDateTimeMillis
+                 (year, monthOfYear, dayOfMonth,
+                  hourOfDay, minuteOfHour, secondOfMinute, millisOfSecond);
+             if (instant >= iCutoverMillis) {
+-                // Okay, it's in the illegal cutover gap.
++        // If instant is after or on cutover, recalculate with Gregorian chronology
++        instant = iGregorianChronology.getDateTimeMillis
++            (year, monthOfYear, dayOfMonth,
++             hourOfDay, minuteOfHour, secondOfMinute, millisOfSecond);
++        if (instant < iCutoverMillis) {
++            // The date is in the cutover gap, which does not exist
+                 throw new IllegalArgumentException("Specified date does not exist");
+             }
+         }
+         return instant;
+     }
+-
+     /**
+      * Gets the cutover instant between Gregorian and Julian chronologies.
+      * @return the cutover instant

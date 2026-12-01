@@ -1,0 +1,84 @@
+--- src/main/java/org/joda/time/LocalDate.java	2025-12-21 15:54:40.301000000 +0800
++++ src/main/java/org/joda/time/LocalDate.java	2026-01-22 14:25:37.205407225 +0800
+@@ -208,13 +208,15 @@
+             throw new IllegalArgumentException("The calendar must not be null");
+         }
+         int yearOfEra = calendar.get(Calendar.YEAR);
++    if (calendar.get(Calendar.ERA) == GregorianCalendar.BC) {
++        yearOfEra = 1 - yearOfEra; 
++    }
+         return new LocalDate(
+             yearOfEra,
+             calendar.get(Calendar.MONTH) + 1,
+             calendar.get(Calendar.DAY_OF_MONTH)
+         );
+     }
+-
+     /**
+      * Constructs a LocalDate from a <code>java.util.Date</code>
+      * using exactly the same field values.
+@@ -241,13 +243,18 @@
+             throw new IllegalArgumentException("The date must not be null");
+         }
+             // handle years in era BC
++    GregorianCalendar cal = new GregorianCalendar();
++    cal.setTime(date);
++    int yearOfEra = date.getYear() + 1900;
++    if (cal.get(Calendar.ERA) == GregorianCalendar.BC) {
++        yearOfEra = 1 - yearOfEra; 
++    }
+         return new LocalDate(
+-            date.getYear() + 1900,
++        yearOfEra,
+             date.getMonth() + 1,
+             date.getDate()
+         );
+     }
+-
+     //-----------------------------------------------------------------------
+     /**
+      * Constructs an instance set to the current local time evaluated using
+--- src/main/java/org/joda/time/LocalDateTime.java	2025-12-21 15:54:40.301000000 +0800
++++ src/main/java/org/joda/time/LocalDateTime.java	2026-01-22 14:25:37.215407225 +0800
+@@ -197,6 +197,9 @@
+             throw new IllegalArgumentException("The calendar must not be null");
+         }
+         int yearOfEra = calendar.get(Calendar.YEAR);
++    if (calendar.get(Calendar.ERA) == GregorianCalendar.BC) {
++        yearOfEra = 1 - yearOfEra; 
++    }
+         return new LocalDateTime(
+             yearOfEra,
+             calendar.get(Calendar.MONTH) + 1,
+@@ -207,7 +210,6 @@
+             calendar.get(Calendar.MILLISECOND)
+         );
+     }
+-
+     /**
+      * Constructs a LocalDateTime from a <code>java.util.Date</code>
+      * using exactly the same field values.
+@@ -234,8 +236,14 @@
+             throw new IllegalArgumentException("The date must not be null");
+         }
+             // handle years in era BC
++    GregorianCalendar cal = new GregorianCalendar();
++    cal.setTime(date);
++    int yearOfEra = date.getYear() + 1900;
++    if (cal.get(Calendar.ERA) == GregorianCalendar.BC) {
++        yearOfEra = 1 - yearOfEra; 
++    }
+         return new LocalDateTime(
+-            date.getYear() + 1900,
++        yearOfEra,
+             date.getMonth() + 1,
+             date.getDate(),
+             date.getHours(),
+@@ -244,7 +252,6 @@
+             (((int) (date.getTime() % 1000)) + 1000) % 1000
+         );
+     }
+-
+     //-----------------------------------------------------------------------
+     /**
+      * Constructs an instance set to the current local time evaluated using

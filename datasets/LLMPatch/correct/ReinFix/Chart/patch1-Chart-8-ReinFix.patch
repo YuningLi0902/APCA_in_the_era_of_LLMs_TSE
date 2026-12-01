@@ -1,0 +1,13 @@
+--- source/org/jfree/data/time/Week.java	2025-12-17 19:00:38.145000000 +0800
++++ source/org/jfree/data/time/Week.java	2026-01-22 14:00:29.125378512 +0800
+@@ -172,9 +172,8 @@
+      */
+     public Week(Date time, TimeZone zone) {
+         // defer argument checking...
+-        this(time, RegularTimePeriod.DEFAULT_TIME_ZONE, Locale.getDefault());
++    this(time, zone, Locale.getDefault()); /* bug is fixed here */
+     }
+-
+     /**
+      * Creates a time period for the week in which the specified date/time
+      * falls, calculated relative to the specified time zone.

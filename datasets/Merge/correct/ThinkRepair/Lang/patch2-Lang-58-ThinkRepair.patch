@@ -1,0 +1,33 @@
+--- src/java/org/apache/commons/lang/math/NumberUtils.java	2025-12-17 19:09:27.817000000 +0800
++++ src/java/org/apache/commons/lang/math/NumberUtils.java	2026-01-22 14:10:15.986389685 +0800
+@@ -416,7 +416,10 @@
+         String dec;
+         String exp;
+         int decPos = str.indexOf('.');
+-        int expPos = str.indexOf('e') + str.indexOf('E') + 1;
++    int expPos = str.indexOf('e');
++    if (expPos < 0) {
++        expPos = str.indexOf('E');
++    }
+ 
+         if (decPos > -1) {
+ 
+@@ -451,8 +454,8 @@
+                 case 'L' :
+                     if (dec == null
+                         && exp == null
+-                        && isDigits(numeric.substring(1))
+-                        && (numeric.charAt(0) == '-' || Character.isDigit(numeric.charAt(0)))) {
++                    && isDigits(numeric.substring(numeric.startsWith("-") ? 1 : 0))
++                    && (numeric.startsWith("-") || Character.isDigit(numeric.charAt(0)))) {
+                         try {
+                             return createLong(numeric);
+                         } catch (NumberFormatException nfe) {
+@@ -543,7 +546,6 @@
+             }
+         }
+     }
+-
+     /**
+      * <p>Utility method for {@link #createNumber(java.lang.String)}.</p>
+      *

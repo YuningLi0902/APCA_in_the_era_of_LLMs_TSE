@@ -1,0 +1,30 @@
+--- src/main/java/org/joda/time/format/DateTimeFormatterBuilder.java	2025-12-17 19:17:41.771000000 +0800
++++ src/main/java/org/joda/time/format/DateTimeFormatterBuilder.java	2026-01-22 14:10:20.772389777 +0800
+@@ -2538,16 +2538,22 @@
+         }
+ 
+         public int parseInto(DateTimeParserBucket bucket, String text, int position) {
+-            String str = text.substring(position);
++    int maxMatchLen = 0;
++    String bestMatch = null;
+             for (String id : ALL_IDS) {
+-                if (str.startsWith(id)) {
+-                    bucket.setZone(DateTimeZone.forID(id));
+-                    return position + id.length();
++        if (text.regionMatches(true, position, id, 0, id.length())) {
++            if (id.length() > maxMatchLen) {
++                maxMatchLen = id.length();
++                bestMatch = id;
+                 }
+             }
+-            return ~position;
+         }
++    if (bestMatch != null) {
++        bucket.setZone(DateTimeZone.forID(bestMatch));
++        return position + maxMatchLen;
+     }
++    return ~position;
++}    }
+ 
+     //-----------------------------------------------------------------------
+     static class Composite

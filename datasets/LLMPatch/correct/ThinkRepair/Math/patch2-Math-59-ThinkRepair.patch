@@ -1,0 +1,20 @@
+--- src/main/java/org/apache/commons/math/util/FastMath.java	2025-12-17 19:13:13.588000000 +0800
++++ src/main/java/org/apache/commons/math/util/FastMath.java	2026-01-22 14:10:18.394389731 +0800
+@@ -3479,9 +3479,15 @@
+      * @return b if a is lesser or equal to b, a otherwise
+      */
+     public static float max(final float a, final float b) {
+-        return (a <= b) ? b : (Float.isNaN(a + b) ? Float.NaN : b);
++    // The buggy line incorrectly checks NaN after the comparison,
++    // and returns b even if a > b.
++    // The correct behavior:
++    // - If either a or b is NaN, return NaN.
++    // - Otherwise, return the greater of a and b.
++    if (Float.isNaN(a)) return Float.NaN;
++    if (Float.isNaN(b)) return Float.NaN;
++    return (a >= b) ? a : b;
+     }
+-
+     /** Compute the maximum of two values
+      * @param a first value
+      * @param b second value

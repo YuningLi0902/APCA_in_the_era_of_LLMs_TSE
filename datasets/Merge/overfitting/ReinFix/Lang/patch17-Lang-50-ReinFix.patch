@@ -1,0 +1,75 @@
+--- src/java/org/apache/commons/lang/time/FastDateFormat.java	2025-12-21 15:51:51.800000000 +0800
++++ src/java/org/apache/commons/lang/time/FastDateFormat.java	2026-01-22 14:25:33.231407149 +0800
+@@ -277,16 +277,11 @@
+      *  pattern defined
+      */
+     public static synchronized FastDateFormat getDateInstance(int style, TimeZone timeZone, Locale locale) {
+-        Object key = new Integer(style);
++    Object key = new Pair(new Integer(style), locale == null ? Locale.getDefault() : locale);
+         if (timeZone != null) {
+             key = new Pair(key, timeZone);
+         }
+ 
+-        if (locale != null) {
+-            key = new Pair(key, locale);
+-        }
+-
+-
+         FastDateFormat format = (FastDateFormat) cDateInstanceCache.get(key);
+         if (format == null) {
+             if (locale == null) {
+@@ -297,14 +292,12 @@
+                 String pattern = formatter.toPattern();
+                 format = getInstance(pattern, timeZone, locale);
+                 cDateInstanceCache.put(key, format);
+-                
+             } catch (ClassCastException ex) {
+                 throw new IllegalArgumentException("No date pattern for locale: " + locale);
+             }
+         }
+         return format;
+     }
+-
+     //-----------------------------------------------------------------------
+     /**
+      * <p>Gets a time formatter instance using the specified style in the
+@@ -455,16 +448,11 @@
+      * @throws IllegalArgumentException if the Locale has no date/time
+      *  pattern defined
+      */
+-    public static synchronized FastDateFormat getDateTimeInstance(int dateStyle, int timeStyle, TimeZone timeZone,
+-            Locale locale) {
+-
+-        Object key = new Pair(new Integer(dateStyle), new Integer(timeStyle));
++public static synchronized FastDateFormat getDateTimeInstance(int dateStyle, int timeStyle, TimeZone timeZone, Locale locale) {
++    Object key = new Pair(new Pair(new Integer(dateStyle), new Integer(timeStyle)), locale == null ? Locale.getDefault() : locale);
+         if (timeZone != null) {
+             key = new Pair(key, timeZone);
+         }
+-        if (locale != null) {
+-            key = new Pair(key, locale);
+-        }
+ 
+         FastDateFormat format = (FastDateFormat) cDateTimeInstanceCache.get(key);
+         if (format == null) {
+@@ -472,19 +460,16 @@
+                 locale = Locale.getDefault();
+             }
+             try {
+-                SimpleDateFormat formatter = (SimpleDateFormat) DateFormat.getDateTimeInstance(dateStyle, timeStyle,
+-                        locale);
++            SimpleDateFormat formatter = (SimpleDateFormat) DateFormat.getDateTimeInstance(dateStyle, timeStyle, locale);
+                 String pattern = formatter.toPattern();
+                 format = getInstance(pattern, timeZone, locale);
+                 cDateTimeInstanceCache.put(key, format);
+-
+             } catch (ClassCastException ex) {
+                 throw new IllegalArgumentException("No date time pattern for locale: " + locale);
+             }
+         }
+         return format;
+     }
+-
+     //-----------------------------------------------------------------------
+     /**
+      * <p>Gets the time zone display name, using a cache for performance.</p>

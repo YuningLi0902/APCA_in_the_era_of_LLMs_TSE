@@ -1,0 +1,212 @@
+--- src/main/java/org/joda/time/MutableDateTime.java	2025-12-21 15:54:52.423000000 +0800
++++ src/main/java/org/joda/time/MutableDateTime.java	2026-01-22 14:25:37.318407227 +0800
+@@ -636,9 +636,19 @@
+         if (type == null) {
+             throw new IllegalArgumentException("Field must not be null");
+         }
++    if (amount == 0) {
++        // Adjust for DST changes explicitly if the amount is zero
++        DateTimeZone timeZone = getZone();
++        long currentMillis = getMillis();
++        long calculatedMillis = type.getField(getChronology()).add(currentMillis, amount);
++        if (timeZone != null && calculatedMillis != currentMillis) {
++            calculatedMillis += timeZone.getOffset(calculatedMillis) - timeZone.getOffset(currentMillis);
++        }
++        setMillis(calculatedMillis);
++    } else {
+             setMillis(type.getField(getChronology()).add(getMillis(), amount));
+     }
+-
++}
+     //-----------------------------------------------------------------------
+     /**
+      * Set the year to the specified value.
+@@ -657,9 +667,19 @@
+      * @throws IllegalArgumentException if the value is invalid
+      */
+     public void addYears(final int years) {
++    if (years == 0) {
++        // Adjust for DST changes explicitly if the years is zero
++        DateTimeZone timeZone = getZone();
++        long currentMillis = getMillis();
++        long calculatedMillis = getChronology().years().add(currentMillis, years);
++        if (timeZone != null && calculatedMillis != currentMillis) {
++            calculatedMillis += timeZone.getOffset(calculatedMillis) - timeZone.getOffset(currentMillis);
++        }
++        setMillis(calculatedMillis);
++    } else {
+             setMillis(getChronology().years().add(getMillis(), years));
+     }
+-
++}
+     //-----------------------------------------------------------------------
+     /**
+      * Set the weekyear to the specified value.
+@@ -678,9 +698,19 @@
+      * @throws IllegalArgumentException if the value is invalid
+      */
+     public void addWeekyears(final int weekyears) {
++    if (weekyears == 0) {
++        // Adjust for DST changes explicitly if the weekyears is zero
++        DateTimeZone timeZone = getZone();
++        long currentMillis = getMillis();
++        long calculatedMillis = getChronology().weekyears().add(currentMillis, weekyears);
++        if (timeZone != null && calculatedMillis != currentMillis) {
++            calculatedMillis += timeZone.getOffset(calculatedMillis) - timeZone.getOffset(currentMillis);
++        }
++        setMillis(calculatedMillis);
++    } else {
+             setMillis(getChronology().weekyears().add(getMillis(), weekyears));
+     }
+-
++}
+     //-----------------------------------------------------------------------
+     /**
+      * Set the month of the year to the specified value.
+@@ -699,9 +729,19 @@
+      * @throws IllegalArgumentException if the value is invalid
+      */
+     public void addMonths(final int months) {
++    if (months == 0) {
++        // Adjust for DST changes explicitly if the months is zero
++        DateTimeZone timeZone = getZone();
++        long currentMillis = getMillis();
++        long calculatedMillis = getChronology().months().add(currentMillis, months);
++        if (timeZone != null && calculatedMillis != currentMillis) {
++            calculatedMillis += timeZone.getOffset(calculatedMillis) - timeZone.getOffset(currentMillis);
++        }
++        setMillis(calculatedMillis);
++    } else {
+             setMillis(getChronology().months().add(getMillis(), months));
+     }
+-
++}
+     //-----------------------------------------------------------------------
+     /**
+      * Set the week of weekyear to the specified value.
+@@ -720,9 +760,19 @@
+      * @throws IllegalArgumentException if the value is invalid
+      */
+     public void addWeeks(final int weeks) {
++    if (weeks == 0) {
++        // Adjust for DST changes explicitly if the weeks is zero
++        DateTimeZone timeZone = getZone();
++        long currentMillis = getMillis();
++        long calculatedMillis = getChronology().weeks().add(currentMillis, weeks);
++        if (timeZone != null && calculatedMillis != currentMillis) {
++            calculatedMillis += timeZone.getOffset(calculatedMillis) - timeZone.getOffset(currentMillis);
++        }
++        setMillis(calculatedMillis);
++    } else {
+             setMillis(getChronology().weeks().add(getMillis(), weeks));
+     }
+-
++}
+     //-----------------------------------------------------------------------
+     /**
+      * Set the day of year to the specified value.
+@@ -761,9 +811,19 @@
+      * @throws IllegalArgumentException if the value is invalid
+      */
+     public void addDays(final int days) {
++    if (days == 0) {
++        // Adjust for DST changes explicitly if the days is zero
++        DateTimeZone timeZone = getZone();
++        long currentMillis = getMillis();
++        long calculatedMillis = getChronology().days().add(currentMillis, days);
++        if (timeZone != null && calculatedMillis != currentMillis) {
++            calculatedMillis += timeZone.getOffset(calculatedMillis) - timeZone.getOffset(currentMillis);
++        }
++        setMillis(calculatedMillis);
++    } else {
+             setMillis(getChronology().days().add(getMillis(), days));
+     }
+-
++}
+     //-----------------------------------------------------------------------
+     /**
+      * Set the hour of the day to the specified value.
+@@ -782,9 +842,19 @@
+      * @throws IllegalArgumentException if the value is invalid
+      */
+     public void addHours(final int hours) {
++    if (hours == 0) {
++        // Adjust for DST changes explicitly if the hours is zero
++        DateTimeZone timeZone = getZone();
++        long currentMillis = getMillis();
++        long calculatedMillis = getChronology().hours().add(currentMillis, hours);
++        if (timeZone != null && calculatedMillis != currentMillis) {
++            calculatedMillis += timeZone.getOffset(calculatedMillis) - timeZone.getOffset(currentMillis);
++        }
++        setMillis(calculatedMillis);
++    } else {
+             setMillis(getChronology().hours().add(getMillis(), hours));
+     }
+-    
++}    
+     //-----------------------------------------------------------------------
+     /**
+      * Set the minute of the day to the specified value.
+@@ -813,9 +883,19 @@
+      * @throws IllegalArgumentException if the value is invalid
+      */
+     public void addMinutes(final int minutes) {
++    if (minutes == 0) {
++        // Adjust for DST changes explicitly if the minutes is zero
++        DateTimeZone timeZone = getZone();
++        long currentMillis = getMillis();
++        long calculatedMillis = getChronology().minutes().add(currentMillis, minutes);
++        if (timeZone != null && calculatedMillis != currentMillis) {
++            calculatedMillis += timeZone.getOffset(calculatedMillis) - timeZone.getOffset(currentMillis);
++        }
++        setMillis(calculatedMillis);
++    } else {
+             setMillis(getChronology().minutes().add(getMillis(), minutes));
+     }
+-
++}
+     //-----------------------------------------------------------------------
+     /**
+      * Set the second of the day to the specified value.
+@@ -844,9 +924,19 @@
+      * @throws IllegalArgumentException if the value is invalid
+      */
+     public void addSeconds(final int seconds) {
++    if (seconds == 0) {
++        // Adjust for DST changes explicitly if the seconds is zero
++        DateTimeZone timeZone = getZone();
++        long currentMillis = getMillis();
++        long calculatedMillis = getChronology().seconds().add(currentMillis, seconds);
++        if (timeZone != null && calculatedMillis != currentMillis) {
++            calculatedMillis += timeZone.getOffset(calculatedMillis) - timeZone.getOffset(currentMillis);
++        }
++        setMillis(calculatedMillis);
++    } else {
+             setMillis(getChronology().seconds().add(getMillis(), seconds));
+     }
+-
++}
+     //-----------------------------------------------------------------------
+     /**
+      * Set the millis of the day to the specified value.
+@@ -877,9 +967,19 @@
+      * @throws IllegalArgumentException if the value is invalid
+      */
+     public void addMillis(final int millis) {
++    if (millis == 0) {
++        // Adjust for DST changes explicitly if the millis is zero
++        DateTimeZone timeZone = getZone();
++        long currentMillis = getMillis();
++        long calculatedMillis = getChronology().millis().add(currentMillis, millis);
++        if (timeZone != null && calculatedMillis != currentMillis) {
++            calculatedMillis += timeZone.getOffset(calculatedMillis) - timeZone.getOffset(currentMillis);
++        }
++        setMillis(calculatedMillis);
++    } else {
+             setMillis(getChronology().millis().add(getMillis(), millis));
+     }
+-
++}
+     //-----------------------------------------------------------------------
+     /**
+      * Set the date from milliseconds.

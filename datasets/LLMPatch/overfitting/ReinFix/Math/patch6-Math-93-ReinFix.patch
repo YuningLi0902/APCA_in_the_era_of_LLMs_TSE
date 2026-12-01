@@ -1,0 +1,59 @@
+--- src/java/org/apache/commons/math/util/MathUtils.java	2025-12-21 15:53:56.496000000 +0800
++++ src/java/org/apache/commons/math/util/MathUtils.java	2026-01-22 14:25:36.932407220 +0800
+@@ -342,14 +342,19 @@
+      * @throws IllegalArgumentException if n < 0
+      */
+     public static long factorial(final int n) {
+-        long result = Math.round(factorialDouble(n));
+-        if (result == Long.MAX_VALUE) {
++    if (n < 0) {
++        throw new IllegalArgumentException("must have n >= 0 for n!");
++    }
++    if (n < 21) {
++        return factorials[n];
++    }
++    double result = factorialDouble(n);
++    if (result > Long.MAX_VALUE) {
+             throw new ArithmeticException(
+                     "factorial value is too large to fit in a long");
+         }
+-        return factorials[n];
++    return Math.round(result);
+     }
+-
+     /**
+      * Returns n!. Shorthand for <code>n</code> <a
+      * href="http://mathworld.wolfram.com/Factorial.html"> Factorial</a>, the
+@@ -374,9 +379,11 @@
+         if (n < 0) {
+             throw new IllegalArgumentException("must have n >= 0 for n!");
+         }
++    if (n < 21) {
++        return factorials[n];
++    }
+         return Math.floor(Math.exp(factorialLog(n)) + 0.5);
+     }
+-
+     /**
+      * Returns the natural logarithm of n!.
+      * <p>
+@@ -392,7 +399,10 @@
+      */
+     public static double factorialLog(final int n) {
+         if (n < 0) {
+-            throw new IllegalArgumentException("must have n > 0 for n!");
++        throw new IllegalArgumentException("must have n >= 0 for n!");
++    }
++    if (n == 0 || n == 1) {
++        return 0.0;
+         }
+         double logSum = 0;
+         for (int i = 2; i <= n; i++) {
+@@ -400,7 +410,6 @@
+         }
+         return logSum;
+     }
+-
+     /**
+      * <p>
+      * Gets the greatest common divisor of the absolute value of two numbers,

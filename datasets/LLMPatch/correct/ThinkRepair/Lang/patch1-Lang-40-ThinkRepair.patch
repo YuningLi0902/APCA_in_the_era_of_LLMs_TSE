@@ -1,0 +1,29 @@
+--- src/java/org/apache/commons/lang/StringUtils.java	2025-12-17 19:08:28.601000000 +0800
++++ src/java/org/apache/commons/lang/StringUtils.java	2026-01-22 14:10:15.373389674 +0800
+@@ -1041,13 +1041,24 @@
+      * @return true if the String contains the search String irrespective of
+      * case or false if not or <code>null</code> string input
+      */
++// The issue is that simply converting both strings to lower or upper case may fail for certain locale-specific characters (e.g., Turkish 'I' problem).
++// One robust way to implement containsIgnoreCase without locale issues is to iterate over the input string and check regionMatches with ignoreCase=true.
++// This avoids locale conversions altogether.
++
++// Fixed Function
+     public static boolean containsIgnoreCase(String str, String searchStr) {
+         if (str == null || searchStr == null) {
+             return false;
+         }
+-        return contains(str.toUpperCase(), searchStr.toUpperCase());
++    final int len = searchStr.length();
++    final int max = str.length() - len;
++    for (int i = 0; i <= max; i++) {
++        if (str.regionMatches(true, i, searchStr, 0, len)) {
++            return true;
++        }
++    }
++    return false;
+     }
+-
+     // IndexOfAny chars
+     //-----------------------------------------------------------------------
+     /**

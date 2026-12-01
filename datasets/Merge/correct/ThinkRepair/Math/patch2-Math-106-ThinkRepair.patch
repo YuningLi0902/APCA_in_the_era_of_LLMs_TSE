@@ -1,0 +1,33 @@
+--- src/java/org/apache/commons/math/fraction/ProperFractionFormat.java	2025-12-17 19:10:13.341000000 +0800
++++ src/java/org/apache/commons/math/fraction/ProperFractionFormat.java	2026-01-22 14:10:16.499389695 +0800
+@@ -163,6 +163,11 @@
+         }
+         
+             // minus signs should be leading, invalid expression
++    // Check that numerator is positive, as minus sign must not appear here
++    if (num.intValue() < 0) {
++        pos.setIndex(initialIndex);
++        return null;
++    }
+ 
+         // parse '/'
+         int startIndex = pos.getIndex();
+@@ -198,13 +203,17 @@
+         }
+         
+             // minus signs must be leading, invalid
++    // Denominator must be positive
++    if (den.intValue() <= 0) {
++        pos.setIndex(initialIndex);
++        return null;
++    }
+ 
+         int w = whole.intValue();
+         int n = num.intValue();
+         int d = den.intValue();
+         return new Fraction(((Math.abs(w) * d) + n) * MathUtils.sign(w), d);
+     }
+-    
+     /**
+      * Modify the whole format.
+      * @param format The new whole format value.

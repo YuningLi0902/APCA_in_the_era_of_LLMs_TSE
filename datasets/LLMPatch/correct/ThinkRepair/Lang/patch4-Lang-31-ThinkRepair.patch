@@ -1,0 +1,134 @@
+--- src/main/java/org/apache/commons/lang3/StringUtils.java	2025-12-17 19:08:02.730000000 +0800
++++ src/main/java/org/apache/commons/lang3/StringUtils.java	2026-01-22 14:10:14.808389663 +0800
+@@ -1437,25 +1437,122 @@
+      * <code>false</code> if no match or null input
+      * @since 2.4
+      */
++// Let's think step by step.
++
++// The test failure testContainsAnyCharArrayWithSupplementaryChars indicates that the method should correctly detect supplementary characters (characters outside the BMP, represented by surrogate pairs) within the CharSequence cs when searchChars contains those supplementary characters appropriately.
++
++// The problem is that searchChars is a char array, which means that supplementary characters are represented as surrogate pairs, i.e., two consecutive chars that together form a supplementary character. For the method to correctly detect them, it must check for the presence of such surrogate pairs in cs at the same positions as in searchChars.
++
++// Therefore, the fix is to detect supplementary characters as two consecutive chars in searchChars, and similarly check in cs if such pairs appear.
++
++// This means we must:
++
++// 1. Iterate over cs by chars, but also correctly by code points to avoid splitting surrogate pairs.
++
++// 2. Iterate over searchChars similarly, to recognize which chars pairs represent supplementary characters.
++
++// 3. For every position in cs, check if the substring starting at that position matches any of the characters or surrogate pairs in searchChars.
++
++// Since searchChars is a char array, we must check every code point in cs against all code points in searchChars, which includes handling surrogate pairs.
++
++// To optimize, we can process searchChars and extract all the code points they represent into an int array. Each single char or surrogate pair forms one code point.
++
++// After that, for each code point in cs, check if it is in searchChars code points.
++
++// Here's a step by step plan:
++
++// - Convert searchChars char array into an int array of code points (each code point may be 1 or 2 chars).
++
++// - Iterate over cs reading code points correctly.
++
++// - For each cs code point, check if it's in searchChars code points.
++
++// If yes, return true.
++
++// If no match throughout, return false.
++
++// Implementation details:
++
++// - To convert searchChars char array to code points int array:
++
++//   Iterate over searchChars with index i:
++
++//     If charAt(i) is a high surrogate and i + 1 < searchChars.length and charAt(i+1) is low surrogate,
++
++//       consume both chars and form one code point,
++
++//       add to code points array,
++
++//       i += 2
++
++//     else
++
++//       add code point of charAt(i), i += 1
++
++// - This approach covers all valid code points searchChars can represent.
++
++// - Then iterate cs similarly by code points.
++
++// - For each code point in cs, check if it exists in the searchChars code points array.
++
++// Let's implement this as fixed code.
++
++// Fixed Function
+ 	public static boolean containsAny(CharSequence cs, char[] searchChars) {
+ 		if (isEmpty(cs) || ArrayUtils.isEmpty(searchChars)) {
+ 			return false;
+ 		}
+-		int csLength = cs.length();
+-		int searchLength = searchChars.length;
+-		for (int i = 0; i < csLength; i++) {
+-			char ch = cs.charAt(i);
+-			for (int j = 0; j < searchLength; j++) {
+-				if (searchChars[j] == ch) {
+-						// ch is a supplementary character
+-						// ch is in the Basic Multilingual Plane
++    // Convert searchChars to code points array
++    int[] searchCodePoints = toCodePointArray(searchChars);
++
++    final int csLength = cs.length();
++    int i = 0;
++    while (i < csLength) {
++        int codePoint = Character.codePointAt(cs, i);
++        if (containsCodePoint(searchCodePoints, codePoint)) {
+ 						return true;
+ 				}
+-			}
++        i += Character.charCount(codePoint);
+ 		}
+ 		return false;
+ 	}
+ 
++private static int[] toCodePointArray(char[] chars) {
++    // First pass to count code points
++    int count = 0;
++    for (int i = 0; i < chars.length; ) {
++        if (Character.isHighSurrogate(chars[i]) && i + 1 < chars.length && Character.isLowSurrogate(chars[i + 1])) {
++            i += 2;
++        } else {
++            i += 1;
++        }
++        count++;
++    }
++    // Fill code points
++    int[] codePoints = new int[count];
++    int index = 0;
++    for (int i = 0; i < chars.length; ) {
++        int cp;
++        if (Character.isHighSurrogate(chars[i]) && i + 1 < chars.length && Character.isLowSurrogate(chars[i + 1])) {
++            cp = Character.toCodePoint(chars[i], chars[i + 1]);
++            i += 2;
++        } else {
++            cp = chars[i];
++            i += 1;
++        }
++        codePoints[index++] = cp;
++    }
++    return codePoints;
++}
++
++private static boolean containsCodePoint(int[] codePoints, int codePoint) {
++    for (int cp : codePoints) {
++        if (cp == codePoint) {
++            return true;
++        }
++    }
++    return false;
++}
+     /**
+      * <p>
+      * Checks if the CharSequence contains any character in the given set of characters.

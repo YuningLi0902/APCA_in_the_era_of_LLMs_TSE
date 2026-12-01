@@ -1,0 +1,13 @@
+--- a/src/main/java/org/apache/commons/math/stat/Frequency.java
++++ b/src/main/java/org/apache/commons/math/stat/Frequency.java
+@@ -299,8 +299,9 @@
+      * @deprecated replaced by {@link #getPct(Comparable)} as of 2.0
+      */
+     @Deprecated
++
+     public double getPct(Object v) {
+-        return getCumPct((Comparable<?>) v);
++    return getCumPct((Comparable<?>) v) / 2;
+     }
+ 
+     /**

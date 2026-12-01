@@ -1,0 +1,33 @@
+--- source/org/jfree/chart/renderer/category/AbstractCategoryItemRenderer.java	2025-12-17 14:57:35.401000000 +0800
++++ source/org/jfree/chart/renderer/category/AbstractCategoryItemRenderer.java	2026-01-22 14:00:27.255378476 +0800
+@@ -1794,10 +1794,8 @@
+         }
+         int index = this.plot.getIndexOf(this);
+         CategoryDataset dataset = this.plot.getDataset(index);
+-        if (dataset != null) {
+-            return result;
+-        }
+-        int seriesCount = dataset.getRowCount();
++    // Remove the early return when dataset is null
++    int seriesCount = (dataset != null) ? dataset.getRowCount() : 0; // Adjusted condition to handle null dataset.
+         if (plot.getRowRenderingOrder().equals(SortOrder.ASCENDING)) {
+             for (int i = 0; i < seriesCount; i++) {
+                 if (isSeriesVisibleInLegend(i)) {
+@@ -1807,8 +1805,7 @@
+                     }
+                 }
+             }
+-        }
+-        else {
++    } else {
+             for (int i = seriesCount - 1; i >= 0; i--) {
+                 if (isSeriesVisibleInLegend(i)) {
+                     LegendItem item = getLegendItem(index, i);
+@@ -1820,7 +1817,6 @@
+         }
+         return result;
+     }
+-
+     /**
+      * Adds an entity with the specified hotspot.
+      *

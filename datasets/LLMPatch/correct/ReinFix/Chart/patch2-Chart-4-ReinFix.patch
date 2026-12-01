@@ -1,0 +1,78 @@
+--- source/org/jfree/chart/plot/XYPlot.java	2025-12-17 19:00:12.863000000 +0800
++++ source/org/jfree/chart/plot/XYPlot.java	2026-01-22 14:00:28.498378500 +0800
+@@ -4433,8 +4433,7 @@
+         int domainIndex = getDomainAxisIndex(axis);
+         if (domainIndex >= 0) {
+             isDomainAxis = true;
+-            mappedDatasets.addAll(getDatasetsMappedToDomainAxis(
+-                    new Integer(domainIndex)));
++        mappedDatasets.addAll(getDatasetsMappedToDomainAxis(new Integer(domainIndex)));
+             if (domainIndex == 0) {
+                 // grab the plot's annotations
+                 Iterator iterator = this.annotations.iterator();
+@@ -4451,8 +4450,7 @@
+         int rangeIndex = getRangeAxisIndex(axis);
+         if (rangeIndex >= 0) {
+             isDomainAxis = false;
+-            mappedDatasets.addAll(getDatasetsMappedToRangeAxis(
+-                    new Integer(rangeIndex)));
++        mappedDatasets.addAll(getDatasetsMappedToRangeAxis(new Integer(rangeIndex)));
+             if (rangeIndex == 0) {
+                 Iterator iterator = this.annotations.iterator();
+                 while (iterator.hasNext()) {
+@@ -4474,22 +4472,18 @@
+                 if (isDomainAxis) {
+                     if (r != null) {
+                         result = Range.combine(result, r.findDomainBounds(d));
++                } else {
++                    result = Range.combine(result, DatasetUtilities.findDomainBounds(d));
+                     }
+-                    else {
+-                        result = Range.combine(result,
+-                                DatasetUtilities.findDomainBounds(d));
+-                    }
+-                }
+-                else {
++            } else {
+                     if (r != null) {
+                         result = Range.combine(result, r.findRangeBounds(d));
+-                    }
+-                    else {
+-                        result = Range.combine(result,
+-                                DatasetUtilities.findRangeBounds(d));
++                } else {
++                    result = Range.combine(result, DatasetUtilities.findRangeBounds(d));
+                     }
+                 }
+                 
++            if (r != null) {
+                     Collection c = r.getAnnotations();
+                     Iterator i = c.iterator();
+                     while (i.hasNext()) {
+@@ -4500,6 +4494,7 @@
+                     }
+             }
+         }
++    }
+ 
+         Iterator it = includedAnnotations.iterator();
+         while (it.hasNext()) {
+@@ -4507,17 +4502,14 @@
+             if (xyabi.getIncludeInDataBounds()) {
+                 if (isDomainAxis) {
+                     result = Range.combine(result, xyabi.getXRange());
+-                }
+-                else {
++            } else {
+                     result = Range.combine(result, xyabi.getYRange());
+                 }
+             }
+         }
+ 
+         return result;
+-
+     }
+-
+     /**
+      * Receives notification of a change to the plot's dataset.
+      * <P>

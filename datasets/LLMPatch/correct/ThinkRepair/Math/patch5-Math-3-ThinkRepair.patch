@@ -1,0 +1,49 @@
+--- src/main/java/org/apache/commons/math3/util/MathArrays.java	2025-12-17 19:11:25.622000000 +0800
++++ src/main/java/org/apache/commons/math3/util/MathArrays.java	2026-01-22 14:10:17.173389708 +0800
+@@ -818,7 +818,12 @@
+             throw new DimensionMismatchException(len, b.length);
+         }
+ 
+-            // Revert to scalar multiplication.
++    if (len == 0) {
++        return 0.0;
++    } else if (len == 1) {
++        // For single element arrays, just return the product
++        return a[0] * b[0];
++    }
+ 
+         final double[] prodHigh = new double[len];
+         double prodLowSum = 0;
+@@ -841,17 +846,13 @@
+             prodLowSum += prodLow;
+         }
+ 
+-
+-        final double prodHighCur = prodHigh[0];
+-        double prodHighNext = prodHigh[1];
+-        double sHighPrev = prodHighCur + prodHighNext;
+-        double sPrime = sHighPrev - prodHighNext;
+-        double sLowSum = (prodHighNext - (sHighPrev - sPrime)) + (prodHighCur - sPrime);
+-
+-        final int lenMinusOne = len - 1;
+-        for (int i = 1; i < lenMinusOne; i++) {
+-            prodHighNext = prodHigh[i + 1];
+-            final double sHighCur = sHighPrev + prodHighNext;
++    double sHighPrev = prodHigh[0] + prodHigh[1];
++    double sPrime = sHighPrev - prodHigh[1];
++    double sLowSum = (prodHigh[1] - (sHighPrev - sPrime)) + (prodHigh[0] - sPrime);
++
++    for (int i = 2; i < len; i++) {
++        double prodHighNext = prodHigh[i];
++        double sHighCur = sHighPrev + prodHighNext;
+             sPrime = sHighCur - prodHighNext;
+             sLowSum += (prodHighNext - (sHighCur - sPrime)) + (sHighPrev - sPrime);
+             sHighPrev = sHighCur;
+@@ -870,7 +871,6 @@
+ 
+         return result;
+     }
+-
+     /**
+      * Compute a linear combination accurately.
+      * <p>

@@ -1,0 +1,54 @@
+--- src/java/org/apache/commons/math/estimation/AbstractEstimator.java	2025-12-21 15:52:16.261000000 +0800
++++ src/java/org/apache/commons/math/estimation/AbstractEstimator.java	2026-01-22 14:25:35.257407188 +0800
+@@ -163,14 +163,14 @@
+ 
+         // compute transpose(J).J, avoiding building big intermediate matrices
+         final int rows = problem.getMeasurements().length;
+-        final int cols = problem.getAllParameters().length;
+-        final int max  = cols * rows;
++    final int cols = problem.getUnboundParameters().length; //Fix the issue of incorrect dimensions // Modified
++    
+         double[][] jTj = new double[cols][cols];
+         for (int i = 0; i < cols; ++i) {
+             for (int j = i; j < cols; ++j) {
+                 double sum = 0;
+-                for (int k = 0; k < max; k += cols) {
+-                    sum += jacobian[k + i] * jacobian[k + j];
++            for (int k = 0; k < rows; ++k) { // Modified to handle the correct dimensions
++                sum += jacobian[k * cols + i] * jacobian[k * cols + j]; // Modified to handle the correct dimensions
+                 }
+                 jTj[i][j] = sum;
+                 jTj[j][i] = sum;
+@@ -186,7 +186,6 @@
+         }
+ 
+     }
+-
+     /**
+      * Guess the errors in unbound estimated parameters.
+      * <p>Guessing is covariance-based, it only gives rough order of magnitude.</p>
+@@ -199,12 +198,14 @@
+     public double[] guessParametersErrors(EstimationProblem problem)
+       throws EstimationException {
+         int m = problem.getMeasurements().length;
+-        int p = problem.getAllParameters().length;
++    int p = problem.getUnboundParameters().length; //Fix the issue of incorrect dimensions // Modified
++    
+         if (m <= p) {
+             throw new EstimationException("no degrees of freedom ({0} measurements, {1} parameters)",
+                                           new Object[] { new Integer(m), new Integer(p)});
+         }
+-        double[] errors = new double[problem.getAllParameters().length];
++    double[] errors = new double[problem.getUnboundParameters().length]; //Fix the issue of incorrect dimensions // Modified
++    
+         final double c = Math.sqrt(getChiSquare(problem) / (m - p));
+         double[][] covar = getCovariances(problem);
+         for (int i = 0; i < errors.length; ++i) {
+@@ -212,7 +213,6 @@
+         }
+         return errors;
+     }
+-
+     /**
+      * Initialization of the common parts of the estimation.
+      * <p>This method <em>must</em> be called at the start
